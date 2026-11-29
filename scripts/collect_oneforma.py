@@ -62,6 +62,14 @@ def transform(url,soup):
     text=re.split(r"\bSimilar projects\b",text,maxsplit=1,flags=re.I)[0]
     if "Accepting applications" not in text: raise ValueError("Project not confirmed open: "+url)
     codes=geography(text)
+    # Explicit country qualifiers in official project titles, not language inference.
+    if not codes:
+        qualifiers = {
+            "e-commerce email data collection (egypt and uae)": ["AE","EG"],
+            "music audio annotator (india)": ["IN"],
+            "traditional chinese search evaluator (taiwan)": ["TW"],
+        }
+        codes = qualifiers.get(title.casefold(), [])
     slug=urlsplit(url).path.strip("/").split("/")[-1]
     return {"id":"OneForma:"+slug,"vendor":"OneForma","source_id":slug,"title":title,"url":url,"location_raw":", ".join(codes) if codes else "Unmapped","countries":codes,"country":", ".join(codes) if codes else "Unmapped","geography_status":"mapped" if codes else "unmapped","category":"OneForma","coverage":"public_catalog","source":BASE,"status":"active"}
 
