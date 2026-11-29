@@ -45,9 +45,13 @@ def geography(text):
     match = re.search(r"\bLocation\s*:?\s+(.+)",text)
     if match:
         raw = match.group(1)
-        location = re.split(r"\s+(?:Time Commitment|At a glance|Work Mode|Hours|Pay)\b",raw,maxsplit=1,flags=re.I)[0]
-        if re.search(r"\bremote\b",location,re.I) and not re.search(r"\b(?:based in|only|residents of)\b",location,re.I): return []
-        return sorted({code for name,code in COUNTRIES.items() if re.search(r"(?<!\w)"+re.escape(name)+r"(?!\w)",location,re.I)})
+        location = re.split(r"\s+(?:Time Commitment|At a glance|Work Mode|Hours|Pay|Language|Languages|Project Description|Requirements|Apply)\b",raw,maxsplit=1,flags=re.I)[0].strip()
+        if re.search(r"\bremote\b",location,re.I): return []
+        parts = re.split(r"\s*(?:,|;|/|\band\b|&)\s*",location)
+        aliases = {**COUNTRIES,"UAE":"AE","USA":"US","US":"US","UK":"GB","Las Vegas":"US","Nevada":"US"}
+        lookup = {name.casefold():code for name,code in aliases.items()}
+        if parts and all(p.casefold() in lookup for p in parts):
+            return sorted({lookup[p.casefold()] for p in parts})
     return []
 
 def transform(url,soup):
