@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 DATA = Path(__file__).resolve().parents[1] / "data"
-VENDORS = ("RWS", "Welo Data", "Meridial", "TELUS Digital")
+VENDORS = ("RWS", "Welo Data", "Meridial", "TELUS Digital", "OneForma")
 
 def utc(value):
     d = datetime.fromisoformat(value)
@@ -53,7 +53,7 @@ def build(archive):
                 a,b = set(row["listing_ids"]),set(prev["listing_ids"])
                 if len(a)==row["count"] and len(b)==prev["count"]:
                     row["change"]={"added":len(a-b),"removed":len(b-a),"net":len(a)-len(b)}
-        w["missing_sources"]=[v for v in VENDORS if w["vendors"][v] is None]
+        w["missing_sources"]=[v for v in VENDORS if w["vendors"][v] is None and (v != "OneForma" or w["friday"] >= "2026-12-04")]
         w["complete"]=not w["missing_sources"]
         w["observed_total"]=sum(row["count"] or 0 for row in w["vendors"].values() if row is not None)
         w["market_segments"] = {}
