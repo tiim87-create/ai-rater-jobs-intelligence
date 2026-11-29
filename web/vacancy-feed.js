@@ -2,7 +2,7 @@
 (function(){
 'use strict';
 const BASE='https://raw.githubusercontent.com/tiim87-create/ai-rater-jobs-intelligence/main/data/';
-const VENDORS=new Set(['RWS','Welo Data','TELUS Digital']);
+const VENDORS=new Set(['RWS','Welo Data','TELUS Digital','Meridial','OneForma']);
 async function load(name){
  const response=await fetch(BASE+name,{cache:'no-store'});
  if(!response.ok)throw Error(name+': HTTP '+response.status);
