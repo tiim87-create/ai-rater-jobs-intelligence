@@ -83,6 +83,12 @@ def run(selected=None):
   except Exception as e:
    # Keep existing vendors publishing when this new Greenhouse source is unavailable.
    summary["Meridial"]={"status":"warning","error":str(e)[:200],"coverage":"unavailable"}
+ if "OneForma" in selected:
+  try:
+   from collect_oneforma import collect as fetch_oneforma
+   ingest("OneForma",fetch_oneforma(),"public_catalog")
+  except Exception as e:
+   summary["OneForma"]={"status":"warning","error":str(e)[:200],"coverage":"unavailable"}
  for vendor in selected:
   if summary[vendor]["status"] in ("error","warning") and "error" in summary[vendor]:
    prior=load("summary.json",{}).get("sources",{}).get(vendor,{})
