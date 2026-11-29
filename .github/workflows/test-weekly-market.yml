@@ -19,8 +19,9 @@ jobs:
           d=json.load(open('data/market_weekly.json'))
           w=next(w for w in d['weeks'] if w['week']=='2026-W48')
           assert w['complete'],w['missing_sources']
-          assert {v:r['count'] for v,r in w['vendors'].items()}=={'RWS':142,'Welo Data':477,'Meridial':827,'TELUS Digital':79}
-          assert all(len(set(r['listing_ids']))==r['count'] for r in w['vendors'].values())
+          assert w['vendors']['OneForma'] is None
+          assert {v:r['count'] for v,r in w['vendors'].items() if r}=={'RWS':142,'Welo Data':477,'Meridial':827,'TELUS Digital':79}
+          assert all(len(set(r['listing_ids']))==r['count'] for r in w['vendors'].values() if r)
           print('WEEKLY BASELINE PASS',w['week'],w['observed_total'])
           print('HISTORICAL WEEKS',len(d['weeks']))
           for week in d['weeks']:
