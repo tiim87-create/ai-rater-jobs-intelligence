@@ -20,6 +20,13 @@ jobs:
           w=next(w for w in d['weeks'] if w['week']=='2026-W48')
           assert w['complete'],w['missing_sources']
           assert w['vendors']['OneForma'] is None
+          b=d['onboarding_baselines']['OneForma']
+          assert b['kind']=='off_cadence_onboarding_baseline'
+          assert b['observed_at'].startswith('2026-11-29T')
+          assert b['count']==23 and b['market_segments']['Core AI Rating']==5
+          assert sum(b['market_segments'].values())==b['count']
+          assert b['coverage']=='public_catalog'
+          print('ONEFORMA ONBOARDING BASELINE',b['observed_at'],b['count'],b['market_segments'])
           assert {v:r['count'] for v,r in w['vendors'].items() if r}=={'RWS':142,'Welo Data':477,'Meridial':827,'TELUS Digital':79}
           assert all(len(set(r['listing_ids']))==r['count'] for r in w['vendors'].values() if r)
           print('WEEKLY BASELINE PASS',w['week'],w['observed_total'])
@@ -31,6 +38,10 @@ jobs:
           for week in d['weeks']:
               print('WEEK AUDIT',json.dumps({'week':week['week'],'complete':week['complete'],'missing':week['missing_sources'],'vendors':{v:({k:r.get(k) for k in ('count','coverage','observed_at','change','project_families')} if r else None) for v,r in week['vendors'].items()}}))
           PY
+      - name: Check ARVI browser scripts syntax
+        run: |
+          node --check web/market-dashboard-v2.js
+          node --check web/arvi-home-v1.js
       - name: Audit unclassified titles
         run: |
           git show origin/main:data/jobs.json > /tmp/market-jobs.json
