@@ -68,7 +68,28 @@ def build(archive):
                 geo.update(row.get("country_associations") or {})
         w["geography"]={"country_associations":dict(sorted(geo.items())), "mapped_countries":len(geo)}
         result.append(w)
-    return {"schema_version":1,"cadence":"weekly_friday_utc","weeks":result}
+    # A source onboarded outside Friday's observation window needs a visible,
+    # explicitly non-weekly baseline. This does not alter historical Friday totals.
+    onboarding_baselines = {}
+    for vendor in ("OneForma",):
+        for snap in sorted(archive["snapshots"], key=lambda s: utc(s["at"])):
+            row = snap.get("vendors", {}).get(vendor)
+            if not row or row.get("source_status") != "ok" or row.get("fresh_observation") is not True:
+                continue
+            observed_at = row.get("source_observed_at")
+            if not observed_at or utc(observed_at).weekday() == 4:
+                continue
+            onboarding_baselines[vendor] = {
+                "kind": "off_cadence_onboarding_baseline",
+                "observed_at": observed_at,
+                "count": row.get("reported_count") if row.get("reported_count") is not None else row.get("active_listings"),
+                "market_segments": row.get("market_segments"),
+                "country_associations": row.get("country_associations"),
+                "coverage": row.get("coverage"),
+            }
+            break
+    return {"schema_version":1,"cadence":"weekly_friday_utc","weeks":result,
+            "onboarding_baselines":onboarding_baselines}
 
 if __name__ == "__main__":
     archive=json.loads((DATA/"market_snapshots.json").read_text())
