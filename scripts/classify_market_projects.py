@@ -1,5 +1,5 @@
 import re
-VERSION = "1.1"
+VERSION = "1.2"
 def classify(job):
     t = re.sub(r"[^\w]+", " ", job.get("title","").casefold())
     v = job.get("vendor","")
@@ -18,6 +18,8 @@ def classify(job):
         rules += [("Search Quality Rating",r"\bcallisto rater\b")]
     if v == "Welo Data":
         rules += [("Search Quality Rating",r"\bscout rater\b")]
+    if v == "OneForma":
+        rules += [("Maps & Local",r"\blocal maps search evaluator\b"),("Media Search",r"\bapp store and music search evaluator\b"),("Search Quality Rating",r"\b(eris search relevance|traditional chinese search evaluator)\b"),("Speech & Audio",r"\baudio quality evaluator\b"),("Data Annotation & Collection",r"\bmusic audio annotator\b")]
     rules += [
         ("Speech & Audio",r"\b(speech ai evaluation|audio evaluation|voice recording|speech data|audio transcription|audio recording|voice contributor|voice actor|ai conversation recording contributor)\b"),
         ("Translation & Localization",r"\b(translation|localization|localisation|translator|linguist|review lead for ui)\b"),
