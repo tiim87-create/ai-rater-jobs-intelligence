@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T08:15:45.629907+00:00",
+  "generated_at": "2026-11-29T12:56:22.286402+00:00",
   "sources": {
     "RWS": {
       "status": "ok",
       "count": 145,
       "coverage": "full_board",
-      "last_successful_at": "2026-11-28T23:57:03.001765+00:00"
+      "last_successful_at": "2026-11-29T12:56:22.286402+00:00"
     },
     "Welo Data": {
       "status": "ok",
