@@ -1,2 +1,5 @@
 # Market scope — revised 2026-11-27
 Preserve complete source catalogs. Public analytics defaults to Core AI Rating, with optional Extended AI Workforce and verified Domain-Specific AI Workforce segments. Corporate roles, talent pools and unresolved titles are separately reported, not counted as verified AI workforce. Domain-specific titles require explicit AI-work evidence; vendor identity alone is insufficient. Retain all raw records for future project discovery and contributor research. Classify project family separately from market segment; unknown is not excluded forever. Recompute history consistently. No operational feed changes.
+
+## OneForma coverage expansion
+First successful test: 2026-11-29 (23 public projects). First scheduled Friday observation: 2026-12-04. Earlier weeks do not require OneForma; missing pre-integration observations are null, not zero. Treat source addition as coverage expansion, not organic vacancy growth. Count each project once regardless of country associations.
