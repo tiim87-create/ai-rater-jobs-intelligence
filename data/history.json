@@ -19129,6 +19129,121 @@
       "at": "2026-11-28T01:37:53.859469+00:00",
       "type": "archived",
       "id": "Welo Data:e5f58e2f-b61b-4a0d-b578-5e46ab89bb28"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:adloc-translation-evaluation"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:ai-translation-improvement-project"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:app-store-and-music-search-evaluator"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:bilingual-translation-quality-rater"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:e-commerce-email-data-submission"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:eris-search-relevance"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:ht-and-mtpe-adaptation-source-target-language"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:human-translator-and-machine-translation-post-editor"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:indoor-3d-home-capture-study"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:local-maps-search-evaluator"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:local-search-quality-evaluator"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:lusophone-translation-portuguese-brazil-chinese-simplified"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:multilingual-ai-response-evaluator-and-prompt-writer"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:multilingual-podcast-transcription-and-speech-annotator"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:music-audio-annotator-india"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:online-data-labeling-and-search-evaluation-tasks"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:online-shopping-emails"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:paragraph-level-translation-quality-rater"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:pegasus-search-evaluator-taiwan"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:physician-clinical-reasoning-reviewer-ehr-cases"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:project-sesame"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:pronunciation-assessment-annotator-tamil"
+    },
+    {
+      "at": "2026-11-29T08:15:45.629907+00:00",
+      "type": "new",
+      "id": "OneForma:uzbek-audio-quality-evaluator-project-echo"
     }
   ]
 }
