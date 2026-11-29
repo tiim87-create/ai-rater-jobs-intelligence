@@ -38,6 +38,10 @@ jobs:
           for week in d['weeks']:
               print('WEEK AUDIT',json.dumps({'week':week['week'],'complete':week['complete'],'missing':week['missing_sources'],'vendors':{v:({k:r.get(k) for k in ('count','coverage','observed_at','change','project_families')} if r else None) for v,r in week['vendors'].items()}}))
           PY
+      - name: Check ARVI browser scripts syntax
+        run: |
+          node --check web/market-dashboard-v2.js
+          node --check web/arvi-home-v1.js
       - name: Audit unclassified titles
         run: |
           git show origin/main:data/jobs.json > /tmp/market-jobs.json
