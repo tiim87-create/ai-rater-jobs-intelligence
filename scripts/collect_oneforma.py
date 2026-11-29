@@ -42,11 +42,12 @@ def geography(text):
             codes.append(COUNTRIES[found])
             remaining = remaining[len(found):].lstrip()
         return sorted(set(codes))
-    match = re.search(r"\bLocation\s+(.+)",text)
+    match = re.search(r"\bLocation\s*:?\s+(.+)",text)
     if match:
         raw = match.group(1)
-        for name in sorted(COUNTRIES,key=len,reverse=True):
-            if raw==name or raw.startswith(name+" "): return [COUNTRIES[name]]
+        location = re.split(r"\s+(?:Time Commitment|At a glance|Work Mode|Hours|Pay)\b",raw,maxsplit=1,flags=re.I)[0]
+        if re.search(r"\bremote\b",location,re.I) and not re.search(r"\b(?:based in|only|residents of)\b",location,re.I): return []
+        return sorted({code for name,code in COUNTRIES.items() if re.search(r"(?<!\w)"+re.escape(name)+r"(?!\w)",location,re.I)})
     return []
 
 def transform(url,soup):
@@ -54,6 +55,7 @@ def transform(url,soup):
     if not heading: raise ValueError("Missing project title")
     title=heading.get_text(" ",strip=True)
     text=soup.get_text(" ",strip=True)
+    text=re.split(r"\bSimilar projects\b",text,maxsplit=1,flags=re.I)[0]
     if "Accepting applications" not in text: raise ValueError("Project not confirmed open: "+url)
     codes=geography(text)
     slug=urlsplit(url).path.strip("/").split("/")[-1]
