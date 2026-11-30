@@ -13,7 +13,7 @@ const family=select("Project",[["core","Core AI Rating"],["all","All catalog lis
 const level=select("Geography",[["country","Countries"],["region","Regions"]]);
 const metric=select("Metric",[["count","Vacancies"],["share","Association share"],["index","Index (baseline = 100)"]]);
 const info=add(root,"p"),pick=add(root,"div"),chart=add(root,"div");chart.style.cssText="height:420px;width:100%";
-let selected=new Set(),instance;
+const coverage=add(root,"section");let selected=new Set(),instance;
 function counts(row){
  if(!row)return null;
  if(level.value==="country"&&family.value==="all")return row.countries??null;
@@ -26,6 +26,15 @@ function render(reset){
  const eligible=d.weeks.filter(w=>names.some(n=>counts(w.vendors[n])!==null));
  const cohort=vendor.value==="all"?names.filter(n=>eligible.length&&eligible.every(w=>counts(w.vendors[n])!==null&&w.vendors[n].coverage!=null&&JSON.stringify(w.vendors[n].coverage)===JSON.stringify(eligible[0].vendors[n].coverage))):[vendor.value];
  const rows=d.weeks.map(w=>{const out={};if(!cohort.length||cohort.some(n=>counts(w.vendors[n])===null))return null;for(const n of cohort)for(const [k,v] of Object.entries(counts(w.vendors[n])))out[k]=(out[k]||0)+v;return out});
+ const statusRows=d.weeks.map(w=>{
+ const out={mapped:0,no_country:0,raw:{}};
+ if(!cohort.length)return null;
+ for(const n of cohort){
+ const s=w.vendors[n]?.geographic_status_by_family;if(!s)return null;
+ const ks=family.value==="all"?Object.keys(s):family.value==="core"?d.core_families:[family.value];
+ for(const k of ks){const x=s[k];if(!x)continue;out.mapped+=x.mapped;out.no_country+=x.no_country;for(const [a,v] of Object.entries(x.no_country_statuses||{}))out.raw[a]=(out.raw[a]||0)+v;}
+ }return out;
+ });
  const baseIndex=rows.findIndex(x=>x!==null),base=rows[baseIndex]||{};
  const keys=[...new Set(rows.flatMap(r=>Object.keys(r||{})))].sort();
  if(reset){selected=new Set((level.value==="country"?["US","IN","ID","PH"]:["North America","South Asia","Southeast Asia","Europe"]).filter(k=>keys.includes(k)));if(!selected.size)keys.slice(0,4).forEach(k=>selected.add(k))}
@@ -36,6 +45,10 @@ function render(reset){
  if(instance)instance.dispose();instance=window.echarts.init(chart);
  instance.setOption({tooltip:{trigger:"axis"},legend:{bottom:0},grid:{left:60,right:20,bottom:85},xAxis:{type:"time"},yAxis:{type:"value",min:0},dataZoom:[{type:"inside"},{type:"slider",bottom:30}],series:[...selected].map(k=>({name:k,type:"line",connectNulls:false,data:d.weeks.map((w,i)=>{const row=rows[i];if(!row)return [w.date,null];const n=row[k]||0,total=Object.values(row).reduce((a,b)=>a+b,0);return [w.date,metric.value==="index"?(base[k]>0?100*n/base[k]:null):metric.value==="share"?(total?100*n/total:null):n]})}))});
  }
+ coverage.replaceChildren();
+ const latest=statusRows.findLast(x=>x!==null);
+ if(latest){const i=statusRows.lastIndexOf(latest),total=latest.mapped+latest.no_country;add(coverage,"h3","Geographic coverage · "+d.weeks[i].date);add(coverage,"p",total?(100*latest.mapped/total).toFixed(1)+"% mapped · "+latest.no_country+" without country": "No listings");add(coverage,"p","No-country source statuses: "+Object.entries(latest.raw).map(([k,v])=>k+": "+v).join(" · "));}
+ else add(coverage,"p","Geographic coverage unavailable for selected sources.");
  draw();
 }
 [vendor,family,level].forEach(s=>s.onchange=()=>render(true));metric.onchange=()=>render(false);render(true);
