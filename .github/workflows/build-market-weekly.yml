@@ -4,6 +4,8 @@ on:
     paths:
       - '.github/workflows/build-market-weekly.yml'
       - 'scripts/*market*.py'
+      - 'scripts/argi_regions.py'
+      - 'web/argi-dashboard-v1.js'
   workflow_dispatch:
   schedule:
     - cron: '30 21 * * 5'
@@ -21,6 +23,8 @@ jobs:
           fetch-depth: 0
       - run: |
           git fetch origin main
+          python scripts/test_market_geography.py
+          node --check web/argi-dashboard-v1.js
           python scripts/backfill_market_snapshots.py
           python scripts/build_weekly_market.py
           python scripts/build_market_analytics.py
