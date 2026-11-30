@@ -37,6 +37,7 @@ def build(archive):
                 "count":row.get("reported_count") if row.get("reported_count") is not None else row.get("active_listings"),
                 "listing_ids":row.get("listing_ids"), "countries":row.get("countries"),
                 "country_associations":row.get("country_associations"),
+                "country_by_project_family":row.get("country_by_project_family"),
                 "project_families":row.get("project_families"), "market_segments":row.get("market_segments"),
                 "provenance":snap.get("provenance", {"kind":"snapshot","at":snap["at"]})
             }
