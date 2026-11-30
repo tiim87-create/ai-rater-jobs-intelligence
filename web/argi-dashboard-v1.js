@@ -44,9 +44,9 @@ function render(reset){
  const keys=[...new Set(rows.flatMap(r=>Object.keys(r||{})))].sort();
  if(reset){selected=new Set((level.value==="country"?["US","IN","ID","PH"]:level.value==="status"?["Mapped","Global","Unmapped"]:["North America","South Asia","Southeast Asia","Europe"]).filter(k=>keys.includes(k)));if(!selected.size)keys.slice(0,4).forEach(k=>selected.add(k))}
  pick.replaceChildren();const l=add(pick,"label","Compare geographies (multiple selection) ");const s=add(l,"select");s.multiple=true;s.size=5;keys.forEach(k=>{const o=add(s,"option",k);o.value=k;o.selected=selected.has(k)});s.onchange=()=>{selected=new Set(Array.from(s.selectedOptions,o=>o.value));draw()};
- const latest=d.weeks.at(-1);
+ const latestSnapshot=d.weeks.at(-1);
  const latestStats={mapped:0,global:0,unmapped:0,other:0,vendors:0,total:0};
- for(const row of Object.values(latest?.vendors||{})){
+ for(const row of Object.values(latestSnapshot?.vendors||{})){
   if(!row?.geographic_status_by_family)continue;
   latestStats.vendors++;
   for(const entry of Object.values(row.geographic_status_by_family)){
@@ -59,7 +59,7 @@ function render(reset){
  }
  latestStats.total=latestStats.mapped+latestStats.global+latestStats.unmapped+latestStats.other;
  snapshot.replaceChildren();
- add(snapshot,"h3","Latest geographic coverage · "+(latest?.date||"unavailable"));
+ add(snapshot,"h3","Latest geographic coverage · "+(latestSnapshot?.date||"unavailable"));
  add(snapshot,"p",latestStats.total+" observed listings across "+latestStats.vendors+" available sources: "+latestStats.mapped+" mapped · "+latestStats.global+" global · "+latestStats.unmapped+" unmapped"+(latestStats.other?" · "+latestStats.other+" other":"")+". This snapshot includes every observed vendor and is not a comparable historical cohort.");
  function draw(){
  info.textContent="Sources: "+(cohort.join(", ")||"No comparable cohort")+" · Baseline: "+(d.weeks[baseIndex]?.date||"unavailable")+" · Missing observations are gaps. Shares use all geographic associations (status mode uses unique listings).";
