@@ -41,6 +41,8 @@ def build(weekly):
                     bucket = statuses.setdefault(family, {"mapped": 0, "no_country": 0, "raw_statuses": Counter()})
                     bucket["mapped" if codes else "no_country"] += 1
                     bucket["raw_statuses"][status] += 1
+                    if not codes:
+                        bucket.setdefault("no_country_statuses", Counter())[status] += 1
             vendors[name] = {
                 "observed_at": row["observed_at"],
                 "coverage": row.get("coverage"),
