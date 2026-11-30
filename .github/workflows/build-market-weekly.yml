@@ -4,6 +4,8 @@ on:
     paths:
       - '.github/workflows/build-market-weekly.yml'
       - 'scripts/*market*.py'
+      - 'scripts/argi_regions.py'
+      - 'web/argi-dashboard-v1.js'
   workflow_dispatch:
   schedule:
     - cron: '30 21 * * 5'
@@ -21,9 +23,28 @@ jobs:
           fetch-depth: 0
       - run: |
           git fetch origin main
+          python scripts/test_market_geography.py
+          node --check web/argi-dashboard-v1.js
           python scripts/backfill_market_snapshots.py
           python scripts/build_weekly_market.py
           python scripts/build_market_analytics.py
+          python scripts/build_market_geography.py
+          python - <<'PY'
+          import json
+          from collections import Counter
+          d=json.load(open('data/market_geography.json'))
+          for w in d['weeks']:
+              for name,r in w['vendors'].items():
+                  if r is None: continue
+                  raw=Counter()
+                  mapped=0
+                  missing=0
+                  for s in (r['geographic_status_by_family'] or {}).values():
+                      raw.update(s.get('no_country_statuses',{}))
+                      mapped+=s['mapped']
+                      missing+=s['no_country']
+                  print('ARGI AUDIT',w['date'],name,'coverage',r['coverage'],'mapped',mapped,'no_country',missing,'statuses',dict(raw))
+          PY
           python - <<'PY'
           import json
           d=json.load(open('data/market_weekly.json'))
@@ -36,7 +57,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/market_snapshots.json data/market_weekly.json data/market_analytics.json
+          git add data/market_snapshots.json data/market_weekly.json data/market_analytics.json data/market_geography.json
           if ! git diff --cached --quiet; then
             git commit -m "data: publish weekly market intelligence"
             git push origin HEAD:main

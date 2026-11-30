@@ -21,6 +21,17 @@ def build_snapshot(jobs, summary, events):
         codes = {c for j in rows for c in (j.get("countries") or [])}
         if observed:
             countries.update(codes)
+        geo_families = {}
+        for j in rows:
+            family = classify(j)
+            counts = geo_families.setdefault(family, Counter())
+            counts.update(set(j.get("countries") or []))
+        geo_records = [
+            {"id": j["id"], "family": classify(j),
+             "countries": sorted(set(j.get("countries") or [])),
+             "geography_status": j.get("geography_status")}
+            for j in rows
+        ]
         vendors[vendor] = {
             "source_status": source["status"],
             "source_observed_at": source_at or (at if fresh else None),
@@ -33,6 +44,8 @@ def build_snapshot(jobs, summary, events):
             "countries": sorted(codes) if observed else None,
             "country_associations": dict(Counter(c for j in rows for c in set(j.get("countries") or []))) if observed else None,
             "market_segments": dict(Counter(segment(classify(j)) for j in rows)) if observed else None,
+            "geographic_listings": geo_records if observed else None,
+            "country_by_project_family": {k: dict(v) for k, v in geo_families.items()} if observed else None,
             "project_families": dict(Counter(classify(j) for j in rows)) if observed else None,
             "events": dict(Counter(e["type"] for e in events if e["at"] == at and e["id"] in {j["id"] for j in jobs if j["vendor"] == vendor})) if fresh else None,
         }
