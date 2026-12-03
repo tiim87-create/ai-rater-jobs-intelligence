@@ -19484,6 +19484,31 @@
       "at": "2026-12-03T18:55:33.947865+00:00",
       "type": "archived",
       "id": "OneForma:eris-search-relevance"
+    },
+    {
+      "at": "2026-12-03T18:59:29.404806+00:00",
+      "type": "changed",
+      "id": "OneForma:lusophone-translation-portuguese-brazil-chinese-simplified"
+    },
+    {
+      "at": "2026-12-03T18:59:29.404806+00:00",
+      "type": "changed",
+      "id": "OneForma:multilingual-audio-caption-annotator"
+    },
+    {
+      "at": "2026-12-03T18:59:29.404806+00:00",
+      "type": "changed",
+      "id": "OneForma:physician-clinical-reasoning-reviewer-ehr-cases"
+    },
+    {
+      "at": "2026-12-03T18:59:29.404806+00:00",
+      "type": "changed",
+      "id": "OneForma:pronunciation-assessment-annotator-tamil"
+    },
+    {
+      "at": "2026-12-03T18:59:29.404806+00:00",
+      "type": "changed",
+      "id": "OneForma:uzbek-audio-quality-evaluator-project-echo"
     }
   ]
 }

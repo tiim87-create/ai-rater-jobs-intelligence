@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:55:33.947865+00:00",
+  "generated_at": "2026-12-03T18:59:29.404806+00:00",
   "jobs": [
     {
       "id": "Meridial:4577598101",
@@ -16024,7 +16024,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16042,7 +16042,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16090,7 +16090,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16108,7 +16108,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16155,7 +16155,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16176,7 +16176,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16226,7 +16226,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16273,7 +16273,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16293,7 +16293,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16329,7 +16329,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16354,7 +16354,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16363,16 +16363,18 @@
       "source_id": "lusophone-translation-portuguese-brazil-chinese-simplified",
       "title": "Portuguese to Chinese Translation Evaluator",
       "url": "https://www.oneforma.com/projects/lusophone-translation-portuguese-brazil-chinese-simplified/",
-      "location_raw": "Unmapped",
-      "countries": [],
-      "country": "Unmapped",
-      "geography_status": "unmapped",
+      "location_raw": "CN",
+      "countries": [
+        "CN"
+      ],
+      "country": "CN",
+      "geography_status": "mapped",
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16396,7 +16398,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16405,16 +16407,18 @@
       "source_id": "multilingual-audio-caption-annotator",
       "title": "Multilingual Audio Caption Annotator",
       "url": "https://www.oneforma.com/projects/multilingual-audio-caption-annotator/",
-      "location_raw": "Unmapped",
-      "countries": [],
-      "country": "Unmapped",
-      "geography_status": "unmapped",
+      "location_raw": "CN",
+      "countries": [
+        "CN"
+      ],
+      "country": "CN",
+      "geography_status": "mapped",
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16438,7 +16442,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16458,7 +16462,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16480,7 +16484,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16516,7 +16520,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16534,7 +16538,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16554,7 +16558,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16563,16 +16567,18 @@
       "source_id": "physician-clinical-reasoning-reviewer-ehr-cases",
       "title": "Physician Clinical Reasoning Reviewer – EHR Cases",
       "url": "https://www.oneforma.com/projects/physician-clinical-reasoning-reviewer-ehr-cases/",
-      "location_raw": "Unmapped",
-      "countries": [],
-      "country": "Unmapped",
-      "geography_status": "unmapped",
+      "location_raw": "US",
+      "countries": [
+        "US"
+      ],
+      "country": "US",
+      "geography_status": "mapped",
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16592,7 +16598,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16601,16 +16607,18 @@
       "source_id": "pronunciation-assessment-annotator-tamil",
       "title": "Pronunciation Assessment Annotator (Tamil)",
       "url": "https://www.oneforma.com/projects/pronunciation-assessment-annotator-tamil/",
-      "location_raw": "Unmapped",
-      "countries": [],
-      "country": "Unmapped",
-      "geography_status": "unmapped",
+      "location_raw": "IN",
+      "countries": [
+        "IN"
+      ],
+      "country": "IN",
+      "geography_status": "mapped",
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16628,7 +16636,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16650,7 +16658,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16659,16 +16667,18 @@
       "source_id": "uzbek-audio-quality-evaluator-project-echo",
       "title": "Uzbek Audio Quality Evaluator (Project Echo)",
       "url": "https://www.oneforma.com/projects/uzbek-audio-quality-evaluator-project-echo/",
-      "location_raw": "Unmapped",
-      "countries": [],
-      "country": "Unmapped",
-      "geography_status": "unmapped",
+      "location_raw": "UZ",
+      "countries": [
+        "UZ"
+      ],
+      "country": "UZ",
+      "geography_status": "mapped",
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T18:55:33.947865+00:00",
+      "last_seen": "2026-12-03T18:59:29.404806+00:00",
       "missed_complete_scans": 0
     },
     {
