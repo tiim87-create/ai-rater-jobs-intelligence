@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:07:42.562989+00:00",
+  "generated_at": "2026-12-03T18:50:53.148505+00:00",
   "jobs": [
     {
       "id": "Meridial:4577598101",
@@ -16024,7 +16024,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16042,7 +16042,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16090,7 +16090,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16099,29 +16099,63 @@
       "source_id": "bilingual-translation-quality-rater",
       "title": "Bilingual Translation Quality Rater",
       "url": "https://www.oneforma.com/projects/bilingual-translation-quality-rater/",
-      "location_raw": "CZ, DE, ES, ID, IN, IS, RU, TH, TR, UA, US, VN",
-      "countries": [
-        "CZ",
-        "DE",
-        "ES",
-        "ID",
-        "IN",
-        "IS",
-        "RU",
-        "TH",
-        "TR",
-        "UA",
-        "US",
-        "VN"
-      ],
-      "country": "CZ, DE, ES, ID, IN, IS, RU, TH, TR, UA, US, VN",
-      "geography_status": "mapped",
+      "location_raw": "Global",
+      "countries": [],
+      "country": "Global",
+      "geography_status": "global",
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "OneForma:delivery-text-messages",
+      "vendor": "OneForma",
+      "source_id": "delivery-text-messages",
+      "title": "Delivery Text Messages",
+      "url": "https://www.oneforma.com/projects/delivery-text-messages/",
+      "location_raw": "AE, AU, BR, CA, DE, DK, EG, ES, FI, FR, GB, ID, IL, IN, IT, KR, MX, MY, NL, NO, PL, PT, SE, TH, TR, TW, US, VN",
+      "countries": [
+        "AE",
+        "AU",
+        "BR",
+        "CA",
+        "DE",
+        "DK",
+        "EG",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "ID",
+        "IL",
+        "IN",
+        "IT",
+        "KR",
+        "MX",
+        "MY",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "SE",
+        "TH",
+        "TR",
+        "TW",
+        "US",
+        "VN"
+      ],
+      "country": "AE, AU, BR, CA, DE, DK, EG, ES, FI, FR, GB, ID, IL, IN, IT, KR, MX, MY, NL, NO, PL, PT, SE, TH, TR, TW, US, VN",
+      "geography_status": "mapped",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "first_seen": "2026-12-03T18:50:53.148505+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16142,7 +16176,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16158,10 +16192,10 @@
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
-      "status": "active",
+      "status": "needs_recheck",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
       "last_seen": "2026-11-29T08:15:45.629907+00:00",
-      "missed_complete_scans": 0
+      "missed_complete_scans": 1
     },
     {
       "id": "OneForma:ht-and-mtpe-adaptation-source-target-language",
@@ -16192,14 +16226,14 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
       "id": "OneForma:human-translator-and-machine-translation-post-editor",
       "vendor": "OneForma",
       "source_id": "human-translator-and-machine-translation-post-editor",
-      "title": "Human Translator And Machine Translation Post-Editor",
+      "title": "Translation, MTPE, Adaptation & Evaluation Projects",
       "url": "https://www.oneforma.com/projects/human-translator-and-machine-translation-post-editor/",
       "location_raw": "AE, BR, CA, CH, CL, CN, CZ, DE, EG, ES, FR, ID, IN, IS, IT, JO, JP, LB, MY, NL, PS, RO, RS, RU, SA, SI, TR, US",
       "countries": [
@@ -16239,7 +16273,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16259,7 +16293,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16295,7 +16329,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16320,7 +16354,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16338,7 +16372,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16362,7 +16396,25 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "OneForma:multilingual-audio-caption-annotator",
+      "vendor": "OneForma",
+      "source_id": "multilingual-audio-caption-annotator",
+      "title": "Multilingual Audio Caption Annotator",
+      "url": "https://www.oneforma.com/projects/multilingual-audio-caption-annotator/",
+      "location_raw": "Unmapped",
+      "countries": [],
+      "country": "Unmapped",
+      "geography_status": "unmapped",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "first_seen": "2026-12-03T18:50:53.148505+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16386,7 +16438,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16406,7 +16458,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16428,7 +16480,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16464,7 +16516,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16514,7 +16566,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16534,7 +16586,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16552,7 +16604,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16572,7 +16624,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16590,7 +16642,47 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "OneForma:salami-interpretation-translation-project",
+      "vendor": "OneForma",
+      "source_id": "salami-interpretation-translation-project",
+      "title": "Salami Interpretation Translation Project",
+      "url": "https://www.oneforma.com/projects/salami-interpretation-translation-project/",
+      "location_raw": "Unmapped",
+      "countries": [],
+      "country": "Unmapped",
+      "geography_status": "unmapped",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "first_seen": "2026-12-03T18:50:53.148505+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "OneForma:search-relevance-annotator",
+      "vendor": "OneForma",
+      "source_id": "search-relevance-annotator",
+      "title": "Search Relevance Annotator",
+      "url": "https://www.oneforma.com/projects/search-relevance-annotator/",
+      "location_raw": "CF, IN, ZA",
+      "countries": [
+        "CF",
+        "IN",
+        "ZA"
+      ],
+      "country": "CF, IN, ZA",
+      "geography_status": "mapped",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "first_seen": "2026-12-03T18:50:53.148505+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16608,7 +16700,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-11-29T08:15:45.629907+00:00",
+      "last_seen": "2026-12-03T18:50:53.148505+00:00",
       "missed_complete_scans": 0
     },
     {

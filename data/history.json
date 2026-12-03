@@ -19444,6 +19444,36 @@
       "at": "2026-12-03T08:07:42.562989+00:00",
       "type": "archived",
       "id": "Welo Data:9d50f458-5de7-49b0-846f-e24f6f2ff407"
+    },
+    {
+      "at": "2026-12-03T18:50:53.148505+00:00",
+      "type": "changed",
+      "id": "OneForma:bilingual-translation-quality-rater"
+    },
+    {
+      "at": "2026-12-03T18:50:53.148505+00:00",
+      "type": "new",
+      "id": "OneForma:delivery-text-messages"
+    },
+    {
+      "at": "2026-12-03T18:50:53.148505+00:00",
+      "type": "changed",
+      "id": "OneForma:human-translator-and-machine-translation-post-editor"
+    },
+    {
+      "at": "2026-12-03T18:50:53.148505+00:00",
+      "type": "new",
+      "id": "OneForma:multilingual-audio-caption-annotator"
+    },
+    {
+      "at": "2026-12-03T18:50:53.148505+00:00",
+      "type": "new",
+      "id": "OneForma:salami-interpretation-translation-project"
+    },
+    {
+      "at": "2026-12-03T18:50:53.148505+00:00",
+      "type": "new",
+      "id": "OneForma:search-relevance-annotator"
     }
   ]
 }
