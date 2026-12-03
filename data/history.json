@@ -19474,6 +19474,16 @@
       "at": "2026-12-03T18:50:53.148505+00:00",
       "type": "new",
       "id": "OneForma:search-relevance-annotator"
+    },
+    {
+      "at": "2026-12-03T18:55:33.947865+00:00",
+      "type": "changed",
+      "id": "OneForma:paragraph-level-translation-quality-rater"
+    },
+    {
+      "at": "2026-12-03T18:55:33.947865+00:00",
+      "type": "archived",
+      "id": "OneForma:eris-search-relevance"
     }
   ]
 }
