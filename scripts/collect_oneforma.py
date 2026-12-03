@@ -33,7 +33,7 @@ def catalog_links(soup):
 
 def is_global(text):
     # Explicit worldwide eligibility overrides catalog country tags.
-    return bool(re.search(r"\bLocation\s*:?\s+(?:Open\s+)?(?:world\s*wide|global)\b|\b(?:there is )?no country requirement\b", text, re.I))
+    return bool(re.search(r"\bLocation\s*:?\s+(?:Open\s+)?(?:world\s*wide|global)\b|\b(?:there is )?no country requirement\b|\b(?:allowing participants to |you can )?work from anywhere\b", text, re.I))
 
 def geography(text):
     match = re.search(r"Available in (\d+) countries\s+(.+)",text)
