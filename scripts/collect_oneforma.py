@@ -31,6 +31,10 @@ def catalog_links(soup):
             if url: links.add(url)
     return links
 
+def is_global(text):
+    # Explicit worldwide eligibility overrides catalog country tags.
+    return bool(re.search(r"\bLocation\s*:?\s+(?:Open\s+)?(?:world\s*wide|global)\b|\b(?:there is )?no country requirement\b", text, re.I))
+
 def geography(text):
     match = re.search(r"Available in (\d+) countries\s+(.+)",text)
     if match:
@@ -61,9 +65,10 @@ def transform(url,soup):
     text=soup.get_text(" ",strip=True)
     text=re.split(r"\bSimilar projects\b",text,maxsplit=1,flags=re.I)[0]
     if "Accepting applications" not in text: raise ValueError("Project not confirmed open: "+url)
-    codes=geography(text)
+    global_eligible=is_global(text)
+    codes=[] if global_eligible else geography(text)
     # Explicit country qualifiers in official project titles, not language inference.
-    if not codes:
+    if not codes and not global_eligible:
         qualifiers = {
             "e-commerce email data collection (egypt and uae)": ["AE","EG"],
             "music audio annotator (india)": ["IN"],
@@ -71,7 +76,7 @@ def transform(url,soup):
         }
         codes = qualifiers.get(title.casefold(), [])
     slug=urlsplit(url).path.strip("/").split("/")[-1]
-    return {"id":"OneForma:"+slug,"vendor":"OneForma","source_id":slug,"title":title,"url":url,"location_raw":", ".join(codes) if codes else "Unmapped","countries":codes,"country":", ".join(codes) if codes else "Unmapped","geography_status":"mapped" if codes else "unmapped","category":"OneForma","coverage":"public_catalog","source":BASE,"status":"active"}
+    return {"id":"OneForma:"+slug,"vendor":"OneForma","source_id":slug,"title":title,"url":url,"location_raw":", ".join(codes) if codes else ("Global" if global_eligible else "Unmapped"),"countries":codes,"country":", ".join(codes) if codes else ("Global" if global_eligible else "Unmapped"),"geography_status":"mapped" if codes else ("global" if global_eligible else "unmapped"),"category":"OneForma","coverage":"public_catalog","source":BASE,"status":"active"}
 
 def collect():
     first=fetch(BASE)
