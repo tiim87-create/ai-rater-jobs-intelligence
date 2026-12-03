@@ -35,7 +35,31 @@ def is_global(text):
     # Explicit worldwide eligibility overrides catalog country tags.
     return bool(re.search(r"\bLocation\s*:?\s+(?:Open\s+)?(?:world\s*wide|global)\b|\b(?:there is )?no country requirement\b|\b(?:allowing participants to |you can )?work from anywhere\b", text, re.I))
 
+def location_codes(location):
+    aliases = {**COUNTRIES,"UAE":"AE","USA":"US","US":"US","UK":"GB","Las Vegas":"US","Nevada":"US"}
+    lookup = {name.casefold():code for name,code in aliases.items()}
+    parts = re.split(r"\s*(?:,|;|/|\band\b|&|[—–])\s*",location)
+    codes = []
+    for part in parts:
+        part = part.strip(" .")
+        part = re.sub(r"^(?:fully\s+)?remote\s*[-:]?\s*", "", part, flags=re.I)
+        part = re.sub(r"^(?:located in|based in|residents of|residing in)\s+", "", part, flags=re.I)
+        part = re.sub(r"\s+only$", "", part, flags=re.I).strip()
+        if not part or re.fullmatch(r"(?:work from home|remote work from home|work from home only|work from home\.)",part,re.I):
+            continue
+        if part.casefold() not in lookup:
+            return []
+        codes.append(lookup[part.casefold()])
+    return sorted(set(codes))
+
 def geography(text):
+    # Preserve the complete official multi-country list as fallback.
+    # Inspect every Location field separately, including the At a glance card.
+    locations = re.findall(r"\bLocation\s*:?\s+(.+?)(?=\s+(?:Time Commitment|At a glance|Work Mode|Hours|Pay|Language|Languages|Project Description|Requirements|Apply|Work format|Project period|Location)\b|$)", text, re.I)
+    for location in locations:
+        codes = location_codes(location)
+        if codes:
+            return codes
     match = re.search(r"Available in (\d+) countries\s+(.+)",text)
     if match:
         remaining = match.group(2)
@@ -46,16 +70,6 @@ def geography(text):
             codes.append(COUNTRIES[found])
             remaining = remaining[len(found):].lstrip()
         return sorted(set(codes))
-    match = re.search(r"\bLocation\s*:?\s+(.+)",text)
-    if match:
-        raw = match.group(1)
-        location = re.split(r"\s+(?:Time Commitment|At a glance|Work Mode|Hours|Pay|Language|Languages|Project Description|Requirements|Apply)\b",raw,maxsplit=1,flags=re.I)[0].strip()
-        if re.search(r"\bremote\b",location,re.I): return []
-        parts = re.split(r"\s*(?:,|;|/|\band\b|&)\s*",location)
-        aliases = {**COUNTRIES,"UAE":"AE","USA":"US","US":"US","UK":"GB","Las Vegas":"US","Nevada":"US"}
-        lookup = {name.casefold():code for name,code in aliases.items()}
-        if parts and all(p.casefold() in lookup for p in parts):
-            return sorted({lookup[p.casefold()] for p in parts})
     return []
 
 def transform(url,soup):
