@@ -90,6 +90,10 @@ def transform(url,soup):
         }
         codes = qualifiers.get(title.casefold(), [])
     slug=urlsplit(url).path.strip("/").split("/")[-1]
+    # Editorial exception: catalog tags may describe language markets rather than residence.
+    # Keep geography unconfirmed until explicit residence eligibility is verified.
+    if slug == "human-translator-and-machine-translation-post-editor" and not global_eligible:
+        codes = []
     return {"id":"OneForma:"+slug,"vendor":"OneForma","source_id":slug,"title":title,"url":url,"location_raw":", ".join(codes) if codes else ("Global" if global_eligible else "Unmapped"),"countries":codes,"country":", ".join(codes) if codes else ("Global" if global_eligible else "Unmapped"),"geography_status":"mapped" if codes else ("global" if global_eligible else "unmapped"),"category":"OneForma","coverage":"public_catalog","source":BASE,"status":"active"}
 
 def collect():
