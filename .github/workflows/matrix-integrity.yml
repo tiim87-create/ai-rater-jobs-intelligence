@@ -19,4 +19,5 @@ jobs:
       - run: node scripts/test_matrix_filters.js
       - run: npm install --no-save playwright@1.56.1 leaflet@1.9.4
       - run: npx playwright install --with-deps chromium
+      - run: curl --fail --retry 3 --location 'https://cdn.jsdelivr.net/gh/datasets/geo-countries@master/data/countries.geojson' -o /tmp/matrix-world.geojson
       - run: node scripts/test_matrix_browser.js
