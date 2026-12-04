@@ -78,6 +78,8 @@ console.log('PASS real GeoJSON coverage:',activeCodes.size,'active country codes
    const active=jobs.jobs.filter(j=>j.vendor===vendor&&j.status==='active');
    for(const code of new Set(active.flatMap(j=>j.countries))){
      const name=aliases[code]||names.of(code);
+     const options=await page.locator('#ari-mv-country option').evaluateAll(os=>os.map(o=>o.value));
+     assert(options.includes(name),vendor+' '+code+' missing country option '+name+'; options='+options.join('|'));
      await page.selectOption('#ari-mv-country',name);
      assert.equal(await page.locator('#ari-mv-results tr').count(),active.filter(j=>j.countries.includes(code)).length,vendor+' '+code);
    }
