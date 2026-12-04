@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:48:21.787377+00:00",
+  "generated_at": "2026-12-04T14:00:11.163054+00:00",
   "jobs": [
     {
       "id": "Meridial:4577598101",
@@ -16024,7 +16024,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16042,7 +16042,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16090,7 +16090,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16108,14 +16108,14 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
       "id": "OneForma:delivery-text-messages",
       "vendor": "OneForma",
       "source_id": "delivery-text-messages",
-      "title": "Delivery Text Messages",
+      "title": "Delivery Text Message Collection",
       "url": "https://www.oneforma.com/projects/delivery-text-messages/",
       "location_raw": "AE, AU, BR, CA, DE, DK, EG, ES, FI, FR, GB, ID, IL, IN, IT, KR, MX, MY, NL, NO, PL, PT, SE, TH, TR, TW, US, VN",
       "countries": [
@@ -16155,7 +16155,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16176,7 +16176,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16226,7 +16226,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16244,7 +16244,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16264,7 +16264,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16300,7 +16300,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16325,7 +16325,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16345,7 +16345,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16369,7 +16369,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16389,7 +16389,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16413,7 +16413,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16433,7 +16433,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16455,7 +16455,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16491,7 +16491,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16509,7 +16509,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16529,7 +16529,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16549,7 +16549,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16569,7 +16569,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16589,7 +16589,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16607,7 +16607,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16629,7 +16629,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16649,7 +16649,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-03T19:06:01.967707+00:00",
+      "last_seen": "2026-12-04T14:00:11.163054+00:00",
       "missed_complete_scans": 0
     },
     {
