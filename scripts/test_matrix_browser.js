@@ -7,6 +7,16 @@ const fs = require('node:fs');
  const jobs=JSON.parse(fs.readFileSync('data/jobs.json','utf8'));
  const summary=JSON.parse(fs.readFileSync('data/summary.json','utf8'));
  const history=JSON.parse(fs.readFileSync('data/history.json','utf8'));
+
+// Verify the real geographic source independently of the synthetic click fixture.
+const geo = JSON.parse(fs.readFileSync('/tmp/matrix-world.geojson','utf8'));
+const names = new Intl.DisplayNames(['en'],{type:'region'});
+const aliases={GB:'United Kingdom',KR:'South Korea',CZ:'Czechia',TW:'Taiwan',RU:'Russia',VN:'Vietnam'};
+const codes=new Set(geo.features.map(f=>f.properties['ISO3166-1-Alpha-2']||f.properties.ISO_A2||f.properties.iso_a2));
+const activeCodes=new Set(jobs.jobs.filter(j=>j.status==='active').flatMap(j=>j.countries));
+const missing=[...activeCodes].filter(c=>!codes.has(c));
+assert.deepEqual(missing,[],'Active country codes missing from world GeoJSON');
+console.log('PASS real GeoJSON coverage:',activeCodes.size,'active country codes');
  // Fixture time follows the dataset so historical regression runs remain reproducible.
  for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
  const page=await browser.newPage({viewport});
