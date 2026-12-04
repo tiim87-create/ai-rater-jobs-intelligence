@@ -17,3 +17,6 @@ jobs:
       - run: python scripts/validate_vacancies.py
       - run: node --check web/job-matrix-v4.js
       - run: node scripts/test_matrix_filters.js
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/test_matrix_browser.js
