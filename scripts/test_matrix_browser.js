@@ -37,6 +37,7 @@ const fs = require('node:fs');
  assert.equal(await page.locator('.leaflet-popup-content strong').innerText(),'United States · '+expected+' listings');
  assert.equal(await page.locator('.leaflet-popup-content a').count(),expected);
  await page.selectOption('#ari-mv-mode','bubbles');
+ await page.locator('.leaflet-popup-content').waitFor({state:'detached'});
  await page.locator('#ari-mv-map .leaflet-overlay-pane path').first().click({force:true});
  await page.locator('.leaflet-popup-content strong').waitFor();
  assert.equal(await page.locator('.leaflet-popup-content a').count(),expected);
