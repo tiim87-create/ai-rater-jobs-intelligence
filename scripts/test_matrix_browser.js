@@ -72,6 +72,19 @@ console.log('PASS real GeoJSON coverage:',activeCodes.size,'active country codes
  assert.equal(await page.locator('.leaflet-popup-content a').count(),spain);
  }
  await page.click('#ari-mv-reset');
+ // Reconcile country filters for every vendor and active ISO code.
+ for(const vendor of Object.keys(summary.sources)){
+   await page.selectOption('#ari-mv-vendor',vendor);
+   const active=jobs.jobs.filter(j=>j.vendor===vendor&&j.status==='active');
+   for(const code of new Set(active.flatMap(j=>j.countries))){
+     const name=aliases[code]||names.of(code);
+     await page.selectOption('#ari-mv-country',name);
+     assert.equal(await page.locator('#ari-mv-results tr').count(),active.filter(j=>j.countries.includes(code)).length,vendor+' '+code);
+   }
+   await page.selectOption('#ari-mv-country','');
+ }
+ console.log('PASS all vendor-country table filters',viewport.width);
+ await page.click('#ari-mv-reset');
  await page.close();
  console.log('PASS browser DOM',viewport.width);
  }
