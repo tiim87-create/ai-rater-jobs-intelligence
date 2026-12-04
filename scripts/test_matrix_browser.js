@@ -15,7 +15,7 @@ const fs = require('node:fs');
  const name=r.request().url().split('/').pop();
  return r.fulfill({json:({'jobs.json':jobs,'summary.json':summary,'history.json':history})[name]||{}});
  });
- await page.route('https://cdn.jsdelivr.net/gh/datasets/geo-countries@master/data/countries.geojson',r=>r.fulfill({json:{type:'FeatureCollection',features:[{type:'Feature',properties:{ADMIN:'United States of America'},geometry:{type:'Polygon',coordinates:[[[-125,25],[-65,25],[-65,49],[-125,49],[-125,25]]]}}]}}));
+ await page.route('https://cdn.jsdelivr.net/gh/datasets/geo-countries@master/data/countries.geojson',r=>r.fulfill({json:{type:'FeatureCollection',features:[{type:'Feature',properties:{ADMIN:'United States of America','ISO3166-1-Alpha-2':'US'},geometry:{type:'Polygon',coordinates:[[[-125,25],[-65,25],[-65,49],[-125,49],[-125,25]]]}},{type:'Feature',properties:{name:'Spain','ISO3166-1-Alpha-2':'ES'},geometry:{type:'Polygon',coordinates:[[[-9,36],[3,36],[3,43],[-9,43],[-9,36]]]}}]}}));
  await page.route('https://*.tile.openstreetmap.org/**',r=>r.abort());
  await page.route('https://unpkg.com/**',r=>r.abort());
  await page.setContent('<section id="ari-multivendor"><select id="ari-mv-vendor"><option value="">All</option></select><select id="ari-mv-country"><option value="">All</option></select><select id="ari-mv-family"><option value="">All</option></select><select id="ari-mv-mode"><option value="heat">Heat</option><option value="bubbles">Bubbles</option></select><button id="ari-mv-reset">Reset</button><div id="ari-mv-map" style="height:440px;width:100%"></div><p id="ari-mv-summary"></p><table><tbody id="ari-mv-results"></tbody></table></section>');
@@ -44,6 +44,17 @@ const fs = require('node:fs');
  await page.locator('#ari-mv-map .leaflet-overlay-pane path').first().click();
  await page.locator('.leaflet-popup-content strong').waitFor();
  assert.equal(await page.locator('.leaflet-popup-content a').count(),expected);
+ await page.selectOption('#ari-mv-country','Spain');
+ await page.locator('.leaflet-popup-content').waitFor({state:'detached'});
+ const spain=jobs.jobs.filter(j=>j.vendor==='TELUS Digital'&&j.status==='active'&&j.countries.includes('ES')).length;
+ assert.equal(await page.locator('#ari-mv-results tr').count(),spain);
+ if(spain){
+ await page.evaluate(()=>window.testMap.setView([40,-3],4,{animate:false}));
+ await page.locator('#ari-mv-map .leaflet-overlay-pane path').first().click();
+ await page.locator('.leaflet-popup-content strong').waitFor();
+ assert.equal(await page.locator('.leaflet-popup-content strong').innerText(),'Spain · '+spain+' listings');
+ assert.equal(await page.locator('.leaflet-popup-content a').count(),spain);
+ }
  await page.click('#ari-mv-reset');
  await page.close();
  console.log('PASS browser DOM',viewport.width);
