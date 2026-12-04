@@ -11,7 +11,7 @@ const fs = require('node:fs');
 // Verify the real geographic source independently of the synthetic click fixture.
 const geo = JSON.parse(fs.readFileSync('/tmp/matrix-world.geojson','utf8'));
 const names = new Intl.DisplayNames(['en'],{type:'region'});
-const aliases={GB:'United Kingdom',KR:'South Korea',CZ:'Czechia',TW:'Taiwan',RU:'Russia',VN:'Vietnam',HK:'Hong Kong'};
+const aliases={GB:'United Kingdom',KR:'South Korea',CZ:'Czechia',TW:'Taiwan',RU:'Russia',VN:'Vietnam',HK:'Hong Kong',PS:'Palestine'};
 const source=fs.readFileSync('web/job-matrix-v4.js','utf8');
 const vm=require('node:vm');
 const start=source.indexOf('function geoCode(p)');
