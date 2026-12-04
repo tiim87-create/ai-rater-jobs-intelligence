@@ -1,0 +1,19 @@
+name: Matrix integrity gate
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/validate_vacancies.py
+      - run: node --check web/job-matrix-v4.js
+      - run: node scripts/test_matrix_filters.js
