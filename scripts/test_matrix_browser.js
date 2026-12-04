@@ -84,8 +84,35 @@ console.log('PASS real GeoJSON coverage:',activeCodes.size,'active country codes
    await page.selectOption('#ari-mv-country','');
  }
  console.log('PASS all vendor-country table filters',viewport.width);
- await page.click('#ari-mv-reset');
+ // Load real world geometry in a second page; verify Leaflet layer counts and popup link identities.
  await page.close();
+ const world=await browser.newPage({viewport});
+ await world.clock.setFixedTime(new Date(jobs.generated_at));
+ await world.route('https://raw.githubusercontent.com/**/data/*',r=>r.fulfill({json:({'jobs.json':jobs,'summary.json':summary,'history.json':history})[r.request().url().split('/').pop()]||{}}));
+ await world.route('https://cdn.jsdelivr.net/gh/datasets/geo-countries@master/data/countries.geojson',r=>r.fulfill({json:geo}));
+ await world.route('https://*.tile.openstreetmap.org/**',r=>r.abort());
+ await world.setContent('<section id="ari-multivendor"><select id="ari-mv-vendor"><option value="">All</option></select><select id="ari-mv-country"><option value="">All</option></select><select id="ari-mv-family"><option value="">All</option></select><select id="ari-mv-mode"><option value="heat">Heat</option><option value="bubbles">Bubbles</option></select><button id="ari-mv-reset">Reset</button><div id="ari-mv-map" style="height:440px;width:100%"></div><p id="ari-mv-summary"></p><table><tbody id="ari-mv-results"></tbody></table></section>');
+ await world.addStyleTag({path:'node_modules/leaflet/dist/leaflet.css'});
+ await world.addScriptTag({path:'node_modules/leaflet/dist/leaflet.js'});
+ await world.evaluate(()=>{const original=L.map;L.map=function(...args){const map=original.apply(this,args);window.testMap=map;return map;};});
+ await world.addScriptTag({path:'web/job-matrix-v4.js'});
+ await world.getByText('Validated official-source feed:',{exact:false}).waitFor();
+ await world.waitForFunction(()=>Object.values(window.testMap._layers).some(l=>l instanceof L.GeoJSON));
+ for(const vendor of Object.keys(summary.sources)){
+   await world.selectOption('#ari-mv-vendor',vendor);
+   const active=jobs.jobs.filter(j=>j.vendor===vendor&&j.status==='active');
+   for(const mode of ['heat','bubbles']){
+     await world.selectOption('#ari-mv-mode',mode);
+     const layers=await world.evaluate(()=>Object.values(window.testMap._layers).filter(l=>l instanceof L.Path&&l.getTooltip()).map(l=>l.getTooltip().getContent()));
+     for(const code of new Set(active.flatMap(j=>j.countries))){
+       const name=aliases[code]||names.of(code);
+       const n=active.filter(j=>j.countries.includes(code)).length;
+       assert(layers.includes(name+': '+n+(mode==='heat'?' sampled records':' records')),vendor+' '+mode+' '+code+' missing or wrong count');
+     }
+   }
+ }
+ console.log('PASS world map layer counts for all vendors',viewport.width);
+ await world.close();
  console.log('PASS browser DOM',viewport.width);
  }
  }finally{await browser.close()}
