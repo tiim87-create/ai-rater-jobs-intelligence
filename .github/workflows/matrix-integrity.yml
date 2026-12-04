@@ -1,0 +1,23 @@
+name: Matrix integrity gate
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/validate_vacancies.py
+      - run: node --check web/job-matrix-v4.js
+      - run: node scripts/test_matrix_filters.js
+      - run: npm install --no-save playwright@1.56.1 leaflet@1.9.4
+      - run: npx playwright install --with-deps chromium
+      - run: curl --fail --retry 3 --location 'https://cdn.jsdelivr.net/gh/datasets/geo-countries@master/data/countries.geojson' -o /tmp/matrix-world.geojson
+      - run: node scripts/test_matrix_browser.js
