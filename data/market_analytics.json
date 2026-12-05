@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-30T00:42:14.862158+00:00",
+  "as_of": "2026-12-05T01:18:22.934565+00:00",
   "latest": {
-    "at": "2026-11-30T00:42:14.862158+00:00",
+    "at": "2026-12-05T01:18:22.934565+00:00",
     "classifier_version": "1.2",
     "complete": true,
     "vendors": {
       "RWS": {
         "source_status": "ok",
-        "source_observed_at": "2026-11-30T00:42:14.862158+00:00",
+        "source_observed_at": "2026-12-05T01:18:22.934565+00:00",
         "fresh_observation": true,
-        "reported_count": 145,
+        "reported_count": 134,
         "listing_ids": [
           "RWS:004da6b2-2601-4a8a-bb9d-6ed265d6f536",
           "RWS:02b5cd1e-7f5b-4120-8abf-eb7a93ea7033",
@@ -18,8 +18,6 @@
           "RWS:048f8c3e-e09f-4b13-81f7-a060584f45f0",
           "RWS:05913cea-a24e-4994-a571-0b242216d767",
           "RWS:05cf5e09-ea7d-461d-b880-3814a7ceac93",
-          "RWS:065c316f-48ae-49fb-beef-37fcd70d66a7",
-          "RWS:08656502-13c0-4cfa-826f-2a2b3976939d",
           "RWS:08b56af2-ee39-4b90-ab7d-5f951c1f77af",
           "RWS:0a1ba562-de05-4bc4-825b-53cf0762abf6",
           "RWS:0ab32a8b-fd9f-4104-8355-c022a9517481",
@@ -32,13 +30,10 @@
           "RWS:175c6939-981a-4229-9cd3-42850c8884af",
           "RWS:18333c4d-fbd7-402e-9fe5-8a7ad1015f4f",
           "RWS:1bf8e680-df63-43cc-84a6-6e62dc39ed01",
-          "RWS:1d37af16-344b-40df-acba-9deafa8f2e64",
           "RWS:1e321ef1-f58c-47bc-827d-dd392cf2671b",
           "RWS:1e4e743c-9de0-49af-8c3f-cd74ac54ff64",
           "RWS:1e4ede55-b1ba-4884-a89d-63bb30676910",
           "RWS:21c6102d-1415-49a7-a43c-04311ca906cd",
-          "RWS:22109a8a-69ae-4296-a053-2828464286aa",
-          "RWS:22345c6a-896f-4cd5-9889-81428ff1c51f",
           "RWS:23099290-241c-4525-95dd-e2651bec838e",
           "RWS:23f8db78-86a3-44b5-86a4-af73039ccc9e",
           "RWS:2830ff5e-78f0-4d46-85f3-a1233db1ef6c",
@@ -61,6 +56,7 @@
           "RWS:4a000f95-f9fc-4a91-aa35-69098258b898",
           "RWS:4a9bbd9d-39ed-47ba-a4c1-6aaccbd87cfa",
           "RWS:4b815ca7-80d3-4c27-87af-53e29ad8a164",
+          "RWS:50106c71-c2ec-46c8-b419-52352184207b",
           "RWS:50373eb2-a64d-4512-be3b-781e57621d32",
           "RWS:5097e203-0402-4c70-88a5-abe5ff881a23",
           "RWS:50c67e95-5d7a-4c90-b7e7-6f7c174f3221",
@@ -68,7 +64,6 @@
           "RWS:530f05a9-3b11-4294-bf86-20dcad8bd4d4",
           "RWS:5f8c12c7-a72c-4c9c-bbb9-557ad98bacf1",
           "RWS:60743e63-e1f5-4403-8fcd-c7f9c4b3f651",
-          "RWS:60fef2b0-65b6-4ab2-8a22-b7e88d81585b",
           "RWS:613a9553-e941-4476-80f1-4dbd00410113",
           "RWS:6443b34b-0822-408c-b715-f0391dc2c1af",
           "RWS:66285c33-663b-40f1-875b-3fd702cd91b7",
@@ -81,13 +76,12 @@
           "RWS:6cf76666-5c7d-42f9-a780-a8aa283790b0",
           "RWS:6e4e9691-244b-493a-9a8b-ceed10f0d5a3",
           "RWS:6f52d194-f4ff-4c34-b7b5-02f8648e4291",
+          "RWS:6f793f72-c1e5-4818-8603-49f7fd0297e3",
           "RWS:6f8b2719-8e7b-4dd7-b4e4-5510da989354",
           "RWS:7172733d-5767-4c31-82ff-19e38556002c",
-          "RWS:71b45d5b-c17f-49f6-b523-9eab28324667",
           "RWS:71e386a7-cc3a-4cc8-b299-1efaa712081b",
           "RWS:726a3bbc-1a36-48a2-84eb-24a43f5af088",
           "RWS:738afd93-b258-4d42-9527-18545c4e39dc",
-          "RWS:7560af27-12eb-42fc-995d-d2baa4fbbdb1",
           "RWS:768d0459-fcde-4fe5-b6e2-2ae2d9f07b56",
           "RWS:7912fb0c-2a12-4e3e-9150-c47096ae5fa0",
           "RWS:7994a962-86ae-42f5-aef7-c5ecb60b2646",
@@ -98,7 +92,6 @@
           "RWS:861865e6-efc9-4d65-ba8d-a2c18454262b",
           "RWS:8636c284-ef55-4336-bc0c-5449e334c175",
           "RWS:877b0066-193d-4256-b678-dfcf9379cef7",
-          "RWS:8b5cfa44-84e8-469a-b4a8-d108fa48ec11",
           "RWS:8ca5eb75-c2ba-4584-b4e1-2053b65401a7",
           "RWS:8cab48f0-ae23-4bd4-864a-ba98744d7a2b",
           "RWS:8e205221-b941-4974-9971-0fa55795cefd",
@@ -114,7 +107,6 @@
           "RWS:adf2ce84-802a-4ab8-aa91-8ea9d8883280",
           "RWS:af968999-dd6a-4133-975d-2921ddc90535",
           "RWS:b02b3567-7c5d-4dc6-a0c8-eac9367f867b",
-          "RWS:b1053c62-4efb-400b-b012-8e8113358b03",
           "RWS:b397670e-8b8e-4cf0-84bf-2b166753b588",
           "RWS:b5ade753-9fd4-487b-8239-d6b3ed70460e",
           "RWS:b7716587-a660-4119-84bc-7d9bcec82544",
@@ -126,14 +118,11 @@
           "RWS:baa16896-baeb-4896-897c-ee1c3b020830",
           "RWS:bc4bc4e6-b7a4-41a7-bf07-de699c96f504",
           "RWS:bef9b9df-9c10-4862-9e7e-6b297c0f3172",
-          "RWS:c2b05963-ec18-44aa-958c-44ad86958d25",
           "RWS:c350c80b-aecc-4d22-9b8b-08289f091528",
           "RWS:c51e2341-822c-4b66-a2dd-646b73dd756a",
           "RWS:c547f713-cc89-4157-9400-7f2dbd54e4c2",
-          "RWS:c5f67828-5e81-444d-90ab-23f78a424299",
           "RWS:c6f4a7fe-986e-4367-8507-fb6c7be831b6",
           "RWS:c8d77692-dc67-4cb7-86f7-8fca806c6682",
-          "RWS:ca1afc03-f250-4251-8ca5-62e8b5030305",
           "RWS:d40a7572-b268-453f-9632-3d21128ef8a6",
           "RWS:d5bcef39-c110-4aae-ad0c-1909e85ddd07",
           "RWS:d70afa3f-68d0-495b-b0b3-d0a2ec891b67",
@@ -159,8 +148,8 @@
           "RWS:f9346cef-6881-4334-ac21-a1ddd3224983"
         ],
         "coverage": "full_board",
-        "active_listings": 145,
-        "retained_active_listings": 145,
+        "active_listings": 134,
+        "retained_active_listings": 134,
         "countries": [
           "AR",
           "AT",
@@ -214,23 +203,23 @@
           "UZ"
         ],
         "country_associations": {
-          "FR": 3,
-          "DE": 3,
+          "FR": 2,
+          "DE": 2,
           "US": 11,
           "BE": 3,
           "CH": 3,
           "BR": 15,
           "ES": 3,
           "MY": 5,
-          "SG": 13,
-          "IN": 12,
+          "SG": 8,
           "UZ": 1,
+          "IN": 10,
           "SI": 1,
           "SA": 3,
           "MA": 1,
           "MX": 3,
           "NL": 4,
-          "IT": 3,
+          "IT": 2,
           "SE": 6,
           "EE": 1,
           "AT": 1,
@@ -238,26 +227,26 @@
           "TH": 2,
           "MT": 1,
           "CA": 6,
+          "AR": 1,
           "PL": 3,
           "NO": 3,
           "TW": 2,
+          "ID": 3,
           "BA": 1,
           "LA": 1,
-          "AU": 2,
           "BD": 1,
           "PH": 2,
-          "ID": 2,
           "DK": 2,
+          "KR": 2,
           "GB": 3,
-          "AR": 1,
           "KW": 1,
           "JP": 2,
-          "KR": 2,
           "IL": 2,
           "UA": 1,
           "IS": 1,
           "NZ": 1,
           "LV": 1,
+          "AU": 1,
           "QA": 1,
           "PT": 1,
           "CZ": 1,
@@ -266,8 +255,8 @@
           "BH": 1
         },
         "market_segments": {
-          "Core AI Rating": 41,
-          "Extended candidate": 101,
+          "Core AI Rating": 39,
+          "Extended candidate": 92,
           "Unresolved": 2,
           "Talent Pool": 1
         },
@@ -318,22 +307,6 @@
             "family": "Speech & Audio",
             "countries": [
               "MY"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:065c316f-48ae-49fb-beef-37fcd70d66a7",
-            "family": "AI Training & Evaluation",
-            "countries": [
-              "SG"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:08656502-13c0-4cfa-826f-2a2b3976939d",
-            "family": "Search Quality Rating",
-            "countries": [
-              "IN"
             ],
             "geography_status": "mapped"
           },
@@ -434,14 +407,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "RWS:1d37af16-344b-40df-acba-9deafa8f2e64",
-            "family": "Search Quality Rating",
-            "countries": [
-              "IN"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "RWS:1e321ef1-f58c-47bc-827d-dd392cf2671b",
             "family": "AI Training & Evaluation",
             "countries": [
@@ -470,22 +435,6 @@
             "family": "Search Quality Rating",
             "countries": [
               "IT"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:22109a8a-69ae-4296-a053-2828464286aa",
-            "family": "AI Training & Evaluation",
-            "countries": [
-              "SG"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:22345c6a-896f-4cd5-9889-81428ff1c51f",
-            "family": "AI Training & Evaluation",
-            "countries": [
-              "DE"
             ],
             "geography_status": "mapped"
           },
@@ -627,6 +576,7 @@
             "id": "RWS:44c7aefa-fcf9-45a7-8154-87a4511af50e",
             "family": "AI Training & Evaluation",
             "countries": [
+              "AR",
               "MX"
             ],
             "geography_status": "mapped"
@@ -658,6 +608,14 @@
             "family": "Data Annotation & Collection",
             "countries": [
               "TW"
+            ],
+            "geography_status": "mapped"
+          },
+          {
+            "id": "RWS:50106c71-c2ec-46c8-b419-52352184207b",
+            "family": "Search Quality Rating",
+            "countries": [
+              "ID"
             ],
             "geography_status": "mapped"
           },
@@ -714,14 +672,6 @@
             "family": "Search Quality Rating",
             "countries": [
               "BE"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:60fef2b0-65b6-4ab2-8a22-b7e88d81585b",
-            "family": "Search Quality Rating",
-            "countries": [
-              "AU"
             ],
             "geography_status": "mapped"
           },
@@ -823,6 +773,14 @@
             "geography_status": "mapped"
           },
           {
+            "id": "RWS:6f793f72-c1e5-4818-8603-49f7fd0297e3",
+            "family": "Search Quality Rating",
+            "countries": [
+              "KR"
+            ],
+            "geography_status": "mapped"
+          },
+          {
             "id": "RWS:6f8b2719-8e7b-4dd7-b4e4-5510da989354",
             "family": "Search Quality Rating",
             "countries": [
@@ -835,14 +793,6 @@
             "family": "Speech & Audio",
             "countries": [
               "GB"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:71b45d5b-c17f-49f6-b523-9eab28324667",
-            "family": "Search Quality Rating",
-            "countries": [
-              "AR"
             ],
             "geography_status": "mapped"
           },
@@ -867,14 +817,6 @@
             "family": "AI Training & Evaluation",
             "countries": [
               "SG"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:7560af27-12eb-42fc-995d-d2baa4fbbdb1",
-            "family": "Data Annotation & Collection",
-            "countries": [
-              "KR"
             ],
             "geography_status": "mapped"
           },
@@ -956,14 +898,6 @@
             "family": "AI Training & Evaluation",
             "countries": [
               "NO"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:8b5cfa44-84e8-469a-b4a8-d108fa48ec11",
-            "family": "Data Annotation & Collection",
-            "countries": [
-              "IT"
             ],
             "geography_status": "mapped"
           },
@@ -1084,14 +1018,6 @@
             "geography_status": "unmapped"
           },
           {
-            "id": "RWS:b1053c62-4efb-400b-b012-8e8113358b03",
-            "family": "AI Training & Evaluation",
-            "countries": [
-              "FR"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "RWS:b397670e-8b8e-4cf0-84bf-2b166753b588",
             "family": "AI Training & Evaluation",
             "countries": [
@@ -1180,14 +1106,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "RWS:c2b05963-ec18-44aa-958c-44ad86958d25",
-            "family": "AI Training & Evaluation",
-            "countries": [
-              "SG"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "RWS:c350c80b-aecc-4d22-9b8b-08289f091528",
             "family": "Search Quality Rating",
             "countries": [
@@ -1212,14 +1130,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "RWS:c5f67828-5e81-444d-90ab-23f78a424299",
-            "family": "AI Training & Evaluation",
-            "countries": [
-              "SG"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "RWS:c6f4a7fe-986e-4367-8507-fb6c7be831b6",
             "family": "AI Training & Evaluation",
             "countries": [
@@ -1232,14 +1142,6 @@
             "family": "AI Training & Evaluation",
             "countries": [
               "BR"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "RWS:ca1afc03-f250-4251-8ca5-62e8b5030305",
-            "family": "AI Training & Evaluation",
-            "countries": [
-              "SG"
             ],
             "geography_status": "mapped"
           },
@@ -1429,7 +1331,7 @@
           "Search Quality Rating": {
             "CH": 3,
             "ES": 1,
-            "IN": 7,
+            "IN": 5,
             "US": 2,
             "MX": 2,
             "NL": 1,
@@ -1437,16 +1339,15 @@
             "IT": 1,
             "AT": 1,
             "BE": 2,
+            "ID": 2,
             "NO": 1,
-            "AU": 1,
-            "PH": 1,
             "TH": 1,
             "MY": 1,
-            "ID": 1,
+            "PH": 1,
             "DE": 1,
             "DK": 1,
             "CA": 2,
-            "AR": 1,
+            "KR": 1,
             "IL": 1,
             "UA": 1,
             "PL": 1,
@@ -1461,16 +1362,17 @@
             "TW": 1
           },
           "AI Training & Evaluation": {
-            "FR": 2,
-            "DE": 2,
+            "FR": 1,
+            "DE": 1,
             "US": 3,
             "BE": 1,
             "BR": 14,
-            "SG": 12,
+            "SG": 7,
             "MY": 2,
             "SE": 3,
             "IN": 3,
             "TH": 1,
+            "AR": 1,
             "MX": 1,
             "CA": 3,
             "IT": 1,
@@ -1516,10 +1418,8 @@
             "RS": 1,
             "PL": 1,
             "TW": 1,
-            "KR": 1,
-            "PH": 1,
             "MY": 1,
-            "IT": 1,
+            "PH": 1,
             "LV": 1,
             "NL": 1
           },
@@ -1528,20 +1428,20 @@
           }
         },
         "project_families": {
-          "Search Quality Rating": 41,
-          "AI Training & Evaluation": 58,
+          "Search Quality Rating": 39,
+          "AI Training & Evaluation": 51,
           "Speech & Audio": 34,
           "Other / Unclassified": 2,
-          "Data Annotation & Collection": 9,
+          "Data Annotation & Collection": 7,
           "Talent Pool": 1
         },
         "events": {}
       },
       "Welo Data": {
         "source_status": "ok",
-        "source_observed_at": "2026-11-30T00:42:14.862158+00:00",
+        "source_observed_at": "2026-12-05T01:18:22.934565+00:00",
         "fresh_observation": true,
-        "reported_count": 477,
+        "reported_count": 472,
         "listing_ids": [
           "Welo Data:006e7509-848e-4467-b334-d2b83a22dbeb",
           "Welo Data:00ac6822-8a23-4cad-8bd9-f92f77db51a0",
@@ -1553,10 +1453,10 @@
           "Welo Data:0332ff0f-2661-4b7f-9ae4-e730b5fb0c33",
           "Welo Data:03e7007d-cb6d-4be7-ba89-46d7ffe82536",
           "Welo Data:0445deb8-0af9-4c57-b2d1-51104e35b94c",
-          "Welo Data:04a4e887-6f2b-444e-9014-bb8ffb86de45",
           "Welo Data:04abe73c-59db-4cae-8e14-211705073533",
           "Welo Data:04b15405-c940-4ad7-9532-08ff20587c99",
           "Welo Data:04eae0ae-3c93-4ca5-ba35-89d7122ff7cb",
+          "Welo Data:053ae621-d55b-4eff-a211-d56c8f4ba536",
           "Welo Data:05ee9513-d7fe-4b20-b179-9ae8b3dc08cb",
           "Welo Data:0628962f-fd19-4bf9-92f0-d067e8115a12",
           "Welo Data:064e157d-51e1-4a6f-9c93-663828368a01",
@@ -1566,6 +1466,7 @@
           "Welo Data:0895dbf0-7987-4e27-9d93-66f9d875e38c",
           "Welo Data:08f1c9a1-ac14-4b46-9404-719f9a724578",
           "Welo Data:0a9bee34-29b8-43b6-9eee-213dccf6f250",
+          "Welo Data:0af1190b-698d-4ae0-8173-17ea7bd937ee",
           "Welo Data:0b0c69d8-223f-4b6c-ace7-c8d69b668780",
           "Welo Data:0bcf689c-b1fd-4cb1-af73-1e4f6688ffa6",
           "Welo Data:0bfce19a-f593-45af-ac16-bd1cbef93952",
@@ -1587,9 +1488,10 @@
           "Welo Data:16eff280-4586-4767-aedc-235217abf2d8",
           "Welo Data:17626ed6-c820-432b-9dba-34f19060326c",
           "Welo Data:176acbe6-5ece-4a8b-baf6-33a4c57db2d7",
-          "Welo Data:17ae5747-d69d-4f94-9b10-921866fe7208",
+          "Welo Data:17f519b0-58ac-4573-b1eb-c989325ab8b2",
           "Welo Data:1846542c-5371-40d3-93eb-153a849bf652",
           "Welo Data:189616d3-70af-4411-8600-cadb2dd105ac",
+          "Welo Data:1968a55f-c048-4cab-9bb4-112cb3340fd2",
           "Welo Data:1b681d64-f6b0-4b63-bd3f-2e82d126e15e",
           "Welo Data:1c6f0ff2-101f-4a14-b394-29f22eeb4e32",
           "Welo Data:1cba9c26-6efc-4377-bf4e-f2d6773c1509",
@@ -1624,6 +1526,7 @@
           "Welo Data:2f64e944-65da-4faa-8fc1-772d90839301",
           "Welo Data:30901371-82fc-47ed-9399-e784ad8cf0fd",
           "Welo Data:31148ca2-4e07-474e-b732-e0d7785925d7",
+          "Welo Data:31586a8b-e796-49d3-861a-0e7283625f4c",
           "Welo Data:31bad8e4-811a-4d38-94ab-81b5238b017b",
           "Welo Data:322e610e-9097-4a6f-bde0-2caed21b1be9",
           "Welo Data:32423991-2b3f-4499-8905-ada86936e4f7",
@@ -1693,6 +1596,7 @@
           "Welo Data:54157634-2cb4-4073-a1e6-4b51f3d411fd",
           "Welo Data:550c61aa-98c1-479d-a817-4e3db4b7783a",
           "Welo Data:551b5cd9-6a08-4593-9d87-1bd9af29eeb5",
+          "Welo Data:5748be55-7731-4f2b-9f3a-6b223e956ba4",
           "Welo Data:5772179f-a6b7-425a-96bf-f94bb0c84004",
           "Welo Data:5777772e-c24b-4bee-9a77-c218d2605039",
           "Welo Data:57c971f9-c1da-4aa6-87f2-23b93a9d097d",
@@ -1714,7 +1618,6 @@
           "Welo Data:5e2758c2-4fe1-4ba8-9c00-764629467c2a",
           "Welo Data:5eb86fe8-b8ca-4df9-a258-8cd2bfe7d42e",
           "Welo Data:5f07322b-20cd-4b88-bca1-145ce60ae7f0",
-          "Welo Data:61134d3b-27bf-4014-b1ec-3dc41791a2bb",
           "Welo Data:612aee03-83e7-41d4-a193-c748e378acf9",
           "Welo Data:622bd924-7c24-42dc-9f31-8a4c54d84138",
           "Welo Data:637ef8c6-009f-4fa5-81e4-d6197902995b",
@@ -1729,8 +1632,6 @@
           "Welo Data:69ab19f5-8f14-4289-ac75-7e2dfd2fed98",
           "Welo Data:6d10f2c0-ad1c-4432-be17-f04175a56367",
           "Welo Data:6d382ac1-ef06-4e38-8862-1b824ba34ff9",
-          "Welo Data:6d867c61-32fe-4cf2-85f1-7c4af0cd97ab",
-          "Welo Data:6da217ad-3c86-41e8-9639-4c40b0b69a93",
           "Welo Data:6e0ac589-3fba-429a-8ce4-5c48a2cf0e2d",
           "Welo Data:6f93cdd1-60c0-4ab2-bfd0-e3a45267152f",
           "Welo Data:705e9c30-137e-4083-91f2-fbde6a2ff64c",
@@ -1756,7 +1657,6 @@
           "Welo Data:7abe521c-55c7-48f9-9eb6-3d10075249d5",
           "Welo Data:7b07afde-d586-4945-9ef8-b41ca36a739b",
           "Welo Data:7b14d503-e5e0-4c1d-ab94-73ea769c8bc4",
-          "Welo Data:7baa892f-1b6c-4b40-913b-91adb958be10",
           "Welo Data:7bb0b5e7-edb8-42f8-8a47-9a5c4f680cbb",
           "Welo Data:7c140e90-bd99-4595-9192-022711714dae",
           "Welo Data:7c4c3bf9-e79c-44af-8d99-cdaf9d3bed29",
@@ -1783,20 +1683,19 @@
           "Welo Data:85827e35-320c-4d45-8300-6f7b1b2561dc",
           "Welo Data:85852818-41c5-40ee-a490-a0f5cebc9572",
           "Welo Data:85e7fb4f-bc12-4b01-b0ba-40ff0e7a69d7",
-          "Welo Data:86127b53-2652-4d4a-9a2a-57c1235e95aa",
           "Welo Data:865407eb-157b-43b2-82a6-9a55a750b776",
           "Welo Data:86a36333-e670-46eb-a81b-bc6feebe29fe",
           "Welo Data:876de2c2-ea50-45f7-81ae-bb1d046fe979",
           "Welo Data:8866235b-02ec-4169-8727-6502e6a28783",
           "Welo Data:88806f02-9476-45f3-afab-ff77491b6b82",
           "Welo Data:88c30fe7-7ef8-43a8-a620-a1f5f3989d7c",
-          "Welo Data:88c55811-aa89-4ba9-8253-8f66e7c6cfe4",
           "Welo Data:88e21e16-b855-45f4-a712-ddedb03e46fd",
           "Welo Data:88fe7330-e32e-4577-9384-9bb85e1a30f1",
           "Welo Data:89050f99-2c6f-4490-a763-9ddc81c19549",
           "Welo Data:8913ad03-6d17-48e7-be8e-4fa1817f0438",
           "Welo Data:892ab28d-cf38-48c0-afd6-f6428f120b9b",
           "Welo Data:894a86a1-28f2-46a1-9787-721f96f4b9bf",
+          "Welo Data:89f4bd78-d121-4e3d-bc40-69b5272cfe96",
           "Welo Data:8a1b20d6-8c8d-4edb-9ef2-a132d8aa8a80",
           "Welo Data:8a8092fe-366b-4933-9fde-9b48df0c78b2",
           "Welo Data:8b4f5f1d-f741-4b47-b6d9-db2a9f5a1071",
@@ -1814,14 +1713,12 @@
           "Welo Data:8f6dbd54-cdd7-4b9a-841c-6d88d58386ca",
           "Welo Data:8f9753cc-c4ea-43cf-bc43-f0d045e8b916",
           "Welo Data:8ff5abff-1b2a-43e8-80e8-a85b68458923",
-          "Welo Data:90004359-7144-415c-88fa-19fd8212998e",
           "Welo Data:90618167-02a5-43bd-a6b8-1906b4748fc0",
           "Welo Data:90aca004-0ae4-421c-8e5b-d4c3d105a7de",
           "Welo Data:90c8ed7a-0bd8-46c0-9d55-2b6504e31f9f",
           "Welo Data:90dc444c-142c-4d1b-97f2-cac3b147812c",
           "Welo Data:90fed057-4a15-4fb6-a098-f044f6d1881f",
           "Welo Data:91247918-40a1-458c-a075-06a65e325023",
-          "Welo Data:913a1dc6-d6e0-4ffd-8f11-ea2c02893b52",
           "Welo Data:92e9560f-6079-4d00-b5df-9cc8dcf3885e",
           "Welo Data:93094a81-c521-4e5a-a4e0-31a95c2c2ed1",
           "Welo Data:93c40e92-1e59-40bc-a044-a42d582e425d",
@@ -1838,21 +1735,20 @@
           "Welo Data:97ed976d-a938-4ebd-9e9a-6e5a287ff307",
           "Welo Data:9802427f-5024-4e8e-ad37-952a73a38eae",
           "Welo Data:98387b6b-72d5-4eb8-93f4-c78b3a321b2d",
+          "Welo Data:98829b85-b649-418f-b634-6ed77e1b090b",
           "Welo Data:994ab8ea-1cc1-4211-91e2-38192ef12fe0",
           "Welo Data:9a2cd446-07d1-4dcc-8004-97fee0168886",
-          "Welo Data:9b4cbd97-b845-4c89-b077-db8aac729c02",
-          "Welo Data:9bfd6140-6294-4c0d-9e83-f66e77313b56",
           "Welo Data:9c91ec15-acac-42fc-8ba0-c5f610556d0d",
           "Welo Data:9cbd2e16-9667-4fed-a7ab-fd9df4e512cc",
           "Welo Data:9d6bb6a0-ecc0-4738-a2e3-eb2c2ba1ae3d",
           "Welo Data:9df97ccf-751c-4d6a-8829-4ab5d9d75a11",
-          "Welo Data:9f0fb317-35af-488c-8df2-b241b8112fea",
           "Welo Data:9fdfb774-6bc5-40bb-a76e-5a306036833e",
           "Welo Data:a00c0d21-a347-40f1-b57a-dd1942956657",
           "Welo Data:a0d8ec0f-0912-4c77-a726-03510ba76b8a",
           "Welo Data:a1234349-670c-421f-94f6-4ebec36d8640",
           "Welo Data:a18c005c-b79b-4fd5-a826-7bc771bcd64e",
           "Welo Data:a2802c2f-6005-448d-a86d-5b5429c6c770",
+          "Welo Data:a3f26a2f-746e-480a-a548-2ec14e013bba",
           "Welo Data:a46af707-c39e-4b0e-9744-5b59e621e085",
           "Welo Data:a4eea322-dd9f-49ef-8b5b-df7620786b91",
           "Welo Data:a4f697b9-33da-4c6e-a139-94424151da32",
@@ -1867,11 +1763,11 @@
           "Welo Data:a78aee97-c92d-4837-b1da-10c361e4d2de",
           "Welo Data:a7b1515b-4ec4-4154-97cf-459423c50709",
           "Welo Data:a808d5c0-b4cc-4a3e-b328-bd3b82576976",
-          "Welo Data:a84abd2f-b1f3-4139-8f7c-a154956c8e6b",
           "Welo Data:a8d8ee01-c5ca-4c95-b5b6-cba8a09bf718",
           "Welo Data:a905b7ef-1a1f-4470-ac7a-26de46b06d08",
           "Welo Data:a9769a71-b9d6-4060-acb4-22cebd4d5190",
           "Welo Data:aa63eeee-a82d-4d4c-ae06-e54084a87a9f",
+          "Welo Data:aa797143-2b44-4220-a169-c742675e4347",
           "Welo Data:aa96d6b3-b2bc-4c72-82f6-1229a2f80a1e",
           "Welo Data:aaae7990-493d-4359-afc5-8e118e8f0d04",
           "Welo Data:ab851bbe-62de-4efc-8485-47a0e85874c1",
@@ -1888,7 +1784,6 @@
           "Welo Data:b1aed103-f8bb-4308-a62d-b2beb7a0df4b",
           "Welo Data:b1e0450f-3f8e-4c0d-8db5-f2e40278f8fa",
           "Welo Data:b26aa765-1a9d-46f7-a899-0354c3ee428d",
-          "Welo Data:b30134ab-ba35-41a9-8348-5803c0fa6508",
           "Welo Data:b426802e-e06a-48a9-94cf-58741da49675",
           "Welo Data:b46837ff-b15c-4a3c-954d-341631d43036",
           "Welo Data:b4bbf6a7-fd2e-45b1-b51f-4337c00190db",
@@ -1902,11 +1797,12 @@
           "Welo Data:b9004a42-2024-4d3a-ba91-3d2b4a1dd06b",
           "Welo Data:b9b69c0c-99df-4df1-97df-a4276f38b3ed",
           "Welo Data:ba355bcf-7089-48b3-8c5e-f2994296f4d9",
-          "Welo Data:bad9cd4b-aa1d-4c4c-bd51-2d025106ce07",
+          "Welo Data:ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
           "Welo Data:bb349da9-dc7d-4b14-bf36-af48feb44063",
           "Welo Data:bba59958-4e56-4e04-a898-36568b89d852",
           "Welo Data:bbd04b5f-9482-49b7-91ae-5aceecadb1c3",
           "Welo Data:bc2206db-7a4a-44bd-9708-15f61bf413f0",
+          "Welo Data:bcb1ab15-414a-4c13-962a-9f58fb43e36d",
           "Welo Data:bd62b741-47cc-4363-9bb5-170253f53187",
           "Welo Data:bd85bc2d-573c-46bf-a78e-4a3899f8ad16",
           "Welo Data:be0383f4-db44-458b-98c4-89129e175ff9",
@@ -1919,7 +1815,6 @@
           "Welo Data:bf40e1c5-c1e6-4f52-9a67-8c1e953bd9b6",
           "Welo Data:bf4e3b3b-f551-462b-ac47-0c700e7a8de1",
           "Welo Data:bf6b00c0-7ed5-45f6-ac16-be9bf9657eb4",
-          "Welo Data:bf9313d5-f0bd-4348-86db-632f92045a1f",
           "Welo Data:bfadf038-9d98-482e-b245-4def1c370253",
           "Welo Data:c0509d1a-f040-429b-bb3d-8d63ab04ca25",
           "Welo Data:c0b8dc85-0abb-4c71-904c-f4d3727af5f6",
@@ -1934,11 +1829,11 @@
           "Welo Data:c49354ff-75f3-4b23-a841-a9051e10cc45",
           "Welo Data:c4be4ad6-47ca-4e8b-a6a9-751565b4c62a",
           "Welo Data:c50c826d-648d-4d40-aa6f-2ca6687f1ccd",
+          "Welo Data:c5c69abd-d960-42d6-ba72-0cba79615418",
           "Welo Data:c690322c-982a-4b4e-9274-17b19c2af626",
           "Welo Data:c6c7037e-3580-465c-81ea-60177901e9cc",
           "Welo Data:c7c13a2a-aeab-49bc-9420-d02eb120fd40",
           "Welo Data:ca34d205-b265-46f5-9a34-aa28a21cc0ab",
-          "Welo Data:ca47b09c-7cab-4842-a3bb-90d85525b946",
           "Welo Data:cafd4b51-61bd-4b57-a6b2-49c8d08c05e2",
           "Welo Data:cc5fb6fa-1d2f-49e0-849c-31b638a6eb9b",
           "Welo Data:ccac5ea0-5fd2-4be1-bcb8-3bddef478b80",
@@ -1956,6 +1851,7 @@
           "Welo Data:d516e5a3-73e2-4e76-bf3d-34305d1033c6",
           "Welo Data:d5c45cb8-87cc-45b0-8ecf-ed32c1a7cf3b",
           "Welo Data:d651df46-8c25-41cd-92ca-3efb5c41dba0",
+          "Welo Data:d6e4ffc9-6247-4e9a-acfa-22c21048e910",
           "Welo Data:d78f3ff9-8d1d-452b-9981-2a6302c46b3b",
           "Welo Data:d8a9c8c8-160f-4205-bd5a-6773cbc77484",
           "Welo Data:d8c909bb-1a87-4571-9900-bfa75fec08f7",
@@ -1996,7 +1892,6 @@
           "Welo Data:ef936426-3c5b-4626-bdf1-1d226c572a1f",
           "Welo Data:efcc8784-2d7a-4ad7-bc54-1d728c53be9f",
           "Welo Data:f056f718-b8b9-4802-b8a1-d0c88b277e70",
-          "Welo Data:f0a8b6f4-01e7-43b3-9c7f-ce3af8347363",
           "Welo Data:f1ac56b8-f313-4292-8e91-d033dfbcc8b5",
           "Welo Data:f1d3a94f-b3c4-47c2-b33b-55253a774375",
           "Welo Data:f2992036-c748-4e78-8e48-97454465bb01",
@@ -2006,13 +1901,13 @@
           "Welo Data:f58de8dd-401c-473b-8464-01d9588eab2e",
           "Welo Data:f61a2a03-d9ad-44b8-9876-bc25f3d9ca71",
           "Welo Data:f6dadecf-e068-4d16-9557-04b7dbc5ca0d",
+          "Welo Data:f74da8e9-f187-421e-ace0-bc542335582c",
           "Welo Data:f88db23d-3e7a-4a2d-baeb-c8c94d407374",
           "Welo Data:f911d0fb-9ae9-41db-9bcb-b93aa9ac4c54",
           "Welo Data:f929a138-49d1-410a-8828-8125e375d0eb",
           "Welo Data:f9446c68-6ec0-4c97-96b6-33a5c5e8b0b6",
           "Welo Data:fa9914ef-4f77-4d27-98db-f26393787a4c",
           "Welo Data:fabbdf47-d94c-4b9b-9280-e08b74252765",
-          "Welo Data:fc18239b-0371-4327-99d4-5ac1b8ad0192",
           "Welo Data:fc4617b2-851d-439b-8cbf-75088dd8e74e",
           "Welo Data:fca0f031-ee2d-48f2-8aa9-f94709a27866",
           "Welo Data:fcd2e9d3-ae47-4357-a7b4-8eb13caeb5e9",
@@ -2022,8 +1917,8 @@
           "Welo Data:ff73fc3c-fbd3-4c55-bd04-59d96ae7edf1"
         ],
         "coverage": "full_board",
-        "active_listings": 477,
-        "retained_active_listings": 477,
+        "active_listings": 472,
+        "retained_active_listings": 472,
         "countries": [
           "AR",
           "AT",
@@ -2093,34 +1988,35 @@
           "ZA"
         ],
         "country_associations": {
-          "CA": 12,
-          "DE": 13,
-          "LV": 3,
+          "CA": 13,
+          "DE": 14,
+          "LV": 2,
           "US": 66,
           "PL": 8,
-          "IN": 64,
+          "IN": 61,
           "MY": 4,
           "DK": 3,
-          "JP": 18,
+          "JP": 17,
           "CN": 3,
-          "IL": 5,
           "MX": 8,
           "ES": 37,
           "NG": 3,
           "GR": 8,
-          "RS": 2,
+          "RS": 3,
           "EG": 3,
+          "BE": 3,
           "IT": 4,
           "BR": 5,
           "SA": 1,
-          "HU": 3,
+          "HU": 2,
           "FR": 11,
+          "NL": 6,
           "FI": 3,
           "CZ": 3,
           "PE": 3,
           "ID": 8,
           "SK": 4,
-          "PH": 8,
+          "PH": 9,
           "GH": 1,
           "PT": 2,
           "SI": 4,
@@ -2128,23 +2024,22 @@
           "TH": 3,
           "AT": 2,
           "KR": 6,
-          "BE": 2,
           "VN": 3,
           "SE": 4,
           "TW": 5,
           "TR": 6,
           "GB": 5,
-          "EE": 5,
+          "IL": 3,
+          "EE": 4,
           "CH": 4,
           "AU": 5,
           "HK": 4,
-          "RO": 4,
+          "RO": 3,
           "MT": 1,
-          "NL": 4,
-          "AR": 6,
+          "AR": 5,
           "LA": 1,
           "PK": 1,
-          "LT": 3,
+          "LT": 2,
           "LK": 1,
           "CO": 2,
           "KE": 1,
@@ -2161,9 +2056,9 @@
           "SG": 1
         },
         "market_segments": {
-          "Extended candidate": 248,
+          "Extended candidate": 237,
           "Core AI Rating": 56,
-          "Unresolved": 172,
+          "Unresolved": 178,
           "Talent Pool": 1
         },
         "geographic_listings": [
@@ -2248,14 +2143,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:04a4e887-6f2b-444e-9014-bb8ffb86de45",
-            "family": "Translation & Localization",
-            "countries": [
-              "IL"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "Welo Data:04abe73c-59db-4cae-8e14-211705073533",
             "family": "Other / Unclassified",
             "countries": [
@@ -2278,6 +2165,12 @@
               "ES"
             ],
             "geography_status": "mapped"
+          },
+          {
+            "id": "Welo Data:053ae621-d55b-4eff-a211-d56c8f4ba536",
+            "family": "Other / Unclassified",
+            "countries": [],
+            "geography_status": "unmapped"
           },
           {
             "id": "Welo Data:05ee9513-d7fe-4b20-b179-9ae8b3dc08cb",
@@ -2348,6 +2241,14 @@
             "family": "AI Training & Evaluation",
             "countries": [],
             "geography_status": "unmapped"
+          },
+          {
+            "id": "Welo Data:0af1190b-698d-4ae0-8173-17ea7bd937ee",
+            "family": "Other / Unclassified",
+            "countries": [
+              "BE"
+            ],
+            "geography_status": "mapped"
           },
           {
             "id": "Welo Data:0b0c69d8-223f-4b6c-ace7-c8d69b668780",
@@ -2508,10 +2409,10 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:17ae5747-d69d-4f94-9b10-921866fe7208",
-            "family": "Translation & Localization",
+            "id": "Welo Data:17f519b0-58ac-4573-b1eb-c989325ab8b2",
+            "family": "Other / Unclassified",
             "countries": [
-              "IN"
+              "NL"
             ],
             "geography_status": "mapped"
           },
@@ -2528,6 +2429,14 @@
             "family": "Translation & Localization",
             "countries": [],
             "geography_status": "unmapped"
+          },
+          {
+            "id": "Welo Data:1968a55f-c048-4cab-9bb4-112cb3340fd2",
+            "family": "Speech & Audio",
+            "countries": [
+              "NL"
+            ],
+            "geography_status": "mapped"
           },
           {
             "id": "Welo Data:1b681d64-f6b0-4b63-bd3f-2e82d126e15e",
@@ -2786,6 +2695,12 @@
               "US"
             ],
             "geography_status": "mapped"
+          },
+          {
+            "id": "Welo Data:31586a8b-e796-49d3-861a-0e7283625f4c",
+            "family": "AI Training & Evaluation",
+            "countries": [],
+            "geography_status": "unmapped"
           },
           {
             "id": "Welo Data:31bad8e4-811a-4d38-94ab-81b5238b017b",
@@ -3320,6 +3235,14 @@
             "geography_status": "unmapped"
           },
           {
+            "id": "Welo Data:5748be55-7731-4f2b-9f3a-6b223e956ba4",
+            "family": "Other / Unclassified",
+            "countries": [
+              "US"
+            ],
+            "geography_status": "mapped"
+          },
+          {
             "id": "Welo Data:5772179f-a6b7-425a-96bf-f94bb0c84004",
             "family": "Other / Unclassified",
             "countries": [
@@ -3484,12 +3407,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:61134d3b-27bf-4014-b1ec-3dc41791a2bb",
-            "family": "AI Training & Evaluation",
-            "countries": [],
-            "geography_status": "unmapped"
-          },
-          {
             "id": "Welo Data:612aee03-83e7-41d4-a193-c748e378acf9",
             "family": "AI Training & Evaluation",
             "countries": [
@@ -3594,22 +3511,6 @@
             "family": "Maps & Local",
             "countries": [
               "AU"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "Welo Data:6d867c61-32fe-4cf2-85f1-7c4af0cd97ab",
-            "family": "Translation & Localization",
-            "countries": [
-              "IN"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "Welo Data:6da217ad-3c86-41e8-9639-4c40b0b69a93",
-            "family": "Translation & Localization",
-            "countries": [
-              "IN"
             ],
             "geography_status": "mapped"
           },
@@ -3814,12 +3715,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:7baa892f-1b6c-4b40-913b-91adb958be10",
-            "family": "AI Training & Evaluation",
-            "countries": [],
-            "geography_status": "unmapped"
-          },
-          {
             "id": "Welo Data:7bb0b5e7-edb8-42f8-8a47-9a5c4f680cbb",
             "family": "Data Annotation & Collection",
             "countries": [],
@@ -4018,14 +3913,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:86127b53-2652-4d4a-9a2a-57c1235e95aa",
-            "family": "Translation & Localization",
-            "countries": [
-              "IL"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "Welo Data:865407eb-157b-43b2-82a6-9a55a750b776",
             "family": "AI Training & Evaluation",
             "countries": [
@@ -4072,12 +3959,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:88c55811-aa89-4ba9-8253-8f66e7c6cfe4",
-            "family": "Translation & Localization",
-            "countries": [],
-            "geography_status": "unmapped"
-          },
-          {
             "id": "Welo Data:88e21e16-b855-45f4-a712-ddedb03e46fd",
             "family": "Other / Unclassified",
             "countries": [
@@ -4118,6 +3999,12 @@
           {
             "id": "Welo Data:894a86a1-28f2-46a1-9787-721f96f4b9bf",
             "family": "Translation & Localization",
+            "countries": [],
+            "geography_status": "unmapped"
+          },
+          {
+            "id": "Welo Data:89f4bd78-d121-4e3d-bc40-69b5272cfe96",
+            "family": "Other / Unclassified",
             "countries": [],
             "geography_status": "unmapped"
           },
@@ -4252,12 +4139,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:90004359-7144-415c-88fa-19fd8212998e",
-            "family": "AI Training & Evaluation",
-            "countries": [],
-            "geography_status": "unmapped"
-          },
-          {
             "id": "Welo Data:90618167-02a5-43bd-a6b8-1906b4748fc0",
             "family": "Translation & Localization",
             "countries": [
@@ -4302,14 +4183,6 @@
             "family": "Other / Unclassified",
             "countries": [],
             "geography_status": "unmapped"
-          },
-          {
-            "id": "Welo Data:913a1dc6-d6e0-4ffd-8f11-ea2c02893b52",
-            "family": "Translation & Localization",
-            "countries": [
-              "LV"
-            ],
-            "geography_status": "mapped"
           },
           {
             "id": "Welo Data:92e9560f-6079-4d00-b5df-9cc8dcf3885e",
@@ -4438,6 +4311,14 @@
             "geography_status": "mapped"
           },
           {
+            "id": "Welo Data:98829b85-b649-418f-b634-6ed77e1b090b",
+            "family": "Other / Unclassified",
+            "countries": [
+              "DE"
+            ],
+            "geography_status": "mapped"
+          },
+          {
             "id": "Welo Data:994ab8ea-1cc1-4211-91e2-38192ef12fe0",
             "family": "Ads Quality Rating",
             "countries": [
@@ -4450,20 +4331,6 @@
             "family": "Other / Unclassified",
             "countries": [
               "ES"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "Welo Data:9b4cbd97-b845-4c89-b077-db8aac729c02",
-            "family": "AI Training & Evaluation",
-            "countries": [],
-            "geography_status": "unmapped"
-          },
-          {
-            "id": "Welo Data:9bfd6140-6294-4c0d-9e83-f66e77313b56",
-            "family": "Other / Unclassified",
-            "countries": [
-              "JP"
             ],
             "geography_status": "mapped"
           },
@@ -4492,14 +4359,6 @@
           {
             "id": "Welo Data:9df97ccf-751c-4d6a-8829-4ab5d9d75a11",
             "family": "Translation & Localization",
-            "countries": [
-              "US"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "Welo Data:9f0fb317-35af-488c-8df2-b241b8112fea",
-            "family": "Other / Unclassified",
             "countries": [
               "US"
             ],
@@ -4548,6 +4407,14 @@
             "family": "Speech & Audio",
             "countries": [
               "ZA"
+            ],
+            "geography_status": "mapped"
+          },
+          {
+            "id": "Welo Data:a3f26a2f-746e-480a-a548-2ec14e013bba",
+            "family": "Translation & Localization",
+            "countries": [
+              "RS"
             ],
             "geography_status": "mapped"
           },
@@ -4662,14 +4529,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:a84abd2f-b1f3-4139-8f7c-a154956c8e6b",
-            "family": "Other / Unclassified",
-            "countries": [
-              "IN"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "Welo Data:a8d8ee01-c5ca-4c95-b5b6-cba8a09bf718",
             "family": "Other / Unclassified",
             "countries": [],
@@ -4698,6 +4557,12 @@
               "IL"
             ],
             "geography_status": "mapped"
+          },
+          {
+            "id": "Welo Data:aa797143-2b44-4220-a169-c742675e4347",
+            "family": "Other / Unclassified",
+            "countries": [],
+            "geography_status": "unmapped"
           },
           {
             "id": "Welo Data:aa96d6b3-b2bc-4c72-82f6-1229a2f80a1e",
@@ -4828,14 +4693,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:b30134ab-ba35-41a9-8348-5803c0fa6508",
-            "family": "Translation & Localization",
-            "countries": [
-              "AR"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "Welo Data:b426802e-e06a-48a9-94cf-58741da49675",
             "family": "AI Training & Evaluation",
             "countries": [
@@ -4938,10 +4795,10 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:bad9cd4b-aa1d-4c4c-bd51-2d025106ce07",
-            "family": "Translation & Localization",
+            "id": "Welo Data:ba3c06b6-2010-46ec-957f-ab6ac2f766b5",
+            "family": "Other / Unclassified",
             "countries": [
-              "HU"
+              "IN"
             ],
             "geography_status": "mapped"
           },
@@ -4974,6 +4831,14 @@
             "family": "Other / Unclassified",
             "countries": [
               "US"
+            ],
+            "geography_status": "mapped"
+          },
+          {
+            "id": "Welo Data:bcb1ab15-414a-4c13-962a-9f58fb43e36d",
+            "family": "Other / Unclassified",
+            "countries": [
+              "CA"
             ],
             "geography_status": "mapped"
           },
@@ -5066,14 +4931,6 @@
             "family": "AI Training & Evaluation",
             "countries": [
               "TR"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "Welo Data:bf9313d5-f0bd-4348-86db-632f92045a1f",
-            "family": "Translation & Localization",
-            "countries": [
-              "RO"
             ],
             "geography_status": "mapped"
           },
@@ -5186,6 +5043,14 @@
             "geography_status": "mapped"
           },
           {
+            "id": "Welo Data:c5c69abd-d960-42d6-ba72-0cba79615418",
+            "family": "Other / Unclassified",
+            "countries": [
+              "PH"
+            ],
+            "geography_status": "mapped"
+          },
+          {
             "id": "Welo Data:c690322c-982a-4b4e-9274-17b19c2af626",
             "family": "AI Training & Evaluation",
             "countries": [
@@ -5214,14 +5079,6 @@
             "family": "Other / Unclassified",
             "countries": [
               "DE"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "Welo Data:ca47b09c-7cab-4842-a3bb-90d85525b946",
-            "family": "Other / Unclassified",
-            "countries": [
-              "US"
             ],
             "geography_status": "mapped"
           },
@@ -5358,6 +5215,14 @@
             "family": "Maps & Local",
             "countries": [
               "HK"
+            ],
+            "geography_status": "mapped"
+          },
+          {
+            "id": "Welo Data:d6e4ffc9-6247-4e9a-acfa-22c21048e910",
+            "family": "Translation & Localization",
+            "countries": [
+              "US"
             ],
             "geography_status": "mapped"
           },
@@ -5676,14 +5541,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "Welo Data:f0a8b6f4-01e7-43b3-9c7f-ce3af8347363",
-            "family": "Other / Unclassified",
-            "countries": [
-              "EE"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "Welo Data:f1ac56b8-f313-4292-8e91-d033dfbcc8b5",
             "family": "Translation & Localization",
             "countries": [
@@ -5756,6 +5613,12 @@
             "geography_status": "mapped"
           },
           {
+            "id": "Welo Data:f74da8e9-f187-421e-ace0-bc542335582c",
+            "family": "Other / Unclassified",
+            "countries": [],
+            "geography_status": "unmapped"
+          },
+          {
             "id": "Welo Data:f88db23d-3e7a-4a2d-baeb-c8c94d407374",
             "family": "Translation & Localization",
             "countries": [
@@ -5800,14 +5663,6 @@
             "family": "Ads Quality Rating",
             "countries": [],
             "geography_status": "unmapped"
-          },
-          {
-            "id": "Welo Data:fc18239b-0371-4327-99d4-5ac1b8ad0192",
-            "family": "Translation & Localization",
-            "countries": [
-              "LT"
-            ],
-            "geography_status": "mapped"
           },
           {
             "id": "Welo Data:fc4617b2-851d-439b-8cbf-75088dd8e74e",
@@ -5873,6 +5728,7 @@
             "IN": 19,
             "DE": 1,
             "FR": 1,
+            "NL": 1,
             "PE": 1,
             "TW": 1,
             "CH": 1,
@@ -5888,9 +5744,8 @@
           },
           "Translation & Localization": {
             "DE": 3,
-            "IN": 9,
+            "IN": 6,
             "CN": 2,
-            "IL": 2,
             "GR": 7,
             "EG": 1,
             "BR": 1,
@@ -5905,15 +5760,12 @@
             "NO": 1,
             "CA": 2,
             "ID": 1,
-            "LV": 1,
-            "US": 3,
+            "US": 4,
+            "RS": 1,
             "GB": 1,
             "CH": 1,
             "FR": 1,
-            "AR": 2,
-            "HU": 1,
-            "RO": 1,
-            "LT": 1,
+            "AR": 1,
             "KR": 1
           },
           "AI Training & Evaluation": {
@@ -5993,12 +5845,14 @@
             "JO": 1
           },
           "Other / Unclassified": {
-            "JP": 11,
+            "JP": 10,
             "MX": 5,
             "ES": 21,
             "IN": 10,
-            "US": 48,
-            "DE": 5,
+            "US": 47,
+            "BE": 1,
+            "DE": 6,
+            "NL": 2,
             "CZ": 2,
             "PE": 2,
             "ID": 2,
@@ -6012,23 +5866,22 @@
             "SE": 2,
             "GB": 2,
             "RO": 2,
-            "NL": 1,
             "BR": 2,
             "KR": 1,
-            "CA": 3,
-            "EE": 3,
+            "CA": 4,
+            "EE": 2,
             "CL": 2,
             "CO": 1,
             "AR": 2,
             "AU": 2,
             "SI": 2,
             "SK": 1,
+            "PH": 2,
             "EG": 1,
             "IS": 1,
             "TW": 1,
             "CH": 1,
-            "SG": 1,
-            "PH": 1
+            "SG": 1
           },
           "Ads Quality Rating": {
             "SK": 2,
@@ -6067,26 +5920,29 @@
           }
         },
         "project_families": {
-          "Speech & Audio": 41,
-          "Translation & Localization": 69,
-          "AI Training & Evaluation": 118,
+          "Speech & Audio": 42,
+          "Translation & Localization": 60,
+          "AI Training & Evaluation": 115,
           "Maps & Local": 19,
           "Data Annotation & Collection": 20,
-          "Other / Unclassified": 172,
+          "Other / Unclassified": 178,
           "Ads Quality Rating": 37,
           "Talent Pool": 1
         },
-        "events": {}
+        "events": {
+          "new": 1,
+          "changed": 1
+        }
       },
       "TELUS Digital": {
         "source_status": "ok",
-        "source_observed_at": "2026-11-27T17:47:10.286315+00:00",
+        "source_observed_at": "2026-12-04T18:10:15.264368+00:00",
         "fresh_observation": false,
-        "reported_count": 79,
+        "reported_count": 73,
         "listing_ids": null,
         "coverage": "telus_ai_community_manual",
-        "active_listings": 79,
-        "retained_active_listings": 79,
+        "active_listings": 73,
+        "retained_active_listings": 73,
         "countries": [
           "AR",
           "AT",
@@ -6123,19 +5979,16 @@
           "TW",
           "TZ",
           "US",
-          "VN",
-          "ZA"
+          "VN"
         ],
         "country_associations": {
           "US": 9,
-          "MX": 4,
+          "MX": 3,
           "ES": 4,
           "BE": 2,
           "IN": 6,
-          "DE": 3,
           "AT": 1,
           "CA": 4,
-          "FR": 2,
           "CH": 2,
           "AU": 3,
           "GB": 2,
@@ -6146,10 +5999,12 @@
           "AR": 1,
           "MY": 1,
           "VN": 1,
-          "ID": 2,
+          "ID": 1,
           "BR": 2,
           "NL": 2,
           "PH": 1,
+          "FR": 1,
+          "DE": 2,
           "KG": 1,
           "PT": 1,
           "HK": 1,
@@ -6161,13 +6016,12 @@
           "NO": 1,
           "CL": 1,
           "TZ": 1,
-          "ZA": 1,
-          "TH": 3,
+          "TH": 2,
           "SV": 1
         },
         "market_segments": {
           "Unresolved": 10,
-          "Core AI Rating": 69
+          "Core AI Rating": 63
         },
         "geographic_listings": [
           {
@@ -6219,14 +6073,6 @@
             "geography_status": "mapped"
           },
           {
-            "id": "TELUS-CAREERS:21405",
-            "family": "Maps & Local",
-            "countries": [
-              "DE"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "TELUS-CAREERS:21406",
             "family": "Maps & Local",
             "countries": [
@@ -6239,14 +6085,6 @@
             "family": "Maps & Local",
             "countries": [
               "CA"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "TELUS-CAREERS:21418",
-            "family": "Maps & Local",
-            "countries": [
-              "FR"
             ],
             "geography_status": "mapped"
           },
@@ -6707,26 +6545,10 @@
             "geography_status": "mapped"
           },
           {
-            "id": "TELUS-CAREERS:ReqEG-948",
-            "family": "Maps & Local",
-            "countries": [
-              "ZA"
-            ],
-            "geography_status": "mapped"
-          },
-          {
             "id": "TELUS-CAREERS:ReqEG-955",
             "family": "Ads Quality Rating",
             "countries": [
               "NL"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "TELUS-CAREERS:ReqEG-957",
-            "family": "Ads Quality Rating",
-            "countries": [
-              "MX"
             ],
             "geography_status": "mapped"
           },
@@ -6751,22 +6573,6 @@
             "family": "Ads Quality Rating",
             "countries": [
               "SV"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "TELUS-CAREERS:ReqEG-982",
-            "family": "Ads Quality Rating",
-            "countries": [
-              "TH"
-            ],
-            "geography_status": "mapped"
-          },
-          {
-            "id": "TELUS-CAREERS:ReqEG-985",
-            "family": "Ads Quality Rating",
-            "countries": [
-              "ID"
             ],
             "geography_status": "mapped"
           },
@@ -6835,10 +6641,8 @@
           },
           "Maps & Local": {
             "US": 1,
-            "DE": 1,
             "AT": 1,
             "CA": 1,
-            "FR": 1,
             "MX": 1,
             "CH": 1,
             "AU": 1,
@@ -6855,7 +6659,6 @@
             "IN": 1,
             "PT": 1,
             "CL": 1,
-            "ZA": 1,
             "TW": 1,
             "TH": 1
           },
@@ -6863,11 +6666,8 @@
             "PH": 1,
             "US": 1,
             "NL": 1,
-            "MX": 1,
             "CA": 1,
             "SV": 1,
-            "TH": 1,
-            "ID": 1,
             "BR": 1
           },
           "Media Search": {
@@ -6894,15 +6694,15 @@
           "Other / Unclassified": 10,
           "Search Quality Rating": 17,
           "Internet Safety": 2,
-          "Maps & Local": 24,
-          "Ads Quality Rating": 9,
+          "Maps & Local": 21,
+          "Ads Quality Rating": 6,
           "Media Search": 17
         },
         "events": null
       },
       "Meridial": {
         "source_status": "ok",
-        "source_observed_at": "2026-11-30T00:42:14.862158+00:00",
+        "source_observed_at": "2026-12-05T01:18:22.934565+00:00",
         "fresh_observation": true,
         "reported_count": 827,
         "listing_ids": [
@@ -14053,22 +13853,21 @@
       },
       "OneForma": {
         "source_status": "ok",
-        "source_observed_at": "2026-11-29T08:15:45.629907+00:00",
+        "source_observed_at": "2026-12-04T14:00:11.163054+00:00",
         "fresh_observation": false,
-        "reported_count": 23,
+        "reported_count": 26,
         "listing_ids": null,
         "coverage": "public_catalog",
-        "active_listings": 23,
-        "retained_active_listings": 23,
+        "active_listings": 26,
+        "retained_active_listings": 26,
         "countries": [
           "AE",
           "AT",
           "AU",
-          "AZ",
           "BE",
-          "BG",
           "BR",
           "CA",
+          "CF",
           "CH",
           "CL",
           "CN",
@@ -14080,14 +13879,11 @@
           "FI",
           "FR",
           "GB",
-          "GR",
           "HK",
-          "HR",
           "ID",
           "IE",
           "IL",
           "IN",
-          "IS",
           "IT",
           "JO",
           "JP",
@@ -14101,87 +13897,71 @@
           "PL",
           "PS",
           "PT",
-          "RO",
-          "RS",
-          "RU",
           "SA",
           "SE",
           "SG",
-          "SI",
-          "SK",
           "SY",
           "TH",
           "TR",
           "TW",
-          "UA",
           "US",
           "UZ",
           "VN",
           "ZA"
         ],
         "country_associations": {
-          "SG": 3,
-          "AE": 5,
-          "TW": 4,
-          "KR": 4,
-          "IE": 1,
-          "MX": 5,
-          "ZA": 1,
-          "AU": 3,
-          "TR": 6,
-          "VN": 3,
-          "JP": 6,
-          "PL": 4,
-          "GB": 3,
-          "IT": 3,
           "NO": 5,
-          "SA": 2,
-          "TH": 4,
+          "CN": 5,
           "NZ": 1,
-          "BE": 2,
-          "CN": 4,
-          "CL": 3,
-          "ES": 4,
-          "DE": 5,
-          "BR": 5,
-          "IN": 6,
-          "HK": 3,
-          "US": 10,
-          "FR": 4,
+          "TH": 4,
+          "TW": 5,
+          "TR": 4,
+          "MX": 6,
+          "SA": 1,
           "CA": 5,
-          "RU": 3,
-          "UA": 1,
-          "IS": 3,
-          "ID": 4,
-          "CZ": 3,
-          "EG": 3,
-          "SY": 1,
-          "JO": 2,
-          "CH": 4,
-          "AT": 2,
-          "LB": 2,
-          "PT": 2,
-          "PS": 2,
-          "NL": 2,
-          "SI": 2,
-          "RS": 2,
-          "MY": 3,
-          "RO": 2,
-          "DK": 3,
-          "FI": 2,
+          "ZA": 2,
+          "US": 9,
+          "KR": 4,
+          "AE": 4,
+          "DE": 3,
+          "GB": 4,
+          "JP": 4,
+          "IN": 6,
+          "AU": 4,
+          "HK": 3,
+          "FR": 3,
+          "PL": 4,
+          "VN": 3,
+          "SG": 2,
+          "ES": 2,
+          "IE": 1,
+          "CL": 2,
+          "BE": 2,
+          "BR": 4,
+          "IT": 2,
           "IL": 2,
+          "ID": 2,
+          "FI": 2,
+          "NL": 1,
+          "MY": 3,
+          "EG": 3,
+          "DK": 3,
           "SE": 2,
-          "HR": 1,
-          "GR": 1,
-          "BG": 1,
-          "SK": 1,
-          "UZ": 1,
-          "AZ": 1
+          "PT": 3,
+          "CH": 3,
+          "SY": 1,
+          "LB": 1,
+          "PS": 1,
+          "AT": 2,
+          "JO": 1,
+          "CZ": 1,
+          "CF": 1,
+          "UZ": 1
         },
         "market_segments": {
-          "Extended candidate": 12,
-          "Core AI Rating": 5,
-          "Unresolved": 6
+          "Extended candidate": 13,
+          "Core AI Rating": 4,
+          "Unresolved": 9
         },
         "geographic_listings": [
           {
@@ -14235,17 +14015,39 @@
           {
             "id": "OneForma:bilingual-translation-quality-rater",
             "family": "Translation & Localization",
+            "countries": [],
+            "geography_status": "global"
+          },
+          {
+            "id": "OneForma:delivery-text-messages",
+            "family": "Other / Unclassified",
             "countries": [
-              "CZ",
+              "AE",
+              "AU",
+              "BR",
+              "CA",
               "DE",
+              "DK",
+              "EG",
               "ES",
+              "FI",
+              "FR",
+              "GB",
               "ID",
+              "IL",
               "IN",
-              "IS",
-              "RU",
+              "IT",
+              "KR",
+              "MX",
+              "MY",
+              "NL",
+              "NO",
+              "PL",
+              "PT",
+              "SE",
               "TH",
               "TR",
-              "UA",
+              "TW",
               "US",
               "VN"
             ],
@@ -14259,12 +14061,6 @@
               "EG"
             ],
             "geography_status": "mapped"
-          },
-          {
-            "id": "OneForma:eris-search-relevance",
-            "family": "Search Quality Rating",
-            "countries": [],
-            "geography_status": "unmapped"
           },
           {
             "id": "OneForma:ht-and-mtpe-adaptation-source-target-language",
@@ -14289,37 +14085,8 @@
           {
             "id": "OneForma:human-translator-and-machine-translation-post-editor",
             "family": "Translation & Localization",
-            "countries": [
-              "AE",
-              "BR",
-              "CA",
-              "CH",
-              "CL",
-              "CN",
-              "CZ",
-              "DE",
-              "EG",
-              "ES",
-              "FR",
-              "ID",
-              "IN",
-              "IS",
-              "IT",
-              "JO",
-              "JP",
-              "LB",
-              "MY",
-              "NL",
-              "PS",
-              "RO",
-              "RS",
-              "RU",
-              "SA",
-              "SI",
-              "TR",
-              "US"
-            ],
-            "geography_status": "mapped"
+            "countries": [],
+            "geography_status": "unmapped"
           },
           {
             "id": "OneForma:indoor-3d-home-capture-study",
@@ -14369,8 +14136,10 @@
           {
             "id": "OneForma:lusophone-translation-portuguese-brazil-chinese-simplified",
             "family": "Translation & Localization",
-            "countries": [],
-            "geography_status": "unmapped"
+            "countries": [
+              "CN"
+            ],
+            "geography_status": "mapped"
           },
           {
             "id": "OneForma:multilingual-ai-response-evaluator-and-prompt-writer",
@@ -14381,6 +14150,14 @@
               "CA",
               "FR",
               "JP"
+            ],
+            "geography_status": "mapped"
+          },
+          {
+            "id": "OneForma:multilingual-audio-caption-annotator",
+            "family": "Other / Unclassified",
+            "countries": [
+              "CN"
             ],
             "geography_status": "mapped"
           },
@@ -14441,40 +14218,8 @@
           {
             "id": "OneForma:paragraph-level-translation-quality-rater",
             "family": "Translation & Localization",
-            "countries": [
-              "AE",
-              "AZ",
-              "BG",
-              "BR",
-              "DE",
-              "DK",
-              "ES",
-              "FI",
-              "FR",
-              "GR",
-              "HR",
-              "ID",
-              "IL",
-              "IN",
-              "IS",
-              "IT",
-              "JP",
-              "KR",
-              "NL",
-              "NO",
-              "PL",
-              "RO",
-              "RS",
-              "RU",
-              "SE",
-              "SG",
-              "SI",
-              "SK",
-              "TR",
-              "US",
-              "UZ"
-            ],
-            "geography_status": "mapped"
+            "countries": [],
+            "geography_status": "global"
           },
           {
             "id": "OneForma:pegasus-search-evaluator-taiwan",
@@ -14487,8 +14232,10 @@
           {
             "id": "OneForma:physician-clinical-reasoning-reviewer-ehr-cases",
             "family": "Other / Unclassified",
-            "countries": [],
-            "geography_status": "unmapped"
+            "countries": [
+              "US"
+            ],
+            "geography_status": "mapped"
           },
           {
             "id": "OneForma:project-sesame",
@@ -14501,197 +14248,193 @@
           {
             "id": "OneForma:pronunciation-assessment-annotator-tamil",
             "family": "Other / Unclassified",
+            "countries": [
+              "IN"
+            ],
+            "geography_status": "mapped"
+          },
+          {
+            "id": "OneForma:salami-interpretation-translation-project",
+            "family": "Translation & Localization",
             "countries": [],
             "geography_status": "unmapped"
           },
           {
+            "id": "OneForma:search-relevance-annotator",
+            "family": "Other / Unclassified",
+            "countries": [
+              "CF",
+              "IN",
+              "ZA"
+            ],
+            "geography_status": "mapped"
+          },
+          {
             "id": "OneForma:uzbek-audio-quality-evaluator-project-echo",
             "family": "Speech & Audio",
-            "countries": [],
-            "geography_status": "unmapped"
+            "countries": [
+              "UZ"
+            ],
+            "geography_status": "mapped"
           }
         ],
         "country_by_project_family": {
           "Translation & Localization": {
-            "RU": 3,
-            "UA": 1,
-            "IS": 3,
-            "IN": 3,
-            "TH": 1,
-            "ID": 3,
-            "CZ": 2,
-            "TR": 3,
-            "ES": 3,
-            "US": 4,
-            "DE": 3,
-            "VN": 1,
-            "EG": 2,
+            "CH": 1,
             "SY": 1,
-            "JO": 2,
-            "CH": 2,
-            "AT": 1,
-            "LB": 2,
-            "BE": 1,
+            "LB": 1,
+            "PS": 1,
+            "US": 1,
             "MX": 1,
             "PT": 1,
-            "CL": 2,
-            "PS": 2,
-            "CA": 2,
-            "NL": 2,
-            "AE": 2,
-            "JP": 2,
-            "SI": 2,
-            "IT": 2,
-            "SA": 1,
-            "RS": 2,
-            "CN": 1,
-            "MY": 1,
-            "BR": 2,
-            "FR": 2,
-            "RO": 2,
-            "FI": 1,
-            "KR": 1,
-            "HR": 1,
-            "GR": 1,
-            "BG": 1,
-            "IL": 1,
-            "PL": 1,
-            "NO": 1,
-            "SK": 1,
-            "DK": 1,
-            "SE": 1,
-            "UZ": 1,
-            "AZ": 1,
-            "SG": 1
+            "CL": 1,
+            "CA": 1,
+            "BE": 1,
+            "AT": 1,
+            "JO": 1,
+            "EG": 1,
+            "CN": 1
           },
           "Media Search": {
-            "SG": 1,
-            "AE": 1,
-            "TW": 1,
-            "KR": 1,
-            "IE": 1,
-            "MX": 1,
-            "ZA": 1,
-            "AU": 1,
-            "TR": 1,
-            "VN": 1,
-            "JP": 1,
-            "PL": 1,
-            "GB": 1,
-            "IT": 1,
             "NO": 1,
-            "SA": 1,
-            "TH": 1,
-            "NZ": 1,
-            "BE": 1,
             "CN": 1,
-            "CL": 1,
-            "ES": 1,
-            "DE": 1,
-            "BR": 1,
-            "IN": 1,
-            "HK": 1,
+            "NZ": 1,
+            "TH": 1,
+            "TW": 1,
+            "TR": 1,
+            "MX": 1,
+            "SA": 1,
+            "CA": 1,
+            "ZA": 1,
             "US": 1,
+            "KR": 1,
+            "AE": 1,
+            "DE": 1,
+            "GB": 1,
+            "JP": 1,
+            "IN": 1,
+            "AU": 1,
+            "HK": 1,
             "FR": 1,
-            "CA": 1
+            "PL": 1,
+            "VN": 1,
+            "SG": 1,
+            "ES": 1,
+            "IE": 1,
+            "CL": 1,
+            "BE": 1,
+            "BR": 1,
+            "IT": 1
+          },
+          "Other / Unclassified": {
+            "NO": 2,
+            "IL": 2,
+            "ID": 2,
+            "TH": 2,
+            "TW": 2,
+            "TR": 2,
+            "MX": 2,
+            "CA": 2,
+            "FI": 2,
+            "NL": 1,
+            "US": 4,
+            "KR": 2,
+            "DE": 1,
+            "AE": 1,
+            "MY": 2,
+            "EG": 1,
+            "GB": 1,
+            "DK": 2,
+            "IN": 4,
+            "SE": 2,
+            "AU": 2,
+            "FR": 1,
+            "PL": 2,
+            "VN": 2,
+            "ES": 1,
+            "PT": 2,
+            "BR": 2,
+            "IT": 1,
+            "CN": 1,
+            "CH": 1,
+            "HK": 1,
+            "AT": 1,
+            "ZA": 1,
+            "CF": 1
           },
           "Data Annotation & Collection": {
             "EG": 1,
             "AE": 1,
             "IN": 1,
+            "DE": 1,
             "JP": 1,
-            "US": 1,
-            "DE": 1
-          },
-          "Search Quality Rating": {
-            "GB": 1,
-            "NO": 1,
-            "KR": 1,
-            "CN": 1,
-            "MX": 1,
-            "US": 1,
-            "TW": 1
-          },
-          "Other / Unclassified": {
-            "US": 2,
-            "CH": 1,
-            "AT": 1,
-            "AU": 1,
-            "HK": 1,
-            "CA": 1,
-            "PL": 1,
-            "FI": 1,
-            "TW": 1,
-            "NO": 1,
-            "IL": 1,
-            "KR": 1,
-            "BR": 1,
-            "IN": 1,
-            "TH": 1,
-            "ID": 1,
-            "TR": 1,
-            "MX": 1,
-            "PT": 1,
-            "SE": 1,
-            "VN": 1,
-            "DK": 1,
-            "MY": 1
+            "US": 1
           },
           "Maps & Local": {
-            "JP": 1,
-            "PL": 1,
-            "GB": 1,
-            "SG": 1,
             "NO": 1,
-            "TW": 1,
-            "BR": 1,
-            "CH": 1,
-            "TH": 1,
-            "CN": 1,
             "CZ": 1,
-            "HK": 1,
-            "MX": 1,
-            "TR": 1,
-            "US": 1,
+            "JP": 1,
             "DK": 1,
-            "MY": 1
+            "CH": 1,
+            "CN": 1,
+            "HK": 1,
+            "TH": 1,
+            "TR": 1,
+            "MX": 1,
+            "TW": 1,
+            "US": 1,
+            "MY": 1,
+            "GB": 1,
+            "BR": 1,
+            "PL": 1,
+            "SG": 1
+          },
+          "Search Quality Rating": {
+            "NO": 1,
+            "CN": 1,
+            "US": 1,
+            "MX": 1,
+            "KR": 1,
+            "GB": 1,
+            "TW": 1
           },
           "AI Training & Evaluation": {
             "JP": 1,
-            "AE": 1,
             "AU": 1,
             "FR": 1,
+            "AE": 1,
             "CA": 1
           },
-          "Speech & Audio": {}
+          "Speech & Audio": {
+            "UZ": 1
+          }
         },
         "project_families": {
-          "Translation & Localization": 7,
+          "Translation & Localization": 8,
           "Media Search": 1,
+          "Other / Unclassified": 9,
           "Data Annotation & Collection": 3,
-          "Search Quality Rating": 3,
-          "Other / Unclassified": 6,
           "Maps & Local": 1,
+          "Search Quality Rating": 2,
           "AI Training & Evaluation": 1,
           "Speech & Audio": 1
         },
         "events": null
       }
     },
-    "observed_active_listings": 1551,
+    "observed_active_listings": 1532,
     "observed_countries": [
       "AE",
       "AR",
       "AT",
       "AU",
-      "AZ",
       "BA",
       "BD",
       "BE",
-      "BG",
       "BH",
       "BR",
       "CA",
+      "CF",
       "CH",
       "CL",
       "CM",
@@ -14709,7 +14452,6 @@
       "GH",
       "GR",
       "HK",
-      "HR",
       "HU",
       "ID",
       "IE",
@@ -14748,7 +14490,6 @@
       "QA",
       "RO",
       "RS",
-      "RU",
       "SA",
       "SE",
       "SG",
@@ -14768,32 +14509,32 @@
     ],
     "provenance": {
       "kind": "historical_git",
-      "commit": "216fa4cfd6723785958bc32d3625bc4fa5473094"
+      "commit": "be91e794396b56e5342d6c0bacc719ea865689bf"
     },
     "legacy_event_semantics": false
   },
   "weekly_window": {
-    "start_exclusive": "2026-11-23T00:42:14.862158+00:00",
-    "end_inclusive": "2026-11-30T00:42:14.862158+00:00"
+    "start_exclusive": "2026-11-28T01:18:22.934565+00:00",
+    "end_inclusive": "2026-12-05T01:18:22.934565+00:00"
   },
   "weekly_pulse": {
     "RWS": {
-      "verified_scans": 8,
-      "observed_scans": 8,
+      "verified_scans": 16,
+      "observed_scans": 16,
       "status": "observed",
       "events": {
-        "new": 1,
-        "archived": 5,
+        "new": 0,
+        "archived": 16,
         "reopened": 0
       }
     },
     "Welo Data": {
-      "verified_scans": 8,
-      "observed_scans": 8,
+      "verified_scans": 16,
+      "observed_scans": 16,
       "status": "observed",
       "events": {
-        "new": 26,
-        "archived": 17,
+        "new": 15,
+        "archived": 37,
         "reopened": 0
       }
     },
@@ -14808,8 +14549,8 @@
       }
     },
     "Meridial": {
-      "verified_scans": 8,
-      "observed_scans": 8,
+      "verified_scans": 16,
+      "observed_scans": 16,
       "status": "observed",
       "events": {
         "new": 0,
@@ -14818,8 +14559,8 @@
       }
     },
     "OneForma": {
-      "verified_scans": 1,
-      "observed_scans": 1,
+      "verified_scans": 6,
+      "observed_scans": 6,
       "status": "insufficient_history",
       "events": null
     }
@@ -15455,6 +15196,270 @@
       "vendors": {
         "RWS": 145,
         "Welo Data": 477,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-11-30T14:53:56.903647+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 139,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-11-30T15:43:04.582214+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": 476,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-11-30T16:09:51.501810+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-11-30T19:40:16.504933+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 139,
+        "Welo Data": 477,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-01T22:14:13.268090+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 137,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-01T22:49:30.528368+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": 467,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-01T23:07:59.515976+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-02T03:25:59.218120+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 137,
+        "Welo Data": 467,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-03T03:26:56.302854+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 137,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-03T03:58:27.335742+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": 470,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-03T04:18:04.994542+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-03T08:07:42.562989+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 137,
+        "Welo Data": 471,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-03T18:50:53.148505+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": 26
+      }
+    },
+    {
+      "at": "2026-12-03T18:55:33.947865+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": 26
+      }
+    },
+    {
+      "at": "2026-12-03T18:59:29.404806+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": 26
+      }
+    },
+    {
+      "at": "2026-12-03T19:02:45.462904+00:00",
+      "complete": false,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-03T19:06:01.967707+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": 26
+      }
+    },
+    {
+      "at": "2026-12-04T04:58:03.960217+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 135,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-04T05:21:14.522587+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": 472,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-04T05:33:31.785519+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-04T09:48:21.787377+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 135,
+        "Welo Data": 473,
+        "TELUS Digital": null,
+        "Meridial": 827,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-04T14:00:11.163054+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": null,
+        "Meridial": null,
+        "OneForma": 26
+      }
+    },
+    {
+      "at": "2026-12-04T18:10:15.264368+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": null,
+        "Welo Data": null,
+        "TELUS Digital": 73,
+        "Meridial": null,
+        "OneForma": null
+      }
+    },
+    {
+      "at": "2026-12-05T01:18:22.934565+00:00",
+      "complete": true,
+      "vendors": {
+        "RWS": 134,
+        "Welo Data": 472,
         "TELUS Digital": null,
         "Meridial": 827,
         "OneForma": null
