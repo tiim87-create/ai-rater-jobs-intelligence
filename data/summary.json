@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:40:42.266562+00:00",
+  "generated_at": "2026-12-07T15:40:49.536394+00:00",
   "sources": {
     "RWS": {
       "status": "ok",
@@ -9,9 +9,9 @@
     },
     "Welo Data": {
       "status": "ok",
-      "count": 472,
+      "count": 474,
       "coverage": "full_board",
-      "last_successful_at": "2026-12-07T00:34:39.682383+00:00"
+      "last_successful_at": "2026-12-07T15:40:49.536394+00:00"
     },
     "TELUS Digital": {
       "status": "ok",
