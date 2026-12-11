@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:23:49.188613+00:00",
+  "generated_at": "2026-12-11T21:54:23.199176+00:00",
   "jobs": [
     {
       "id": "Meridial:4577598101",
@@ -16024,7 +16024,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16042,7 +16042,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16090,7 +16090,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16108,7 +16108,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16155,7 +16155,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16176,7 +16176,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16226,7 +16226,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16244,7 +16244,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16264,7 +16264,25 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "OneForma:kite-multilingual-dubbing-evaluation",
+      "vendor": "OneForma",
+      "source_id": "kite-multilingual-dubbing-evaluation",
+      "title": "[Kite] Multilingual Dubbing Evaluation",
+      "url": "https://www.oneforma.com/projects/kite-multilingual-dubbing-evaluation/",
+      "location_raw": "Global",
+      "countries": [],
+      "country": "Global",
+      "geography_status": "global",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "first_seen": "2026-12-11T21:54:23.199176+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16300,7 +16318,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16325,7 +16343,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16345,7 +16363,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16369,7 +16387,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16389,7 +16407,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16413,7 +16431,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16433,7 +16451,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16455,7 +16473,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16491,7 +16509,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16509,7 +16527,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16529,7 +16547,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16549,7 +16567,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16569,7 +16587,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16589,7 +16607,37 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "OneForma:remote-linguist-ai-safety-review-and-post-editing",
+      "vendor": "OneForma",
+      "source_id": "remote-linguist-ai-safety-review-and-post-editing",
+      "title": "Remote Linguist – AI Safety Review and Post-Editing",
+      "url": "https://www.oneforma.com/projects/remote-linguist-ai-safety-review-and-post-editing/",
+      "location_raw": "BG, DK, EE, FI, HR, HU, IS, LT, LV, NO, SI",
+      "countries": [
+        "BG",
+        "DK",
+        "EE",
+        "FI",
+        "HR",
+        "HU",
+        "IS",
+        "LT",
+        "LV",
+        "NO",
+        "SI"
+      ],
+      "country": "BG, DK, EE, FI, HR, HU, IS, LT, LV, NO, SI",
+      "geography_status": "mapped",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "first_seen": "2026-12-11T21:54:23.199176+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16607,7 +16655,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16629,7 +16677,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16649,7 +16697,7 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-04T14:00:11.163054+00:00",
+      "last_seen": "2026-12-11T21:54:23.199176+00:00",
       "missed_complete_scans": 0
     },
     {
