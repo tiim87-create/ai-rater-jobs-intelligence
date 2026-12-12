@@ -834,9 +834,9 @@
               "PT": 1,
               "NO": 1,
               "AU": 1,
-              "TH": 1,
-              "MY": 1,
               "PH": 1,
+              "MY": 1,
+              "TH": 1,
               "DE": 1,
               "DK": 1,
               "KR": 1,
@@ -911,8 +911,8 @@
               "PL": 1,
               "TW": 1,
               "KR": 1,
-              "MY": 1,
               "PH": 1,
+              "MY": 1,
               "IT": 1,
               "LV": 1,
               "NL": 1
@@ -2045,10 +2045,10 @@
           "observed_at": "2026-11-27T18:03:55.043025+00:00",
           "coverage": "full_board",
           "countries": {
-            "FR": 3,
             "DE": 3,
-            "US": 9,
             "BE": 3,
+            "US": 9,
+            "FR": 3,
             "CH": 3,
             "BR": 15,
             "ES": 3,
@@ -2076,8 +2076,8 @@
             "LA": 1,
             "AU": 2,
             "BD": 1,
-            "ID": 2,
             "PH": 2,
+            "ID": 2,
             "DK": 2,
             "GB": 3,
             "KW": 1,
@@ -2109,10 +2109,10 @@
               "BE": 2,
               "NO": 1,
               "AU": 1,
-              "ID": 1,
-              "TH": 1,
-              "MY": 1,
               "PH": 1,
+              "ID": 1,
+              "MY": 1,
+              "TH": 1,
               "DE": 1,
               "DK": 1,
               "CA": 2,
@@ -2130,10 +2130,10 @@
               "TW": 1
             },
             "AI Training & Evaluation": {
-              "FR": 2,
               "DE": 2,
-              "US": 3,
               "BE": 1,
+              "US": 3,
+              "FR": 2,
               "BR": 14,
               "SG": 12,
               "MY": 2,
@@ -2186,8 +2186,8 @@
               "PL": 1,
               "TW": 1,
               "KR": 1,
-              "MY": 1,
               "PH": 1,
+              "MY": 1,
               "IT": 1,
               "LV": 1,
               "NL": 1
@@ -2964,10 +2964,10 @@
           "observed_at": "2026-12-04T09:48:21.787377+00:00",
           "coverage": "full_board",
           "countries": {
-            "FR": 2,
             "DE": 2,
-            "US": 11,
             "BE": 3,
+            "US": 11,
+            "FR": 2,
             "CH": 3,
             "BR": 15,
             "ES": 3,
@@ -3029,9 +3029,9 @@
               "BE": 2,
               "ID": 2,
               "NO": 1,
-              "TH": 1,
-              "MY": 1,
               "PH": 1,
+              "MY": 1,
+              "TH": 1,
               "DE": 1,
               "DK": 1,
               "CA": 2,
@@ -3050,10 +3050,10 @@
               "TW": 1
             },
             "AI Training & Evaluation": {
-              "FR": 1,
               "DE": 1,
-              "US": 3,
               "BE": 1,
+              "US": 3,
+              "FR": 1,
               "BR": 14,
               "SG": 7,
               "MY": 2,
@@ -3106,8 +3106,8 @@
               "RS": 1,
               "PL": 1,
               "TW": 1,
-              "MY": 1,
               "PH": 1,
+              "MY": 1,
               "LV": 1,
               "NL": 1
             },
@@ -3876,135 +3876,135 @@
           "observed_at": "2026-12-04T14:00:11.163054+00:00",
           "coverage": "public_catalog",
           "countries": {
-            "NO": 5,
-            "CN": 5,
-            "NZ": 1,
-            "TH": 4,
-            "TW": 5,
-            "TR": 4,
-            "MX": 6,
-            "SA": 1,
-            "CA": 5,
-            "ZA": 2,
-            "US": 9,
-            "KR": 4,
-            "AE": 4,
-            "DE": 3,
-            "GB": 4,
-            "JP": 4,
-            "IN": 6,
-            "AU": 4,
-            "HK": 3,
-            "FR": 3,
-            "PL": 4,
-            "VN": 3,
-            "SG": 2,
             "ES": 2,
-            "IE": 1,
+            "NZ": 1,
+            "FR": 3,
+            "TW": 5,
             "CL": 2,
+            "CN": 5,
+            "ZA": 2,
+            "JP": 4,
+            "IE": 1,
+            "NO": 5,
+            "SA": 1,
             "BE": 2,
-            "BR": 4,
+            "MX": 6,
+            "VN": 3,
+            "GB": 4,
+            "TH": 4,
+            "KR": 4,
+            "AU": 4,
+            "PL": 4,
             "IT": 2,
-            "IL": 2,
-            "ID": 2,
-            "FI": 2,
-            "NL": 1,
-            "MY": 3,
-            "EG": 3,
+            "US": 9,
+            "CA": 5,
+            "HK": 3,
+            "SG": 2,
+            "DE": 3,
+            "TR": 4,
+            "BR": 4,
+            "AE": 4,
+            "IN": 6,
             "DK": 3,
+            "EG": 3,
             "SE": 2,
+            "ID": 2,
+            "IL": 2,
+            "NL": 1,
             "PT": 3,
-            "CH": 3,
-            "SY": 1,
-            "LB": 1,
-            "PS": 1,
+            "FI": 2,
+            "MY": 3,
             "AT": 2,
+            "SY": 1,
+            "CH": 3,
             "JO": 1,
+            "PS": 1,
+            "LB": 1,
             "CZ": 1,
             "CF": 1,
             "UZ": 1
           },
           "families": {
             "Translation & Localization": {
-              "CH": 1,
-              "SY": 1,
-              "LB": 1,
-              "PS": 1,
-              "US": 1,
-              "MX": 1,
-              "PT": 1,
-              "CL": 1,
-              "CA": 1,
-              "BE": 1,
               "AT": 1,
-              "JO": 1,
               "EG": 1,
+              "SY": 1,
+              "BE": 1,
+              "US": 1,
+              "CH": 1,
+              "MX": 1,
+              "CA": 1,
+              "CL": 1,
+              "PT": 1,
+              "JO": 1,
+              "PS": 1,
+              "LB": 1,
               "CN": 1
             },
             "Media Search": {
-              "NO": 1,
-              "CN": 1,
-              "NZ": 1,
-              "TH": 1,
-              "TW": 1,
-              "TR": 1,
-              "MX": 1,
-              "SA": 1,
-              "CA": 1,
-              "ZA": 1,
-              "US": 1,
-              "KR": 1,
-              "AE": 1,
-              "DE": 1,
-              "GB": 1,
-              "JP": 1,
-              "IN": 1,
-              "AU": 1,
-              "HK": 1,
-              "FR": 1,
-              "PL": 1,
-              "VN": 1,
-              "SG": 1,
               "ES": 1,
-              "IE": 1,
+              "NZ": 1,
+              "FR": 1,
+              "TW": 1,
               "CL": 1,
+              "CN": 1,
+              "ZA": 1,
+              "JP": 1,
+              "IE": 1,
+              "NO": 1,
+              "SA": 1,
               "BE": 1,
+              "MX": 1,
+              "VN": 1,
+              "GB": 1,
+              "TH": 1,
+              "KR": 1,
+              "AU": 1,
+              "PL": 1,
+              "IT": 1,
+              "US": 1,
+              "CA": 1,
+              "HK": 1,
+              "SG": 1,
+              "DE": 1,
+              "TR": 1,
               "BR": 1,
-              "IT": 1
+              "AE": 1,
+              "IN": 1
             },
             "Other / Unclassified": {
+              "ES": 1,
+              "DK": 2,
+              "EG": 1,
+              "FR": 1,
+              "TW": 2,
               "NO": 2,
-              "IL": 2,
+              "MX": 2,
+              "VN": 2,
+              "GB": 1,
+              "SE": 2,
               "ID": 2,
               "TH": 2,
-              "TW": 2,
-              "TR": 2,
-              "MX": 2,
-              "CA": 2,
-              "FI": 2,
-              "NL": 1,
-              "US": 4,
+              "IL": 2,
               "KR": 2,
+              "AU": 2,
+              "NL": 1,
+              "PL": 2,
+              "IT": 1,
+              "US": 4,
+              "CA": 2,
               "DE": 1,
+              "TR": 2,
+              "BR": 2,
+              "PT": 2,
+              "FI": 2,
               "AE": 1,
               "MY": 2,
-              "EG": 1,
-              "GB": 1,
-              "DK": 2,
               "IN": 4,
-              "SE": 2,
-              "AU": 2,
-              "FR": 1,
-              "PL": 2,
-              "VN": 2,
-              "ES": 1,
-              "PT": 2,
-              "BR": 2,
-              "IT": 1,
               "CN": 1,
+              "AT": 1,
               "CH": 1,
               "HK": 1,
-              "AT": 1,
               "ZA": 1,
               "CF": 1
             },
@@ -4017,39 +4017,39 @@
               "US": 1
             },
             "Maps & Local": {
-              "NO": 1,
-              "CZ": 1,
               "JP": 1,
               "DK": 1,
-              "CH": 1,
-              "CN": 1,
-              "HK": 1,
-              "TH": 1,
-              "TR": 1,
-              "MX": 1,
-              "TW": 1,
-              "US": 1,
               "MY": 1,
-              "GB": 1,
-              "BR": 1,
+              "NO": 1,
+              "SG": 1,
               "PL": 1,
-              "SG": 1
+              "US": 1,
+              "CH": 1,
+              "MX": 1,
+              "CZ": 1,
+              "TR": 1,
+              "TW": 1,
+              "GB": 1,
+              "CN": 1,
+              "BR": 1,
+              "HK": 1,
+              "TH": 1
             },
             "Search Quality Rating": {
+              "KR": 1,
               "NO": 1,
-              "CN": 1,
               "US": 1,
               "MX": 1,
-              "KR": 1,
               "GB": 1,
+              "CN": 1,
               "TW": 1
             },
             "AI Training & Evaluation": {
               "JP": 1,
               "AU": 1,
               "FR": 1,
-              "AE": 1,
-              "CA": 1
+              "CA": 1,
+              "AE": 1
             },
             "Speech & Audio": {
               "UZ": 1
@@ -4057,32 +4057,32 @@
           },
           "regions_by_family": {
             "Translation & Localization": {
+              "Europe": 1,
+              "North America": 1,
               "Middle East & North Africa": 1,
               "Latin America & Caribbean": 1,
-              "North America": 1,
-              "Europe": 1,
               "East Asia": 1
             },
             "Media Search": {
+              "Southeast Asia": 1,
+              "Europe": 1,
+              "East Asia": 1,
+              "Oceania": 1,
+              "Sub-Saharan Africa": 1,
               "North America": 1,
               "Latin America & Caribbean": 1,
-              "Sub-Saharan Africa": 1,
-              "Southeast Asia": 1,
               "Middle East & North Africa": 1,
-              "East Asia": 1,
-              "South Asia": 1,
-              "Oceania": 1,
-              "Europe": 1
+              "South Asia": 1
             },
             "Other / Unclassified": {
+              "Europe": 3,
+              "Southeast Asia": 2,
+              "East Asia": 4,
+              "Oceania": 2,
               "North America": 5,
               "Latin America & Caribbean": 2,
-              "East Asia": 4,
-              "Southeast Asia": 2,
               "Middle East & North Africa": 2,
               "South Asia": 4,
-              "Oceania": 2,
-              "Europe": 3,
               "Sub-Saharan Africa": 1
             },
             "Data Annotation & Collection": {
@@ -4093,25 +4093,25 @@
               "North America": 1
             },
             "Maps & Local": {
+              "Europe": 1,
+              "Southeast Asia": 1,
+              "East Asia": 1,
               "North America": 1,
               "Latin America & Caribbean": 1,
-              "East Asia": 1,
-              "Southeast Asia": 1,
-              "Middle East & North Africa": 1,
-              "Europe": 1
+              "Middle East & North Africa": 1
             },
             "Search Quality Rating": {
+              "Europe": 1,
               "East Asia": 2,
-              "Latin America & Caribbean": 1,
               "North America": 1,
-              "Europe": 1
+              "Latin America & Caribbean": 1
             },
             "AI Training & Evaluation": {
-              "North America": 1,
+              "Europe": 1,
               "East Asia": 1,
-              "Middle East & North Africa": 1,
               "Oceania": 1,
-              "Europe": 1
+              "North America": 1,
+              "Middle East & North Africa": 1
             },
             "Speech & Audio": {
               "Central Asia": 1
@@ -4398,6 +4398,1246 @@
             }
           }
         }
+      }
+    },
+    {
+      "week": "2026-W50",
+      "date": "2026-12-11",
+      "vendors": {
+        "RWS": {
+          "observed_at": "2026-12-11T23:52:30.823425+00:00",
+          "coverage": "full_board",
+          "countries": {
+            "DE": 2,
+            "BE": 3,
+            "US": 6,
+            "FR": 2,
+            "CH": 3,
+            "BR": 15,
+            "ES": 3,
+            "IN": 13,
+            "SG": 9,
+            "MY": 5,
+            "UZ": 1,
+            "SI": 1,
+            "SA": 4,
+            "MX": 3,
+            "NL": 4,
+            "IT": 2,
+            "SE": 6,
+            "EE": 1,
+            "ID": 3,
+            "AT": 1,
+            "RS": 1,
+            "TH": 2,
+            "MT": 1,
+            "AR": 2,
+            "PL": 3,
+            "NO": 3,
+            "TW": 2,
+            "BA": 1,
+            "LA": 1,
+            "CA": 5,
+            "AU": 1,
+            "BD": 1,
+            "PH": 2,
+            "DK": 2,
+            "KR": 2,
+            "JP": 2,
+            "VN": 1,
+            "IL": 2,
+            "JO": 1,
+            "UA": 1,
+            "IS": 1,
+            "NZ": 1,
+            "LV": 1,
+            "MA": 2,
+            "PT": 1,
+            "CZ": 1,
+            "HK": 1,
+            "IE": 1
+          },
+          "families": {
+            "Search Quality Rating": {
+              "CH": 3,
+              "ES": 1,
+              "IN": 8,
+              "US": 2,
+              "MX": 2,
+              "NL": 1,
+              "BR": 1,
+              "IT": 1,
+              "AT": 1,
+              "BE": 2,
+              "ID": 2,
+              "NO": 1,
+              "AU": 1,
+              "PH": 1,
+              "MY": 1,
+              "TH": 1,
+              "DE": 1,
+              "DK": 1,
+              "CA": 2,
+              "KR": 1,
+              "AR": 1,
+              "VN": 1,
+              "IL": 1,
+              "UA": 1,
+              "PL": 1,
+              "NZ": 1,
+              "SE": 1,
+              "SG": 1,
+              "HK": 1,
+              "FR": 1,
+              "JP": 1,
+              "IE": 1,
+              "SA": 1,
+              "TW": 1
+            },
+            "AI Training & Evaluation": {
+              "DE": 1,
+              "BE": 1,
+              "US": 3,
+              "FR": 1,
+              "BR": 14,
+              "SG": 7,
+              "MY": 2,
+              "SE": 3,
+              "IN": 3,
+              "TH": 1,
+              "AR": 1,
+              "MX": 1,
+              "CA": 3,
+              "IT": 1,
+              "NL": 1,
+              "BD": 1,
+              "JP": 1,
+              "IL": 1,
+              "NO": 1,
+              "DK": 1,
+              "KR": 1,
+              "CZ": 1
+            },
+            "Speech & Audio": {
+              "UZ": 1,
+              "SI": 1,
+              "ES": 2,
+              "MT": 1,
+              "NO": 1,
+              "SE": 2,
+              "BA": 1,
+              "NL": 1,
+              "LA": 1,
+              "IN": 2,
+              "PL": 1,
+              "IS": 1,
+              "PT": 1
+            },
+            "Other / Unclassified": {
+              "SA": 3,
+              "ID": 1,
+              "JO": 1,
+              "MY": 1,
+              "MA": 2,
+              "SG": 1
+            },
+            "Data Annotation & Collection": {
+              "EE": 1,
+              "RS": 1,
+              "PL": 1,
+              "TW": 1,
+              "PH": 1,
+              "MY": 1,
+              "LV": 1,
+              "NL": 1
+            },
+            "Talent Pool": {
+              "US": 1
+            }
+          },
+          "regions_by_family": {
+            "Search Quality Rating": {
+              "Europe": 17,
+              "South Asia": 8,
+              "North America": 4,
+              "Latin America & Caribbean": 4,
+              "Southeast Asia": 4,
+              "Oceania": 2,
+              "East Asia": 4,
+              "Middle East & North Africa": 2
+            },
+            "AI Training & Evaluation": {
+              "Europe": 9,
+              "North America": 6,
+              "Latin America & Caribbean": 15,
+              "Southeast Asia": 10,
+              "South Asia": 4,
+              "East Asia": 2,
+              "Middle East & North Africa": 1
+            },
+            "Speech & Audio": {
+              "Central Asia": 1,
+              "Europe": 12,
+              "Southeast Asia": 1,
+              "South Asia": 2
+            },
+            "Other / Unclassified": {
+              "Middle East & North Africa": 6,
+              "Southeast Asia": 3
+            },
+            "Data Annotation & Collection": {
+              "Europe": 5,
+              "East Asia": 1,
+              "Southeast Asia": 1
+            },
+            "Talent Pool": {
+              "North America": 1
+            }
+          },
+          "geographic_status_by_family": {
+            "Search Quality Rating": {
+              "mapped": 44,
+              "no_country": 1,
+              "raw_statuses": {
+                "unmapped": 1,
+                "mapped": 44
+              },
+              "no_country_statuses": {
+                "unmapped": 1
+              }
+            },
+            "AI Training & Evaluation": {
+              "mapped": 46,
+              "no_country": 5,
+              "raw_statuses": {
+                "mapped": 46,
+                "unmapped": 5
+              },
+              "no_country_statuses": {
+                "unmapped": 5
+              }
+            },
+            "Speech & Audio": {
+              "mapped": 16,
+              "no_country": 1,
+              "raw_statuses": {
+                "mapped": 16,
+                "unmapped": 1
+              },
+              "no_country_statuses": {
+                "unmapped": 1
+              }
+            },
+            "Other / Unclassified": {
+              "mapped": 9,
+              "no_country": 1,
+              "raw_statuses": {
+                "mapped": 9,
+                "unmapped": 1
+              },
+              "no_country_statuses": {
+                "unmapped": 1
+              }
+            },
+            "Data Annotation & Collection": {
+              "mapped": 7,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 7
+              }
+            },
+            "Talent Pool": {
+              "mapped": 1,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 1
+              }
+            }
+          }
+        },
+        "Welo Data": {
+          "observed_at": "2026-12-11T23:52:30.823425+00:00",
+          "coverage": "full_board",
+          "countries": {
+            "CA": 12,
+            "DE": 15,
+            "LV": 2,
+            "US": 67,
+            "PL": 8,
+            "IN": 51,
+            "DK": 3,
+            "JP": 16,
+            "CN": 5,
+            "MX": 9,
+            "ES": 36,
+            "NG": 3,
+            "FR": 12,
+            "GR": 7,
+            "RS": 3,
+            "EG": 3,
+            "BE": 3,
+            "IT": 4,
+            "BR": 8,
+            "HU": 2,
+            "NL": 6,
+            "FI": 3,
+            "CZ": 3,
+            "PE": 3,
+            "AR": 7,
+            "ID": 12,
+            "SK": 4,
+            "PH": 8,
+            "GH": 1,
+            "PT": 2,
+            "SI": 4,
+            "IE": 2,
+            "TH": 5,
+            "CO": 3,
+            "AT": 2,
+            "KR": 7,
+            "VN": 3,
+            "SE": 4,
+            "TW": 5,
+            "TR": 5,
+            "GB": 8,
+            "IL": 3,
+            "EE": 4,
+            "CH": 4,
+            "AU": 5,
+            "HK": 4,
+            "RO": 3,
+            "MT": 1,
+            "LA": 1,
+            "PK": 1,
+            "LT": 2,
+            "LK": 1,
+            "KE": 1,
+            "NZ": 2,
+            "NO": 3,
+            "CL": 2,
+            "ZA": 3,
+            "UZ": 1,
+            "MY": 3,
+            "MN": 1,
+            "BA": 1,
+            "MK": 1,
+            "IS": 2,
+            "SG": 1
+          },
+          "families": {
+            "Speech & Audio": {
+              "CA": 2,
+              "ES": 3,
+              "DE": 1,
+              "FR": 1,
+              "NL": 1,
+              "PE": 1,
+              "IN": 8,
+              "TW": 1,
+              "CH": 1,
+              "HK": 1,
+              "AR": 1,
+              "AU": 1,
+              "CO": 1,
+              "MX": 1,
+              "ZA": 1,
+              "PH": 2,
+              "GB": 1
+            },
+            "Translation & Localization": {
+              "DE": 3,
+              "IN": 8,
+              "CN": 4,
+              "GR": 6,
+              "EG": 1,
+              "BR": 3,
+              "AR": 2,
+              "ID": 3,
+              "ES": 8,
+              "AT": 1,
+              "JP": 2,
+              "TR": 2,
+              "SE": 1,
+              "VN": 1,
+              "PL": 2,
+              "EE": 1,
+              "NO": 1,
+              "CA": 2,
+              "US": 4,
+              "RS": 1,
+              "GB": 1,
+              "CH": 1,
+              "FR": 1,
+              "TH": 1,
+              "KR": 1
+            },
+            "AI Training & Evaluation": {
+              "LV": 1,
+              "PL": 2,
+              "DK": 1,
+              "NG": 3,
+              "RS": 1,
+              "IT": 2,
+              "US": 3,
+              "GR": 1,
+              "HU": 1,
+              "IN": 15,
+              "FI": 1,
+              "DE": 2,
+              "PH": 4,
+              "GH": 1,
+              "PT": 2,
+              "CA": 2,
+              "TH": 2,
+              "BE": 1,
+              "VN": 1,
+              "TR": 2,
+              "ES": 3,
+              "IL": 2,
+              "EE": 1,
+              "JP": 2,
+              "AU": 1,
+              "SI": 1,
+              "GB": 1,
+              "MT": 1,
+              "NL": 2,
+              "LA": 1,
+              "PK": 1,
+              "LT": 1,
+              "LK": 1,
+              "MX": 1,
+              "RO": 1,
+              "KE": 1,
+              "ID": 4,
+              "NZ": 2,
+              "KR": 3,
+              "CZ": 1,
+              "NO": 1,
+              "TW": 1,
+              "EG": 1,
+              "CN": 1,
+              "UZ": 1,
+              "FR": 2,
+              "MN": 1,
+              "MY": 2,
+              "BA": 1,
+              "SE": 1,
+              "SK": 1,
+              "MK": 1,
+              "ZA": 2,
+              "IE": 1,
+              "HK": 1
+            },
+            "Maps & Local": {
+              "US": 1,
+              "IN": 7,
+              "DE": 1,
+              "JP": 2,
+              "FR": 1,
+              "AU": 1,
+              "CA": 3,
+              "TW": 1,
+              "HK": 1,
+              "IT": 1
+            },
+            "Other / Unclassified": {
+              "JP": 9,
+              "MX": 6,
+              "ES": 21,
+              "IN": 9,
+              "FR": 6,
+              "BE": 1,
+              "DE": 7,
+              "US": 48,
+              "NL": 2,
+              "CZ": 2,
+              "PE": 2,
+              "ID": 4,
+              "PL": 3,
+              "BR": 3,
+              "IE": 1,
+              "FI": 1,
+              "AR": 3,
+              "CO": 2,
+              "LV": 1,
+              "RS": 1,
+              "DK": 2,
+              "SE": 2,
+              "GB": 5,
+              "RO": 2,
+              "KR": 2,
+              "CA": 3,
+              "EE": 2,
+              "CL": 2,
+              "TH": 1,
+              "AU": 2,
+              "SI": 2,
+              "SK": 1,
+              "PH": 1,
+              "EG": 1,
+              "IS": 1,
+              "TW": 1,
+              "CH": 1,
+              "SG": 1
+            },
+            "Data Annotation & Collection": {
+              "US": 11
+            },
+            "Ads Quality Rating": {
+              "SK": 2,
+              "MX": 1,
+              "BR": 2,
+              "SI": 1,
+              "PL": 1,
+              "HU": 1,
+              "KR": 1,
+              "FR": 1,
+              "PH": 1,
+              "BE": 1,
+              "JP": 1,
+              "DE": 1,
+              "IN": 4,
+              "AT": 1,
+              "LT": 1,
+              "VN": 1,
+              "IL": 1,
+              "MY": 1,
+              "NL": 1,
+              "TW": 1,
+              "TR": 1,
+              "ID": 1,
+              "IS": 1,
+              "AR": 1,
+              "IT": 1,
+              "HK": 1,
+              "ES": 1,
+              "TH": 1,
+              "FI": 1,
+              "NO": 1
+            },
+            "Talent Pool": {
+              "CH": 1
+            }
+          },
+          "regions_by_family": {
+            "Speech & Audio": {
+              "North America": 2,
+              "Europe": 8,
+              "Latin America & Caribbean": 4,
+              "South Asia": 8,
+              "East Asia": 2,
+              "Oceania": 1,
+              "Sub-Saharan Africa": 1,
+              "Southeast Asia": 2
+            },
+            "Translation & Localization": {
+              "Europe": 27,
+              "South Asia": 8,
+              "East Asia": 7,
+              "Middle East & North Africa": 3,
+              "Latin America & Caribbean": 5,
+              "Southeast Asia": 5,
+              "North America": 6
+            },
+            "AI Training & Evaluation": {
+              "Europe": 35,
+              "Sub-Saharan Africa": 7,
+              "North America": 5,
+              "South Asia": 17,
+              "Southeast Asia": 14,
+              "Middle East & North Africa": 5,
+              "East Asia": 9,
+              "Oceania": 3,
+              "Latin America & Caribbean": 1,
+              "Central Asia": 1
+            },
+            "Maps & Local": {
+              "North America": 4,
+              "South Asia": 7,
+              "Europe": 3,
+              "East Asia": 4,
+              "Oceania": 1
+            },
+            "Other / Unclassified": {
+              "East Asia": 12,
+              "Latin America & Caribbean": 18,
+              "Europe": 64,
+              "South Asia": 9,
+              "North America": 51,
+              "Southeast Asia": 7,
+              "Oceania": 2,
+              "Middle East & North Africa": 1
+            },
+            "Data Annotation & Collection": {
+              "North America": 11
+            },
+            "Ads Quality Rating": {
+              "Europe": 16,
+              "Latin America & Caribbean": 4,
+              "East Asia": 4,
+              "Southeast Asia": 5,
+              "South Asia": 4,
+              "Middle East & North Africa": 2
+            },
+            "Talent Pool": {
+              "Europe": 1
+            }
+          },
+          "geographic_status_by_family": {
+            "Speech & Audio": {
+              "mapped": 28,
+              "no_country": 1,
+              "raw_statuses": {
+                "mapped": 28,
+                "unmapped": 1
+              },
+              "no_country_statuses": {
+                "unmapped": 1
+              }
+            },
+            "Translation & Localization": {
+              "mapped": 61,
+              "no_country": 9,
+              "raw_statuses": {
+                "mapped": 61,
+                "unmapped": 9
+              },
+              "no_country_statuses": {
+                "unmapped": 9
+              }
+            },
+            "AI Training & Evaluation": {
+              "mapped": 97,
+              "no_country": 18,
+              "raw_statuses": {
+                "mapped": 97,
+                "unmapped": 18
+              },
+              "no_country_statuses": {
+                "unmapped": 18
+              }
+            },
+            "Maps & Local": {
+              "mapped": 19,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 19
+              }
+            },
+            "Other / Unclassified": {
+              "mapped": 164,
+              "no_country": 22,
+              "raw_statuses": {
+                "mapped": 164,
+                "unmapped": 22
+              },
+              "no_country_statuses": {
+                "unmapped": 22
+              }
+            },
+            "Data Annotation & Collection": {
+              "mapped": 11,
+              "no_country": 5,
+              "raw_statuses": {
+                "mapped": 11,
+                "unmapped": 5
+              },
+              "no_country_statuses": {
+                "unmapped": 5
+              }
+            },
+            "Ads Quality Rating": {
+              "mapped": 35,
+              "no_country": 2,
+              "raw_statuses": {
+                "mapped": 35,
+                "unmapped": 2
+              },
+              "no_country_statuses": {
+                "unmapped": 2
+              }
+            },
+            "Talent Pool": {
+              "mapped": 1,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 1
+              }
+            }
+          }
+        },
+        "Meridial": {
+          "observed_at": "2026-12-11T23:52:30.823425+00:00",
+          "coverage": "full_board",
+          "countries": {
+            "US": 126,
+            "ID": 12,
+            "PH": 28,
+            "EG": 10,
+            "SG": 15,
+            "GR": 3,
+            "IN": 51,
+            "IT": 8,
+            "JP": 6,
+            "KR": 8,
+            "LT": 1,
+            "LV": 1,
+            "MY": 15,
+            "PL": 14,
+            "BR": 8,
+            "PT": 8,
+            "RO": 3,
+            "ES": 11,
+            "MX": 14,
+            "SE": 8,
+            "TH": 13,
+            "TR": 9,
+            "NL": 3,
+            "CO": 14,
+            "AR": 9,
+            "CH": 14,
+            "SK": 5,
+            "BD": 2,
+            "DK": 3,
+            "GB": 17,
+            "CA": 20,
+            "ZA": 6,
+            "BA": 4,
+            "MK": 2,
+            "HU": 2,
+            "FI": 2,
+            "NO": 4,
+            "CZ": 2,
+            "BE": 9,
+            "IL": 1,
+            "AU": 4,
+            "VN": 3,
+            "CL": 13,
+            "PE": 5,
+            "PK": 9,
+            "SA": 4,
+            "KW": 1,
+            "IS": 1,
+            "CM": 1,
+            "IE": 4,
+            "SI": 2,
+            "DE": 2,
+            "FR": 4,
+            "MT": 2,
+            "NZ": 3,
+            "EE": 1,
+            "AT": 1,
+            "GH": 2,
+            "NA": 1,
+            "RS": 1,
+            "KE": 1
+          },
+          "families": {
+            "AI Training & Evaluation": {
+              "US": 121,
+              "ID": 12,
+              "EG": 10,
+              "SG": 14,
+              "GR": 3,
+              "IN": 47,
+              "IT": 8,
+              "JP": 6,
+              "KR": 7,
+              "LT": 1,
+              "LV": 1,
+              "MY": 5,
+              "PL": 14,
+              "BR": 8,
+              "PT": 8,
+              "RO": 3,
+              "ES": 11,
+              "MX": 14,
+              "SE": 8,
+              "TH": 13,
+              "TR": 9,
+              "NL": 3,
+              "CO": 4,
+              "AR": 9,
+              "CH": 14,
+              "SK": 5,
+              "BD": 2,
+              "DK": 3,
+              "GB": 14,
+              "CA": 19,
+              "PH": 17,
+              "ZA": 5,
+              "BA": 4,
+              "MK": 2,
+              "HU": 2,
+              "FI": 2,
+              "NO": 4,
+              "CZ": 2,
+              "BE": 9,
+              "IL": 1,
+              "AU": 4,
+              "VN": 3,
+              "CL": 3,
+              "PE": 5,
+              "PK": 7,
+              "SA": 4,
+              "KW": 1,
+              "IS": 1,
+              "CM": 1,
+              "IE": 3,
+              "SI": 2,
+              "DE": 2,
+              "FR": 4,
+              "MT": 2,
+              "NZ": 3,
+              "EE": 1,
+              "AT": 1,
+              "GH": 1,
+              "NA": 1,
+              "RS": 1
+            },
+            "Other / Unclassified": {
+              "PH": 11,
+              "IN": 3,
+              "PK": 1,
+              "CO": 10,
+              "CL": 10,
+              "US": 3,
+              "GB": 2,
+              "MY": 10,
+              "GH": 1,
+              "ZA": 1,
+              "KE": 1
+            },
+            "Translation & Localization": {
+              "KR": 1,
+              "SG": 1,
+              "US": 1
+            },
+            "Speech & Audio": {
+              "PK": 1,
+              "US": 1,
+              "IE": 1,
+              "IN": 1,
+              "CA": 1,
+              "GB": 1
+            }
+          },
+          "regions_by_family": {
+            "AI Training & Evaluation": {
+              "North America": 140,
+              "Southeast Asia": 64,
+              "Middle East & North Africa": 25,
+              "Europe": 138,
+              "South Asia": 56,
+              "East Asia": 13,
+              "Latin America & Caribbean": 43,
+              "Sub-Saharan Africa": 8,
+              "Oceania": 7
+            },
+            "Other / Unclassified": {
+              "Southeast Asia": 21,
+              "South Asia": 4,
+              "Latin America & Caribbean": 20,
+              "North America": 3,
+              "Europe": 2,
+              "Sub-Saharan Africa": 3
+            },
+            "Translation & Localization": {
+              "East Asia": 1,
+              "Southeast Asia": 1,
+              "North America": 1
+            },
+            "Speech & Audio": {
+              "South Asia": 2,
+              "North America": 2,
+              "Europe": 2
+            }
+          },
+          "geographic_status_by_family": {
+            "AI Training & Evaluation": {
+              "mapped": 494,
+              "no_country": 209,
+              "raw_statuses": {
+                "mapped": 494,
+                "global": 166,
+                "unmapped": 43
+              },
+              "no_country_statuses": {
+                "global": 166,
+                "unmapped": 43
+              }
+            },
+            "Other / Unclassified": {
+              "mapped": 53,
+              "no_country": 22,
+              "raw_statuses": {
+                "mapped": 53,
+                "global": 8,
+                "unmapped": 14
+              },
+              "no_country_statuses": {
+                "global": 8,
+                "unmapped": 14
+              }
+            },
+            "Translation & Localization": {
+              "mapped": 3,
+              "no_country": 1,
+              "raw_statuses": {
+                "mapped": 3,
+                "global": 1
+              },
+              "no_country_statuses": {
+                "global": 1
+              }
+            },
+            "Speech & Audio": {
+              "mapped": 6,
+              "no_country": 32,
+              "raw_statuses": {
+                "global": 32,
+                "mapped": 6
+              },
+              "no_country_statuses": {
+                "global": 32
+              }
+            }
+          }
+        },
+        "OneForma": {
+          "observed_at": "2026-12-11T21:54:23.199176+00:00",
+          "coverage": "public_catalog",
+          "countries": {
+            "ES": 2,
+            "NZ": 1,
+            "FR": 3,
+            "TW": 5,
+            "CL": 2,
+            "CN": 5,
+            "ZA": 2,
+            "JP": 4,
+            "IE": 1,
+            "NO": 6,
+            "SA": 1,
+            "BE": 2,
+            "MX": 6,
+            "VN": 3,
+            "GB": 4,
+            "TH": 4,
+            "KR": 4,
+            "AU": 4,
+            "PL": 4,
+            "IT": 2,
+            "US": 9,
+            "CA": 5,
+            "HK": 3,
+            "SG": 2,
+            "DE": 3,
+            "TR": 4,
+            "BR": 4,
+            "AE": 4,
+            "IN": 6,
+            "DK": 4,
+            "EG": 3,
+            "SE": 2,
+            "ID": 2,
+            "IL": 2,
+            "NL": 1,
+            "PT": 3,
+            "FI": 3,
+            "MY": 3,
+            "AT": 2,
+            "SY": 1,
+            "CH": 3,
+            "JO": 1,
+            "PS": 1,
+            "LB": 1,
+            "CZ": 1,
+            "LV": 1,
+            "BG": 1,
+            "LT": 1,
+            "SI": 1,
+            "HU": 1,
+            "EE": 1,
+            "IS": 1,
+            "HR": 1,
+            "CF": 1,
+            "UZ": 1
+          },
+          "families": {
+            "Translation & Localization": {
+              "AT": 1,
+              "EG": 1,
+              "SY": 1,
+              "BE": 1,
+              "US": 1,
+              "CH": 1,
+              "MX": 1,
+              "CA": 1,
+              "CL": 1,
+              "PT": 1,
+              "JO": 1,
+              "PS": 1,
+              "LB": 1,
+              "CN": 1,
+              "LV": 1,
+              "BG": 1,
+              "DK": 1,
+              "NO": 1,
+              "LT": 1,
+              "SI": 1,
+              "HU": 1,
+              "FI": 1,
+              "EE": 1,
+              "IS": 1,
+              "HR": 1
+            },
+            "Media Search": {
+              "ES": 1,
+              "NZ": 1,
+              "FR": 1,
+              "TW": 1,
+              "CL": 1,
+              "CN": 1,
+              "ZA": 1,
+              "JP": 1,
+              "IE": 1,
+              "NO": 1,
+              "SA": 1,
+              "BE": 1,
+              "MX": 1,
+              "VN": 1,
+              "GB": 1,
+              "TH": 1,
+              "KR": 1,
+              "AU": 1,
+              "PL": 1,
+              "IT": 1,
+              "US": 1,
+              "CA": 1,
+              "HK": 1,
+              "SG": 1,
+              "DE": 1,
+              "TR": 1,
+              "BR": 1,
+              "AE": 1,
+              "IN": 1
+            },
+            "Other / Unclassified": {
+              "ES": 1,
+              "DK": 2,
+              "EG": 1,
+              "FR": 1,
+              "TW": 2,
+              "NO": 2,
+              "MX": 2,
+              "VN": 2,
+              "GB": 1,
+              "SE": 2,
+              "ID": 2,
+              "TH": 2,
+              "IL": 2,
+              "KR": 2,
+              "AU": 2,
+              "NL": 1,
+              "PL": 2,
+              "IT": 1,
+              "US": 4,
+              "CA": 2,
+              "DE": 1,
+              "TR": 2,
+              "BR": 2,
+              "PT": 2,
+              "FI": 2,
+              "AE": 1,
+              "MY": 2,
+              "IN": 4,
+              "CN": 1,
+              "AT": 1,
+              "CH": 1,
+              "HK": 1,
+              "ZA": 1,
+              "CF": 1
+            },
+            "Data Annotation & Collection": {
+              "EG": 1,
+              "AE": 1,
+              "IN": 1,
+              "DE": 1,
+              "JP": 1,
+              "US": 1
+            },
+            "Maps & Local": {
+              "JP": 1,
+              "DK": 1,
+              "MY": 1,
+              "NO": 1,
+              "SG": 1,
+              "PL": 1,
+              "US": 1,
+              "CH": 1,
+              "MX": 1,
+              "CZ": 1,
+              "TR": 1,
+              "TW": 1,
+              "GB": 1,
+              "CN": 1,
+              "BR": 1,
+              "HK": 1,
+              "TH": 1
+            },
+            "Search Quality Rating": {
+              "KR": 1,
+              "NO": 1,
+              "US": 1,
+              "MX": 1,
+              "GB": 1,
+              "CN": 1,
+              "TW": 1
+            },
+            "AI Training & Evaluation": {
+              "JP": 1,
+              "AU": 1,
+              "FR": 1,
+              "CA": 1,
+              "AE": 1
+            },
+            "Speech & Audio": {
+              "UZ": 1
+            }
+          },
+          "regions_by_family": {
+            "Translation & Localization": {
+              "Europe": 2,
+              "North America": 1,
+              "Middle East & North Africa": 1,
+              "Latin America & Caribbean": 1,
+              "East Asia": 1
+            },
+            "Media Search": {
+              "Southeast Asia": 1,
+              "Europe": 1,
+              "East Asia": 1,
+              "Oceania": 1,
+              "Sub-Saharan Africa": 1,
+              "North America": 1,
+              "Latin America & Caribbean": 1,
+              "Middle East & North Africa": 1,
+              "South Asia": 1
+            },
+            "Other / Unclassified": {
+              "Europe": 3,
+              "Southeast Asia": 2,
+              "East Asia": 4,
+              "Oceania": 2,
+              "North America": 5,
+              "Latin America & Caribbean": 2,
+              "Middle East & North Africa": 2,
+              "South Asia": 4,
+              "Sub-Saharan Africa": 1
+            },
+            "Data Annotation & Collection": {
+              "Middle East & North Africa": 1,
+              "South Asia": 1,
+              "Europe": 1,
+              "East Asia": 1,
+              "North America": 1
+            },
+            "Maps & Local": {
+              "Europe": 1,
+              "Southeast Asia": 1,
+              "East Asia": 1,
+              "North America": 1,
+              "Latin America & Caribbean": 1,
+              "Middle East & North Africa": 1
+            },
+            "Search Quality Rating": {
+              "Europe": 1,
+              "East Asia": 2,
+              "North America": 1,
+              "Latin America & Caribbean": 1
+            },
+            "AI Training & Evaluation": {
+              "Europe": 1,
+              "East Asia": 1,
+              "Oceania": 1,
+              "North America": 1,
+              "Middle East & North Africa": 1
+            },
+            "Speech & Audio": {
+              "Central Asia": 1
+            }
+          },
+          "geographic_status_by_family": {
+            "Translation & Localization": {
+              "mapped": 3,
+              "no_country": 6,
+              "raw_statuses": {
+                "unmapped": 4,
+                "global": 2,
+                "mapped": 3
+              },
+              "no_country_statuses": {
+                "unmapped": 4,
+                "global": 2
+              }
+            },
+            "Media Search": {
+              "mapped": 1,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 1
+              }
+            },
+            "Other / Unclassified": {
+              "mapped": 9,
+              "no_country": 1,
+              "raw_statuses": {
+                "mapped": 9,
+                "global": 1
+              },
+              "no_country_statuses": {
+                "global": 1
+              }
+            },
+            "Data Annotation & Collection": {
+              "mapped": 3,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 3
+              }
+            },
+            "Maps & Local": {
+              "mapped": 1,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 1
+              }
+            },
+            "Search Quality Rating": {
+              "mapped": 2,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 2
+              }
+            },
+            "AI Training & Evaluation": {
+              "mapped": 1,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 1
+              }
+            },
+            "Speech & Audio": {
+              "mapped": 1,
+              "no_country": 0,
+              "raw_statuses": {
+                "mapped": 1
+              }
+            }
+          }
+        },
+        "TELUS Digital": null
       }
     }
   ]
