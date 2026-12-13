@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:50:34.384903+00:00",
+  "generated_at": "2026-12-13T19:14:08.427941+00:00",
   "sources": {
     "RWS": {
       "status": "ok",
@@ -11,7 +11,7 @@
       "status": "ok",
       "count": 473,
       "coverage": "full_board",
-      "last_successful_at": "2026-12-12T22:40:14.278329+00:00"
+      "last_successful_at": "2026-12-13T19:14:08.427941+00:00"
     },
     "TELUS Digital": {
       "status": "ok",
