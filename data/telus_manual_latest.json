@@ -1,8 +1,52 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-13",
   "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
   "reported_total": 73,
   "jobs": [
+    {
+      "page": 1,
+      "title": "Internet Safety Evaluator - French (CA)",
+      "url": "https://jobs.telusdigital.com/jobs/18570340-internet-safety-evaluator-french-ca",
+      "fields": [
+        "Canada",
+        "French",
+        "Part time",
+        "129683"
+      ]
+    },
+    {
+      "page": 1,
+      "title": "Internet Safety Evaluator - Malay (MY)",
+      "url": "https://jobs.telusdigital.com/jobs/18570253-internet-safety-evaluator-malay-my",
+      "fields": [
+        "Malaysia, Malaysia",
+        "Malay",
+        "Part time",
+        "129684"
+      ]
+    },
+    {
+      "page": 1,
+      "title": "Online Data Analyst - Hong Kong (Chinese Traditional Language)",
+      "url": "https://jobs.telusdigital.com/jobs/18564838-online-data-analyst-hong-kong-chinese-traditional-language",
+      "fields": [
+        "Hong Kong, Hong Kong",
+        "English",
+        "Part time",
+        "129675"
+      ]
+    },
+    {
+      "page": 1,
+      "title": "Online Data Analyst - China",
+      "url": "https://jobs.telusdigital.com/jobs/18564832-online-data-analyst-china",
+      "fields": [
+        "China, China",
+        "Chinese Simplified (Written only)",
+        "Part time",
+        "129676"
+      ]
+    },
     {
       "page": 1,
       "title": "Personalized Internet Assessor - Indonesian (ID)",
@@ -23,17 +67,6 @@
         "Spanish",
         "Part time",
         "ReqEG-1095"
-      ]
-    },
-    {
-      "page": 1,
-      "title": "Internet Safety Evaluator - Punjabi (IN)",
-      "url": "https://jobs.telusdigital.com/jobs/18522650-internet-safety-evaluator-punjabi-in",
-      "fields": [
-        "India",
-        "Punjabi",
-        "Part time",
-        "129634"
       ]
     },
     {
@@ -104,13 +137,24 @@
     },
     {
       "page": 1,
-      "title": "Online Data Analyst - Japan",
-      "url": "https://jobs.telusdigital.com/jobs/18371679-online-data-analyst-japan",
+      "title": "Online Data Analyst - France",
+      "url": "https://jobs.telusdigital.com/jobs/18371725-online-data-analyst-france",
       "fields": [
-        "Tokyo, Japan",
-        "Japanese",
+        "Colomiers, France",
+        "French",
         "Part time",
-        "25996"
+        "21418"
+      ]
+    },
+    {
+      "page": 1,
+      "title": "Online Data Analyst (m,f,d) - Germany",
+      "url": "https://jobs.telusdigital.com/jobs/18371678-online-data-analyst-m-f-d-germany",
+      "fields": [
+        "Berlin, Germany",
+        "German",
+        "Part time",
+        "21405"
       ]
     },
     {
@@ -144,17 +188,6 @@
         "Portuguese",
         "Part time",
         "ReqEG-991"
-      ]
-    },
-    {
-      "page": 1,
-      "title": "Personalized Internet Ads Assessor - Spanish (SV)",
-      "url": "https://jobs.telusdigital.com/jobs/18348124-personalized-internet-ads-assessor-spanish-sv",
-      "fields": [
-        "El Salvador, El Salvador",
-        "Spanish",
-        "Part time",
-        "ReqEG-981"
       ]
     },
     {
@@ -203,17 +236,6 @@
     },
     {
       "page": 1,
-      "title": "Online Data Analyst - Argentina",
-      "url": "https://jobs.telusdigital.com/jobs/18301177-online-data-analyst-argentina",
-      "fields": [
-        "Buenos Aires, Argentina",
-        "Spanish",
-        "Part time",
-        "40624"
-      ]
-    },
-    {
-      "page": 1,
       "title": "Personalized Internet Assessor - English (TZ)",
       "url": "https://jobs.telusdigital.com/jobs/18277080-personalized-internet-assessor-english-tz",
       "fields": [
@@ -257,7 +279,7 @@
       ]
     },
     {
-      "page": 1,
+      "page": 2,
       "title": "Media Search Analyst - Norwegian (Norwegian)",
       "url": "https://jobs.telusdigital.com/jobs/18137069-media-search-analyst-norwegian-norwegian",
       "fields": [
@@ -268,7 +290,7 @@
       ]
     },
     {
-      "page": 1,
+      "page": 2,
       "title": "Media Search Analyst - Hebrew (Israel)",
       "url": "https://jobs.telusdigital.com/jobs/18137068-media-search-analyst-hebrew-israel",
       "fields": [
@@ -522,17 +544,6 @@
     },
     {
       "page": 2,
-      "title": "Internet Safety Evaluator - Marathi (IN)",
-      "url": "https://jobs.telusdigital.com/jobs/17885024-internet-safety-evaluator-marathi-in",
-      "fields": [
-        "India",
-        "Marathi",
-        "Part time",
-        "ReqEG-552"
-      ]
-    },
-    {
-      "page": 2,
       "title": "Onsite Study Blackburn in Los Angeles and San Jose, California",
       "url": "https://jobs.telusdigital.com/jobs/17881381-onsite-study-blackburn-in-los-angeles-and-san-jose-california",
       "fields": [
@@ -543,7 +554,7 @@
       ]
     },
     {
-      "page": 2,
+      "page": 3,
       "title": "Quality Assurance Rater - German (Germany)",
       "url": "https://jobs.telusdigital.com/jobs/17841161-quality-assurance-rater-german-germany",
       "fields": [
@@ -595,17 +606,6 @@
         "English",
         "Part time",
         "ReqEG-511"
-      ]
-    },
-    {
-      "page": 3,
-      "title": "Quality Assurance Rater - Hindi (India)",
-      "url": "https://jobs.telusdigital.com/jobs/17840995-quality-assurance-rater-hindi-india",
-      "fields": [
-        "India",
-        "Hindi",
-        "Part time",
-        "ReqEG-512"
       ]
     },
     {
