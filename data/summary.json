@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:40:14.278329+00:00",
+  "generated_at": "2026-12-13T15:23:20.279196+00:00",
   "sources": {
     "RWS": {
       "status": "ok",
@@ -17,8 +17,8 @@
       "status": "ok",
       "count": 73,
       "coverage": "telus_ai_community_manual",
-      "snapshot_date": "2026-12-04",
-      "last_successful_at": "2026-12-04T18:10:15.264368+00:00"
+      "snapshot_date": "2026-12-13",
+      "last_successful_at": "2026-12-13T15:23:20.279196+00:00"
     },
     "Meridial": {
       "status": "ok",
