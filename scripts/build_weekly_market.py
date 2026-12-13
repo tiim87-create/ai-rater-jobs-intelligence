@@ -24,13 +24,15 @@ def build(archive):
             if not at:
                 continue
             d = utc(at)
-            if d.weekday() != 4:
+            # Explicit late TELUS observation assigned to the 2026-W50 reporting Friday.
+            late_telus = vendor == "TELUS Digital" and d.date().isoformat() == "2026-12-13"
+            if d.weekday() != 4 and not late_telus:
                 continue
             year, week, _ = d.isocalendar()
             key = f"{year}-W{week:02d}"
-            w = weeks.setdefault(key, {"week":key, "friday":d.date().isoformat(), "vendors":{}})
+            w = weeks.setdefault(key, {"week":key, "friday":(d.date()-timedelta(days=d.weekday()-4)).isoformat(), "vendors":{}})
             old = w["vendors"].get(vendor)
-            if old and utc(old["observed_at"]) >= d:
+            if old and (late_telus or utc(old["observed_at"]) >= d):
                 continue
             w["vendors"][vendor] = {
                 "observed_at":at, "coverage":row.get("coverage"),
