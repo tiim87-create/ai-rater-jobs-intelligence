@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:15:55.581801+00:00",
+  "generated_at": "2026-12-18T13:22:43.404061+00:00",
   "jobs": [
     {
       "id": "Meridial:4577598101",
@@ -24393,7 +24393,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24418,7 +24418,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24443,7 +24443,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24468,7 +24468,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24490,11 +24490,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "needs_recheck",
+      "status": "archived",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-04T18:10:15.264368+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "TELUS-CAREERS:129675",
@@ -24518,7 +24518,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24543,7 +24543,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24568,7 +24568,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24593,7 +24593,32 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "TELUS-CAREERS:129692",
+      "source_id": "129692",
+      "job_req_id": "129692",
+      "vendor": "TELUS Digital",
+      "category": "TELUS Digital",
+      "title": "Online Data Analyst - Italy",
+      "url": "https://jobs.telusdigital.com/jobs/18581324-online-data-analyst-italy",
+      "location_raw": "Italy",
+      "language": "Italian",
+      "employment_type": "Part time",
+      "countries": [
+        "IT"
+      ],
+      "country": "IT",
+      "geography_status": "mapped",
+      "geography_evidence": "location",
+      "coverage": "telus_ai_community_manual",
+      "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
+      "status": "active",
+      "source_page": 1,
+      "first_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24618,7 +24643,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24643,7 +24668,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24666,9 +24691,9 @@
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
       "status": "active",
-      "source_page": 3,
+      "source_page": 4,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24693,7 +24718,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24718,7 +24743,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24743,7 +24768,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24768,7 +24793,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24793,7 +24818,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24818,7 +24843,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24843,7 +24868,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24868,7 +24893,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24890,11 +24915,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "needs_recheck",
+      "status": "archived",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-04T18:10:15.264368+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "TELUS-CAREERS:27037",
@@ -24918,7 +24943,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24943,7 +24968,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24968,7 +24993,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24993,7 +25018,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25015,11 +25040,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "needs_recheck",
+      "status": "archived",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-04T18:10:15.264368+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "TELUS-CAREERS:76836",
@@ -25043,7 +25068,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25068,7 +25093,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25093,7 +25118,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25118,7 +25143,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25143,7 +25168,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25168,7 +25193,57 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "TELUS-CAREERS:ReqEG-1180",
+      "source_id": "ReqEG-1180",
+      "job_req_id": "ReqEG-1180",
+      "vendor": "TELUS Digital",
+      "category": "TELUS Digital",
+      "title": "https://app.telusinternational.ai/contributor/jobs/available/129715",
+      "url": "https://jobs.telusdigital.com/jobs/18590112-https-slash-slash-app-dot-telusinternational-dot-ai-slash-contributor-slash-jobs-slash-available-slash-129715",
+      "location_raw": "London, London, United Kingdom",
+      "language": "English",
+      "employment_type": "Part time",
+      "countries": [
+        "GB"
+      ],
+      "country": "GB",
+      "geography_status": "mapped",
+      "geography_evidence": "location",
+      "coverage": "telus_ai_community_manual",
+      "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
+      "status": "active",
+      "source_page": 1,
+      "first_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "TELUS-CAREERS:ReqEG-1181",
+      "source_id": "ReqEG-1181",
+      "job_req_id": "ReqEG-1181",
+      "vendor": "TELUS Digital",
+      "category": "TELUS Digital",
+      "title": "Internet Safety Evaluator - English UK (ES)",
+      "url": "https://jobs.telusdigital.com/jobs/18590118-internet-safety-evaluator-english-uk-es",
+      "location_raw": "London, London, United Kingdom",
+      "language": "Spanish",
+      "employment_type": "Part time",
+      "countries": [
+        "GB"
+      ],
+      "country": "GB",
+      "geography_status": "mapped",
+      "geography_evidence": "location",
+      "coverage": "telus_ai_community_manual",
+      "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
+      "status": "active",
+      "source_page": 1,
+      "first_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25193,7 +25268,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25218,7 +25293,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25243,7 +25318,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25268,7 +25343,32 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "TELUS-CAREERS:ReqEG-510",
+      "source_id": "ReqEG-510",
+      "job_req_id": "ReqEG-510",
+      "vendor": "TELUS Digital",
+      "category": "TELUS Digital",
+      "title": "Quality Assurance Rater - Portuguese (Brazil)",
+      "url": "https://jobs.telusdigital.com/jobs/17840989-quality-assurance-rater-portuguese-brazil",
+      "location_raw": "Brazil",
+      "language": "Portuguese",
+      "employment_type": "Part time",
+      "countries": [
+        "BR"
+      ],
+      "country": "BR",
+      "geography_status": "mapped",
+      "geography_evidence": "location",
+      "coverage": "telus_ai_community_manual",
+      "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
+      "status": "active",
+      "source_page": 3,
+      "first_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25293,7 +25393,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25315,11 +25415,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "needs_recheck",
+      "status": "archived",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-04T18:10:15.264368+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "TELUS-CAREERS:ReqEG-514",
@@ -25343,7 +25443,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25368,7 +25468,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25393,7 +25493,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25418,7 +25518,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25441,9 +25541,9 @@
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
       "status": "active",
-      "source_page": 2,
+      "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25465,11 +25565,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "needs_recheck",
+      "status": "archived",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-04T18:10:15.264368+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "TELUS-CAREERS:ReqEG-556",
@@ -25491,9 +25591,9 @@
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
       "status": "active",
-      "source_page": 2,
+      "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25518,7 +25618,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25543,7 +25643,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25568,7 +25668,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25593,7 +25693,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25618,7 +25718,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25643,7 +25743,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25668,7 +25768,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25693,7 +25793,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25718,7 +25818,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25743,7 +25843,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25768,7 +25868,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25793,7 +25893,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25818,7 +25918,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25843,7 +25943,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25868,7 +25968,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25893,7 +25993,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25918,7 +26018,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25943,7 +26043,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25968,7 +26068,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25993,7 +26093,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26018,7 +26118,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26043,7 +26143,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26068,7 +26168,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26091,9 +26191,9 @@
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
       "status": "active",
-      "source_page": 1,
+      "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26116,9 +26216,9 @@
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
       "status": "active",
-      "source_page": 1,
+      "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26143,7 +26243,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26193,7 +26293,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26243,7 +26343,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26268,7 +26368,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26290,11 +26390,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "needs_recheck",
+      "status": "archived",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-04T18:10:15.264368+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "TELUS-CAREERS:ReqEG-982",
@@ -26365,11 +26465,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "active",
+      "status": "needs_recheck",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-13T15:23:20.279196+00:00",
-      "missed_complete_scans": 0
+      "missed_complete_scans": 1
     },
     {
       "id": "TELUS-CAREERS:ReqEG-997",
@@ -26393,7 +26493,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26418,7 +26518,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26443,7 +26543,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-13T15:23:20.279196+00:00",
+      "last_seen": "2026-12-18T13:22:43.404061+00:00",
       "missed_complete_scans": 0
     },
     {
