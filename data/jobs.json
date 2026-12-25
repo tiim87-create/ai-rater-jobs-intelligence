@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:07:10.474867+00:00",
+  "generated_at": "2026-12-25T12:55:36.805919+00:00",
   "jobs": [
     {
       "id": "Meridial:4577598101",
@@ -24925,9 +24925,9 @@
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
       "status": "active",
-      "source_page": 1,
+      "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24952,7 +24952,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -24974,11 +24974,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "active",
+      "status": "needs_recheck",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-18T13:22:43.404061+00:00",
-      "missed_complete_scans": 0
+      "missed_complete_scans": 1
     },
     {
       "id": "TELUS-CAREERS:129531",
@@ -25002,7 +25002,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25052,7 +25052,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25077,7 +25077,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25102,7 +25102,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25127,7 +25127,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-13T15:23:20.279196+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25152,7 +25152,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-18T13:22:43.404061+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25177,7 +25177,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25202,7 +25202,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25227,7 +25227,7 @@
       "status": "active",
       "source_page": 4,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25252,7 +25252,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25277,7 +25277,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25302,7 +25302,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25327,7 +25327,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25352,7 +25352,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25377,7 +25377,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25402,7 +25402,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25427,7 +25427,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25477,7 +25477,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25502,7 +25502,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25527,7 +25527,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25552,7 +25552,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25602,7 +25602,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25624,11 +25624,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "active",
+      "status": "needs_recheck",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-18T13:22:43.404061+00:00",
-      "missed_complete_scans": 0
+      "missed_complete_scans": 1
     },
     {
       "id": "TELUS-CAREERS:ReqEG-1068",
@@ -25652,7 +25652,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25677,7 +25677,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25702,7 +25702,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25727,7 +25727,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25736,15 +25736,15 @@
       "job_req_id": "ReqEG-1180",
       "vendor": "TELUS Digital",
       "category": "TELUS Digital",
-      "title": "https://app.telusinternational.ai/contributor/jobs/available/129715",
-      "url": "https://jobs.telusdigital.com/jobs/18590112-https-slash-slash-app-dot-telusinternational-dot-ai-slash-contributor-slash-jobs-slash-available-slash-129715",
-      "location_raw": "London, London, United Kingdom",
+      "title": "Internet Safety Evaluator - English UK (Australia)",
+      "url": "https://jobs.telusdigital.com/jobs/18590112-internet-safety-evaluator-english-uk-australia",
+      "location_raw": "Australia",
       "language": "English",
       "employment_type": "Part time",
       "countries": [
-        "GB"
+        "AU"
       ],
-      "country": "GB",
+      "country": "AU",
       "geography_status": "mapped",
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
@@ -25752,7 +25752,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-18T13:22:43.404061+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25761,15 +25761,15 @@
       "job_req_id": "ReqEG-1181",
       "vendor": "TELUS Digital",
       "category": "TELUS Digital",
-      "title": "Internet Safety Evaluator - English UK (ES)",
-      "url": "https://jobs.telusdigital.com/jobs/18590118-internet-safety-evaluator-english-uk-es",
-      "location_raw": "London, London, United Kingdom",
-      "language": "Spanish",
+      "title": "Internet Safety Evaluator - English UK (Spain)",
+      "url": "https://jobs.telusdigital.com/jobs/18590118-internet-safety-evaluator-english-uk-spain",
+      "location_raw": "M, Spain",
+      "language": "English",
       "employment_type": "Part time",
       "countries": [
-        "GB"
+        "ES"
       ],
-      "country": "GB",
+      "country": "ES",
       "geography_status": "mapped",
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
@@ -25777,7 +25777,82 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-12-18T13:22:43.404061+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "TELUS-CAREERS:ReqEG-1183",
+      "source_id": "ReqEG-1183",
+      "job_req_id": "ReqEG-1183",
+      "vendor": "TELUS Digital",
+      "category": "TELUS Digital",
+      "title": "Personalized Internet Assessor - English UK (Australia)",
+      "url": "https://jobs.telusdigital.com/jobs/18594452-personalized-internet-assessor-english-uk-australia",
+      "location_raw": "Australia",
+      "language": "English",
+      "employment_type": "Part time",
+      "countries": [
+        "AU"
+      ],
+      "country": "AU",
+      "geography_status": "mapped",
+      "geography_evidence": "location",
+      "coverage": "telus_ai_community_manual",
+      "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
+      "status": "active",
+      "source_page": 1,
+      "first_seen": "2026-12-25T12:55:36.805919+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "TELUS-CAREERS:ReqEG-1184",
+      "source_id": "ReqEG-1184",
+      "job_req_id": "ReqEG-1184",
+      "vendor": "TELUS Digital",
+      "category": "TELUS Digital",
+      "title": "Personalized Internet Assessor - English UK (Spain)",
+      "url": "https://jobs.telusdigital.com/jobs/18594345-personalized-internet-assessor-english-uk-spain",
+      "location_raw": "M, Spain",
+      "language": "English",
+      "employment_type": "Part time",
+      "countries": [
+        "ES"
+      ],
+      "country": "ES",
+      "geography_status": "mapped",
+      "geography_evidence": "location",
+      "coverage": "telus_ai_community_manual",
+      "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
+      "status": "active",
+      "source_page": 1,
+      "first_seen": "2026-12-25T12:55:36.805919+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
+      "missed_complete_scans": 0
+    },
+    {
+      "id": "TELUS-CAREERS:ReqEG-1185",
+      "source_id": "ReqEG-1185",
+      "job_req_id": "ReqEG-1185",
+      "vendor": "TELUS Digital",
+      "category": "TELUS Digital",
+      "title": "Online Task Contributor - English UK (Spain)",
+      "url": "https://jobs.telusdigital.com/jobs/18594403-online-task-contributor-english-uk-spain",
+      "location_raw": "M, Spain",
+      "language": "English",
+      "employment_type": "Part time",
+      "countries": [
+        "ES"
+      ],
+      "country": "ES",
+      "geography_status": "mapped",
+      "geography_evidence": "location",
+      "coverage": "telus_ai_community_manual",
+      "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
+      "status": "active",
+      "source_page": 1,
+      "first_seen": "2026-12-25T12:55:36.805919+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25802,7 +25877,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25827,7 +25902,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25852,7 +25927,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25877,7 +25952,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25902,7 +25977,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-12-18T13:22:43.404061+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25927,7 +26002,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -25977,7 +26052,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26002,7 +26077,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26027,7 +26102,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26052,7 +26127,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26077,7 +26152,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26127,7 +26202,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26152,7 +26227,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26174,11 +26249,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "active",
+      "status": "needs_recheck",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-18T13:22:43.404061+00:00",
-      "missed_complete_scans": 0
+      "missed_complete_scans": 1
     },
     {
       "id": "TELUS-CAREERS:ReqEG-660",
@@ -26202,7 +26277,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26227,7 +26302,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26252,7 +26327,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26277,7 +26352,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26302,7 +26377,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26327,7 +26402,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26352,7 +26427,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26377,7 +26452,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26402,7 +26477,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26427,7 +26502,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26452,7 +26527,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26477,7 +26552,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26502,7 +26577,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26527,7 +26602,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26552,7 +26627,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26577,7 +26652,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26602,7 +26677,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26627,7 +26702,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26652,7 +26727,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26677,7 +26752,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26702,7 +26777,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26727,7 +26802,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26752,7 +26827,7 @@
       "status": "active",
       "source_page": 2,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26777,7 +26852,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26827,7 +26902,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26877,7 +26952,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26902,7 +26977,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -26999,11 +27074,11 @@
       "geography_evidence": "location",
       "coverage": "telus_ai_community_manual",
       "source": "https://jobs.telusdigital.com/search/cfm5/ai-community/jobs/in",
-      "status": "needs_recheck",
+      "status": "archived",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
       "last_seen": "2026-12-13T15:23:20.279196+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "TELUS-CAREERS:ReqEG-997",
@@ -27027,7 +27102,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -27052,7 +27127,7 @@
       "status": "active",
       "source_page": 1,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -27077,7 +27152,7 @@
       "status": "active",
       "source_page": 3,
       "first_seen": "2026-11-27T17:47:10.286315+00:00",
-      "last_seen": "2026-12-18T13:22:43.404061+00:00",
+      "last_seen": "2026-12-25T12:55:36.805919+00:00",
       "missed_complete_scans": 0
     },
     {

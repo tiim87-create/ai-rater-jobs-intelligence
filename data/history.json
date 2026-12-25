@@ -21234,6 +21234,26 @@
       "at": "2026-12-25T11:38:18.174498+00:00",
       "type": "archived",
       "id": "Welo Data:8e9a79e5-0a2b-467b-b77a-326bc0da22d9"
+    },
+    {
+      "at": "2026-12-25T12:55:36.805919+00:00",
+      "id": "TELUS-CAREERS:ReqEG-1183",
+      "type": "new"
+    },
+    {
+      "at": "2026-12-25T12:55:36.805919+00:00",
+      "id": "TELUS-CAREERS:ReqEG-1185",
+      "type": "new"
+    },
+    {
+      "at": "2026-12-25T12:55:36.805919+00:00",
+      "id": "TELUS-CAREERS:ReqEG-1184",
+      "type": "new"
+    },
+    {
+      "at": "2026-12-25T12:55:36.805919+00:00",
+      "id": "TELUS-CAREERS:ReqEG-991",
+      "type": "archived"
     }
   ]
 }
