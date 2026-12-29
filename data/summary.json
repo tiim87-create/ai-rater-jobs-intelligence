@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T17:11:04.009720+00:00",
+  "generated_at": "2026-12-29T02:04:03.075411+00:00",
   "sources": {
     "RWS": {
       "status": "ok",
       "count": 135,
       "coverage": "full_board",
-      "last_successful_at": "2026-12-28T17:11:04.009720+00:00"
+      "last_successful_at": "2026-12-29T02:04:03.075411+00:00"
     },
     "Welo Data": {
       "status": "ok",
       "count": 396,
       "coverage": "full_board",
-      "last_successful_at": "2026-12-28T17:11:04.009720+00:00"
+      "last_successful_at": "2026-12-29T02:04:03.075411+00:00"
     },
     "TELUS Digital": {
       "status": "ok",
@@ -24,7 +24,7 @@
       "status": "ok",
       "count": 817,
       "coverage": "full_board",
-      "last_successful_at": "2026-12-28T17:11:04.009720+00:00"
+      "last_successful_at": "2026-12-29T02:04:03.075411+00:00"
     },
     "OneForma": {
       "status": "ok",
