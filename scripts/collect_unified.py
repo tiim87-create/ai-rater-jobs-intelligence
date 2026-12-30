@@ -4,6 +4,8 @@ import datetime as dt,json,pathlib,sys
 from collect import lever
 from collect_rws import fetch as fetch_rws,transform as transform_rws,validate as validate_rws
 from collect_meridial import collect as fetch_meridial
+from classify_market_projects import classify, VERSION
+from market_segments import segment
 ROOT=pathlib.Path(__file__).resolve().parents[1]/"data"
 NOW=dt.datetime.now(dt.timezone.utc).isoformat()
 def load(name,default):
@@ -32,6 +34,9 @@ def run(selected=None):
    if vendor=="Welo Data" and old.get("location_raw")==item.get("location_raw") and old.get("countries"):
     item["countries"]=old["countries"]
     item["geography_status"]=old.get("geography_status","mapped")
+   if vendor=="OneForma":
+    family=classify(item)
+    item={**item,"market_family":family,"market_segment":segment(family),"classifier_version":VERSION}
    merged={**old,**item,"first_seen":old.get("first_seen",NOW),"last_seen":NOW,"status":"active","missed_complete_scans":0}
    if not old: history.append({"at":NOW,"type":"new","id":ident})
    elif any(old.get(k)!=merged.get(k) for k in ("title","url","countries","location_raw","country")):

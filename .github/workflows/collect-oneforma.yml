@@ -1,12 +1,15 @@
 name: Collect OneForma
 on:
   schedule:
-    - cron: '10 5 * * 5'
+    - cron: '10 5 * * *'
   workflow_dispatch:
   pull_request:
     paths:
       - 'scripts/collect_oneforma.py'
       - 'scripts/collect_unified.py'
+      - 'scripts/classify_market_projects.py'
+      - 'scripts/oneforma_reviewed_families.json'
+      - 'scripts/market_segments.py'
       - '.github/workflows/collect-oneforma.yml'
 permissions:
   contents: write
@@ -27,6 +30,7 @@ jobs:
           cp data/jobs.json /tmp/before.json
           python scripts/collect_unified.py 'OneForma'
           python scripts/validate_vacancies.py
+          python scripts/test_oneforma_classification.py
           python - <<'PY'
           import json
           vendor='OneForma'

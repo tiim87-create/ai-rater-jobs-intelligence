@@ -1,8 +1,15 @@
 import re
-VERSION = "1.2"
+import json
+from pathlib import Path
+VERSION = "1.3"
+ONEFORMA_REVIEWED = json.loads(Path(__file__).with_name("oneforma_reviewed_families.json").read_text(encoding="utf-8"))
 def classify(job):
     t = re.sub(r"[^\w]+", " ", job.get("title","").casefold())
     v = job.get("vendor","")
+    if v == "OneForma":
+        key = job.get("source_id") or job.get("id","").removeprefix("OneForma:")
+        if key in ONEFORMA_REVIEWED:
+            return ONEFORMA_REVIEWED[key]
     if re.search(r"\b(talent pool|future opportunities)\b",t):
         return "Talent Pool"
     rules = [
