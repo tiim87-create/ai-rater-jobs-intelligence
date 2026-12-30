@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:39:58.758671+00:00",
+  "generated_at": "2026-12-30T16:30:09.819496+00:00",
   "jobs": [
     {
       "id": "Meridial:4577598101",
@@ -16024,8 +16024,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:ai-translation-improvement-project",
@@ -16042,8 +16045,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:app-referral-study-japan",
@@ -16062,8 +16068,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-18T11:13:11.623300+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Research & User Studies",
+      "market_segment": "Unresolved",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:app-store-and-music-search-evaluator",
@@ -16110,8 +16119,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Media Search",
+      "market_segment": "Core AI Rating",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:bilingual-translation-quality-rater",
@@ -16128,8 +16140,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:delivery-text-messages",
@@ -16175,8 +16190,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Data Annotation & Collection",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:e-commerce-email-data-submission",
@@ -16196,8 +16214,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Data Annotation & Collection",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:eris-search-relevance",
@@ -16246,8 +16267,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:human-translator-and-machine-translation-post-editor",
@@ -16264,8 +16288,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:indoor-3d-home-capture-study",
@@ -16284,8 +16311,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Data Annotation & Collection",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:kite-multilingual-dubbing-evaluation",
@@ -16302,8 +16332,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-11T21:54:23.199176+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:local-maps-search-evaluator",
@@ -16338,8 +16371,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Maps & Local",
+      "market_segment": "Core AI Rating",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:local-search-quality-evaluator",
@@ -16363,8 +16399,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Search Quality Rating",
+      "market_segment": "Core AI Rating",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:lusophone-translation-portuguese-brazil-chinese-simplified",
@@ -16383,8 +16422,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:multilingual-ai-response-evaluator-and-prompt-writer",
@@ -16407,8 +16449,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "AI Training & Evaluation",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:multilingual-audio-caption-annotator",
@@ -16427,8 +16472,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Speech & Audio",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:multilingual-podcast-transcription-and-speech-annotator",
@@ -16449,10 +16497,10 @@
       "category": "OneForma",
       "coverage": "public_catalog",
       "source": "https://www.oneforma.com/projects/",
-      "status": "needs_recheck",
+      "status": "archived",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
       "last_seen": "2026-12-18T11:13:11.623300+00:00",
-      "missed_complete_scans": 1
+      "missed_complete_scans": 2
     },
     {
       "id": "OneForma:music-audio-annotator-india",
@@ -16471,8 +16519,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Data Annotation & Collection",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:online-data-labeling-and-search-evaluation-tasks",
@@ -16493,8 +16544,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Data Annotation & Collection",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:online-shopping-emails",
@@ -16529,8 +16583,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Data Annotation & Collection",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:paragraph-level-translation-quality-rater",
@@ -16547,8 +16604,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:pegasus-search-evaluator-taiwan",
@@ -16567,8 +16627,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Search Quality Rating",
+      "market_segment": "Core AI Rating",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:physician-clinical-reasoning-reviewer-ehr-cases",
@@ -16587,8 +16650,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "AI Training & Evaluation",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:project-sesame",
@@ -16607,8 +16673,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Data Annotation & Collection",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:pronunciation-assessment-annotator-tamil",
@@ -16627,7 +16696,31 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Speech & Audio",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
+    },
+    {
+      "id": "OneForma:remote-human-translation-and-post-editing-project",
+      "vendor": "OneForma",
+      "source_id": "remote-human-translation-and-post-editing-project",
+      "title": "Remote Human Translation and Post Editing Project",
+      "url": "https://www.oneforma.com/projects/remote-human-translation-and-post-editing-project/",
+      "location_raw": "Unmapped",
+      "countries": [],
+      "country": "Unmapped",
+      "geography_status": "unmapped",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3",
+      "first_seen": "2026-12-30T16:30:09.819496+00:00",
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
       "missed_complete_scans": 0
     },
     {
@@ -16657,8 +16750,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-11T21:54:23.199176+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "AI Training & Evaluation",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:salami-interpretation-translation-project",
@@ -16675,8 +16771,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Translation & Localization",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:search-relevance-annotator",
@@ -16697,8 +16796,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-03T18:50:53.148505+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "E-commerce Search Evaluation",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:text-to-speech-audio-rating",
@@ -16723,8 +16825,11 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-12-18T11:13:11.623300+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
-      "missed_complete_scans": 0
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Speech & Audio",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
     },
     {
       "id": "OneForma:uzbek-audio-quality-evaluator-project-echo",
@@ -16743,7 +16848,48 @@
       "source": "https://www.oneforma.com/projects/",
       "status": "active",
       "first_seen": "2026-11-29T08:15:45.629907+00:00",
-      "last_seen": "2026-12-25T12:07:10.474867+00:00",
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
+      "missed_complete_scans": 0,
+      "market_family": "Speech & Audio",
+      "market_segment": "Extended candidate",
+      "classifier_version": "1.3"
+    },
+    {
+      "id": "OneForma:volans-us",
+      "vendor": "OneForma",
+      "source_id": "volans-us",
+      "title": "Volans: Photo and Video Collection with Your iPhone",
+      "url": "https://www.oneforma.com/projects/volans-us/",
+      "location_raw": "DE, DK, EG, FI, FR, IT, JO, MX, NL, NO, PL, PT, SE, TH, TR, US",
+      "countries": [
+        "DE",
+        "DK",
+        "EG",
+        "FI",
+        "FR",
+        "IT",
+        "JO",
+        "MX",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "SE",
+        "TH",
+        "TR",
+        "US"
+      ],
+      "country": "DE, DK, EG, FI, FR, IT, JO, MX, NL, NO, PL, PT, SE, TH, TR, US",
+      "geography_status": "mapped",
+      "category": "OneForma",
+      "coverage": "public_catalog",
+      "source": "https://www.oneforma.com/projects/",
+      "status": "active",
+      "market_family": "Other / Unclassified",
+      "market_segment": "Unresolved",
+      "classifier_version": "1.3",
+      "first_seen": "2026-12-30T16:30:09.819496+00:00",
+      "last_seen": "2026-12-30T16:30:09.819496+00:00",
       "missed_complete_scans": 0
     },
     {
