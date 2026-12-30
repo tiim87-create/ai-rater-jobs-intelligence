@@ -3,8 +3,19 @@ on:
   schedule:
     - cron: '10 5 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/collect_oneforma.py'
+      - 'scripts/collect_unified.py'
+      - 'scripts/classify_market_projects.py'
+      - 'scripts/oneforma_reviewed_families.json'
+      - 'scripts/market_segments.py'
+      - 'scripts/test_oneforma_classification.py'
+      - '.github/workflows/collect-oneforma.yml'
   pull_request:
     paths:
+      - 'scripts/test_oneforma_classification.py'
       - 'scripts/collect_oneforma.py'
       - 'scripts/collect_unified.py'
       - 'scripts/classify_market_projects.py'
