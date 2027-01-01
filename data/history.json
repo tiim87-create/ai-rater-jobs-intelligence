@@ -21744,6 +21744,21 @@
       "at": "2026-12-31T14:51:33.059057+00:00",
       "type": "archived",
       "id": "Welo Data:8de9cf5c-806c-483f-93c0-af61313a761a"
+    },
+    {
+      "at": "2027-01-01T07:51:41.171843+00:00",
+      "id": "TELUS-CAREERS:129521",
+      "type": "archived"
+    },
+    {
+      "at": "2027-01-01T07:51:41.171843+00:00",
+      "id": "TELUS-CAREERS:ReqEG-1019",
+      "type": "archived"
+    },
+    {
+      "at": "2027-01-01T07:51:41.171843+00:00",
+      "id": "TELUS-CAREERS:ReqEG-637",
+      "type": "archived"
     }
   ]
 }
