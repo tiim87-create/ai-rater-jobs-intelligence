@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:36:10.374140+00:00",
+  "generated_at": "2027-01-02T11:45:03.282679+00:00",
   "sources": {
     "RWS": {
       "status": "ok",
@@ -24,7 +24,7 @@
       "status": "ok",
       "count": 817,
       "coverage": "full_board",
-      "last_successful_at": "2027-01-02T00:03:07.617683+00:00"
+      "last_successful_at": "2027-01-02T11:45:03.282679+00:00"
     },
     "OneForma": {
       "status": "ok",
